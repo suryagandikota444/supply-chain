@@ -33,10 +33,12 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 def http_get(url):
     """Fetch with curl (respects the proxy and CA settings of the environment)."""
     for attempt in range(8):
-        r = subprocess.run(["curl", "-sS", "-f", "-A", UA, "--max-time", "90", url],
+        r = subprocess.run(["curl", "-sS", "-f", "-L", "-A", UA, "--max-time", "90", url],
                            capture_output=True)
         if r.returncode == 0:
             return r.stdout
+        if b"error: 404" in r.stderr:
+            return b""  # missing page: no point retrying
         wait = min(60, 3 * 2 ** attempt)
         print(f"  retry {url[:80]} in {wait}s ({r.stderr.decode().strip()[:80]})", file=sys.stderr)
         time.sleep(wait)
@@ -47,45 +49,34 @@ def _wp_cache_path(title):
     return os.path.join(CACHE, "wp", urllib.parse.quote(title, safe="") + ".txt")
 
 
+def _raw_wikitext(title):
+    url = ("https://en.wikipedia.org/w/index.php?action=raw&title=" +
+           urllib.parse.quote(title.replace(" ", "_"), safe=""))
+    raw = http_get(url)
+    time.sleep(0.5)
+    return None if raw is None else raw.decode("utf-8", errors="replace")
+
+
 def prefetch_wikipedia(titles, refresh):
-    """Fetch article wikitext in batches of 20 (one request per batch) into the cache."""
+    """Fetch raw article wikitext (index.php?action=raw), following redirects, into the cache.
+
+    action=raw is served from the page cache and is far less rate-limited than api.php.
+    """
     todo = [t for t in sorted(set(titles)) if refresh or not os.path.exists(_wp_cache_path(t))]
-    for n in range(0, len(todo), 20):
-        batch = todo[n:n + 20]
-        params = {"action": "query", "prop": "revisions", "rvprop": "content", "rvslots": "main",
-                  "redirects": "1", "format": "json", "formatversion": "2", "titles": "|".join(batch)}
-        texts, cont = {}, {}
-        alias = {t: t for t in batch}
-        while True:
-            url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({**params, **cont})
-            raw = http_get(url)
-            time.sleep(1.0)
-            if raw is None:
+    for n, t in enumerate(todo, 1):
+        text = _raw_wikitext(t)
+        for _ in range(2):  # follow up to two redirects
+            m = re.match(r"\s*#REDIRECT\s*\[\[([^\]|#]+)", text or "", re.I)
+            if not m:
                 break
-            data = json.loads(raw)
-            q = data.get("query", {})
-            for m in q.get("normalized", []) + q.get("redirects", []):
-                for k, v in list(alias.items()):
-                    if v == m["from"]:
-                        alias[k] = m["to"]
-            for page in q.get("pages", []):
-                revs = page.get("revisions")
-                if revs:
-                    texts[page["title"]] = revs[0]["slots"]["main"]["content"]
-                elif page.get("missing"):
-                    texts.setdefault(page["title"], "")
-            if "continue" in data:
-                cont = data["continue"]
-            else:
-                break
-        for t in batch:
-            final = alias[t]
-            if final in texts:
-                path = _wp_cache_path(t)
-                os.makedirs(os.path.dirname(path), exist_ok=True)
-                with open(path, "w", encoding="utf-8") as f:
-                    f.write(texts[final])
-        print(f"prefetched {min(n + 20, len(todo))}/{len(todo)} articles", flush=True)
+            text = _raw_wikitext(m.group(1))
+        if text is not None:
+            path = _wp_cache_path(t)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+        if n % 20 == 0 or n == len(todo):
+            print(f"prefetched {n}/{len(todo)} articles", flush=True)
 
 
 def wikipedia_text(title, refresh):
@@ -117,7 +108,7 @@ def usgs_text(commodity, refresh):
             # Chapters start with an upper-case commodity title followed by "(Data in ...)".
             for i, page in enumerate(pages):
                 head = "\n".join(page.strip().splitlines()[:6])
-                m = re.search(r"^\s*([A-Z][A-Z ,\-()]+?)\s*\n\s*\(Data in", head, re.M)
+                m = re.search(r"^\s*([A-Z][A-Z ,\-()]+?)\d*[ \t]*\n(?:[^\n]*\n)?\s*[(\[]Data in", head, re.M)
                 if m:
                     key = re.sub(r"\s+", " ", m.group(1)).strip().upper()
                     _mcs_chapters[key] = page + "\n" + (pages[i + 1] if i + 1 < len(pages) else "")
