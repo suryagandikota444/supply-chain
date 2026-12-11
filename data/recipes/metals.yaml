@@ -502,7 +502,7 @@
     primary: [mixed-hydroxide-precipitate]
     waste: [mine-tailings]
   confidence: high
-  sources: [wp:High_pressure_acid_leach, usgs:Nickel]
+  sources: [wp:Laterite, usgs:Nickel]
 - id: mhp-refining
   name: MHP refining to battery sulfates
   inputs:

@@ -575,7 +575,7 @@
   outputs:
     primary: [textile-auxiliaries]
   confidence: medium
-  sources: [wp:Fatty_alcohol_ethoxylate, wp:Fabric_softener]
+  sources: [wp:Ethoxylation, wp:Fabric_softener]
 - id: starch-hydrolysis
   name: Enzymatic starch hydrolysis
   inputs:
