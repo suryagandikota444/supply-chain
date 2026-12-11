@@ -1,5 +1,7 @@
 # Supply Chain Web
 
+> Working on this repo with an AI agent (or picking it up fresh)? Start with [AGENTS.md](AGENTS.md).
+
 A connected web of how things are made. Every good is broken down into the goods
 it is made from, and every process lists **all** of its outputs — including
 co-products, byproducts and waste. It currently traces twenty products:
