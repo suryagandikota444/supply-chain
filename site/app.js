@@ -142,7 +142,7 @@
   }
   function setNav(name) {
     document.querySelectorAll("nav a").forEach(a => a.classList.toggle("active", a.dataset.nav === name));
-    app.classList.toggle("wide", name === "web");
+    app.classList.toggle("wide", name === "web" || name === "flow");
   }
   function goodOptions() {
     return G.goods.slice().sort((a, b) => a.name.localeCompare(b.name));
@@ -165,7 +165,7 @@
     app.innerHTML = `
       <h1>How things are made</h1>
       <p class="lede">A connected web of goods: every product broken down into the goods it is made from, and every
-        process listed with all its outputs — including co-products and waste. Start with one of the ten products, or open the full web.</p>
+        process listed with all its outputs — including co-products and waste. Start with one of the ${finals.length} products, or open the full web.</p>
       <div class="stats">
         <div class="stat"><b>${c.goods}</b>goods</div>
         <div class="stat"><b>${c.recipes}</b>recipes (processes)</div>
@@ -180,15 +180,17 @@
         const depth = Math.max(...up.values());
         return `<div class="card"><h3>${glink(f.id)}</h3><div class="small muted">${esc(f.description)}</div>
           <div class="meta" title="Excluding utility hubs such as electricity and water">${up.size - 1} goods upstream · ${raws.length} raw materials · ${depth} levels deep</div>
-          <div class="meta"><a href="#/web?focus=${f.id}">See in web</a> · <a href="#/query?type=raw&a=${f.id}">Raw materials</a></div></div>`;
+          <div class="meta"><a href="#/flow/${f.id}">Flow diagram</a> · <a href="#/web?focus=${f.id}">See in web</a> · <a href="#/query?type=raw&a=${f.id}">Raw materials</a></div></div>`;
       }).join("")}</div>`).join("")}
       <h2>Try a query</h2>
       <ul class="list">
         <li><a href="#/query?type=path&a=natural-gas&b=milk-chocolate-bar">How does natural gas end up in a chocolate bar?</a></li>
         <li><a href="#/query?type=shared&ids=coffee-maker,led-bulb,bicycle">What do a coffee maker, an LED bulb and a bicycle have in common?</a></li>
-        <li><a href="#/query?type=downstream&a=sulfuric-acid">Which of the ten products depend on sulfuric acid?</a></li>
+        <li><a href="#/query?type=downstream&a=sulfuric-acid">Which products depend on sulfuric acid?</a></li>
         <li><a href="#/query?type=path&a=bauxite&b=led-bulb">From bauxite to an LED bulb</a></li>
         <li><a href="#/query?type=raw&a=pencil">Every raw material in a pencil</a></li>
+        <li><a href="#/query?type=path&a=coffee-cherries&b=bottle-of-cola">From a coffee farm to a bottle of cola (via decaf caffeine)</a></li>
+        <li><a href="#/query?type=shared&ids=e-bike,solar-panel,usb-c-charger">What do an e-bike, a solar panel and a phone charger share?</a></li>
       </ul>`;
   }
 
@@ -217,6 +219,7 @@
       </div>
       ${usedByFinals.length ? `<div class="small">Needed for: ${usedByFinals.map(glink).join(", ")}</div>` : ""}
       <div class="form-row small">
+        <a href="#/flow/${id}">Flow diagram</a> ·
         <a href="#/web?focus=${id}">Show in full web</a> ·
         <a href="#/query?type=raw&a=${id}">Raw materials</a> ·
         <a href="#/query?type=upstream&a=${id}">Everything upstream</a> ·
@@ -443,6 +446,110 @@
     if (focus) cy.fit(cy.nodes().not(".faded"), 40);
   }
 
+
+  // ------------------------------------------------------------------ flow (Sankey-style)
+  // No quantities exist in the data, so every link has the same width: band thickness shows
+  // how many supply links meet at a good, not how much material flows.
+  function viewFlow(id, params) {
+    setNav("flow");
+    if (!id) id = finals[0].id;
+    const g = goods.get(id);
+    if (!g) { app.innerHTML = `<p>Unknown good <code>${esc(id)}</code>.</p>`; return; }
+    const maxDepth = params.get("depth") || "4";
+    const hideHubs = params.get("hubs") !== "show";
+    const skip = hideHubs ? new Set(DEFAULT_HUBS.filter(h => h !== id)) : new Set();
+    const lim = maxDepth === "all" ? Infinity : Number(maxDepth);
+    const up = new Map([...upstream(id, skip)].filter(([, d]) => d <= lim));
+    app.innerHTML = `<h1>Flow into ${esc(g.name)}</h1>
+      <div class="graph-controls">
+        <label>Good <select id="fgood">${goodOptions().filter(x => producedBy.get(x.id).length).map(x =>
+          `<option value="${x.id}" ${x.id === id ? "selected" : ""}>${esc(x.name)}${x.final ? " ★" : ""}</option>`).join("")}</select></label>
+        <label>Depth <select id="fdepth">${["2", "3", "4", "5", "6", "all"].map(d => `<option ${d === maxDepth ? "selected" : ""}>${d}</option>`).join("")}</select></label>
+        <label><input type="checkbox" id="fhubs" ${hideHubs ? "checked" : ""}> Hide utility hubs</label>
+        <div class="legend">${Object.entries(CAT_COLORS).map(([k, v]) => `<span style="color:${v}">${k}</span>`).join("")}</div>
+      </div>
+      <p class="small muted">Materials flow left to right, from raw materials to ${esc(g.name)}. Each band is one input of one recipe;
+        there are no quantities, so a node's height shows how many links meet there, not tonnage. Hover a node to trace it, click to open it.
+        Goods that feed several steps appear once, at their shortest distance.</p>
+      <div class="flow-wrap"><svg id="flow"></svg></div>`;
+    const go = () => setHash("flow/" + document.getElementById("fgood").value,
+      { depth: document.getElementById("fdepth").value, hubs: document.getElementById("fhubs").checked ? "" : "show" });
+    ["fgood", "fdepth", "fhubs"].forEach(x => document.getElementById(x).addEventListener("change", go));
+
+    // Links between adjacent levels only (input at depth d+1 → output at depth d).
+    const links = [], seenL = new Set();
+    for (const [t, d] of up) {
+      const prim = producedBy.get(t).filter(r => r.outputs.some(o => o.good === t && o.role === "primary"));
+      for (const r of (prim.length ? prim : producedBy.get(t)))
+        for (const i of r.inputs) {
+          if (up.get(i.good) !== d + 1) continue;
+          const k = i.good + ">" + t; if (seenL.has(k)) continue; seenL.add(k);
+          links.push({ s: i.good, t, recipe: r });
+        }
+    }
+    const depthMax = Math.max(...up.values());
+    const cols = [];
+    for (const [n, d] of up) (cols[depthMax - d] ||= []).push(n);
+    const U = 7, GAP = 10, COLW = 230, NODEW = 12, TOP = 10;
+    const ins = new Map(), outs = new Map();
+    for (const n of up.keys()) { ins.set(n, []); outs.set(n, []); }
+    for (const l of links) { outs.get(l.s).push(l); ins.get(l.t).push(l); }
+    const h = n => Math.max(1, ins.get(n).length, outs.get(n).length) * U;
+    const y = new Map();
+    const place = col => { let cy = TOP; for (const n of col) { y.set(n, cy); cy += h(n) + GAP; } return cy; };
+    cols.forEach(c => c.sort((a, b) => goods.get(a).category.localeCompare(goods.get(b).category) || gname(a).localeCompare(gname(b))));
+    cols.forEach(place);
+    const centre = n => y.get(n) + h(n) / 2;
+    for (let pass = 0; pass < 6; pass++) {  // barycentre sweeps to reduce crossings
+      const order = pass % 2 ? [...cols.keys()].reverse() : [...cols.keys()];
+      for (const ci of order) {
+        const bc = n => { const nb = [...ins.get(n).map(l => l.s), ...outs.get(n).map(l => l.t)];
+          return nb.length ? nb.reduce((a, m) => a + centre(m), 0) / nb.length : centre(n); };
+        cols[ci].sort((a, b) => bc(a) - bc(b));
+        place(cols[ci]);
+      }
+    }
+    const height = Math.max(...cols.map(c => place(c))) + TOP;
+    const width = cols.length * COLW + 260;
+    const x = n => (depthMax - up.get(n)) * COLW + 10;
+    // Stack link ends on each node, ordered by the other end's position.
+    const outOff = new Map(), inOff = new Map();
+    for (const n of up.keys()) {
+      outs.get(n).sort((a, b) => centre(a.t) - centre(b.t)).forEach((l, k) => outOff.set(l, y.get(n) + k * U + U / 2));
+      ins.get(n).sort((a, b) => centre(a.s) - centre(b.s)).forEach((l, k) => inOff.set(l, y.get(n) + k * U + U / 2));
+    }
+    const svg = document.getElementById("flow");
+    svg.setAttribute("width", width); svg.setAttribute("height", height);
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+    const paths = links.map((l, k) => {
+      const x0 = x(l.s) + NODEW, x1 = x(l.t), y0 = outOff.get(l), y1 = inOff.get(l), xm = (x0 + x1) / 2;
+      return `<path class="flink" data-s="${esc(l.s)}" data-t="${esc(l.t)}" d="M${x0},${y0} C${xm},${y0} ${xm},${y1} ${x1},${y1}"
+        stroke="${CAT_COLORS[goods.get(l.s).category]}" stroke-width="${U - 1}"><title>${esc(gname(l.s))} → ${esc(gname(l.t))} (${esc(l.recipe.name)})</title></path>`;
+    }).join("");
+    const nodes = [...up.keys()].map(n => {
+      const gg = goods.get(n), last = up.get(n) === 0;
+      return `<g class="fnode" data-id="${esc(n)}"><rect x="${x(n)}" y="${y.get(n)}" width="${NODEW}" height="${h(n)}" rx="2" fill="${CAT_COLORS[gg.category]}"></rect>
+        <text x="${x(n) + NODEW + 5}" y="${centre(n) + 4}"${last ? ' font-weight="600"' : ""}>${esc(gg.name)}</text></g>`;
+    }).join("");
+    svg.innerHTML = paths + nodes;
+    // Hover: highlight everything connected upstream and downstream of the node.
+    const adjUp = new Map(), adjDown = new Map();
+    for (const l of links) { (adjUp.get(l.t) || adjUp.set(l.t, []).get(l.t)).push(l.s); (adjDown.get(l.s) || adjDown.set(l.s, []).get(l.s)).push(l.t); }
+    const reach = (start, adj) => { const seen = new Set([start]), q = [start];
+      while (q.length) for (const m of adj.get(q.shift()) || []) if (!seen.has(m)) { seen.add(m); q.push(m); } return seen; };
+    svg.querySelectorAll(".fnode").forEach(el => {
+      const n = el.dataset.id;
+      el.addEventListener("mouseenter", () => {
+        const on = new Set([...reach(n, adjUp), ...reach(n, adjDown)]);
+        svg.classList.add("dim");
+        svg.querySelectorAll(".flink").forEach(p => p.classList.toggle("on", on.has(p.dataset.s) && on.has(p.dataset.t)));
+        svg.querySelectorAll(".fnode").forEach(q => q.classList.toggle("on", on.has(q.dataset.id)));
+      });
+      el.addEventListener("mouseleave", () => svg.classList.remove("dim"));
+      el.addEventListener("click", () => setHash("good/" + n));
+    });
+  }
+
   // ------------------------------------------------------------------ search
   function viewSearch(params) {
     setNav("search");
@@ -621,6 +728,7 @@
     else if (head === "good") viewGood(arg);
     else if (head === "recipe") viewRecipe(arg);
     else if (head === "web") viewWeb(params);
+    else if (head === "flow") viewFlow(arg, params);
     else if (head === "search") viewSearch(params);
     else if (head === "query") viewQuery(params);
     else if (head === "hubs") viewHubs();

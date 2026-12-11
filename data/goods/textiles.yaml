@@ -70,3 +70,15 @@
   category: intermediate
   description: PVC particles in plasticiser with pigment; cures with heat into a print on the shirt.
   wikipedia: Plastisol
+# --- added with products 11–20
+- id: jute
+  name: Jute fibre
+  category: commodity
+  description: Long bast fibre grown mainly in Bangladesh and India; woven into sacks.
+  wikipedia: Jute
+- id: jute-sacks
+  name: Jute sacks
+  aliases: [burlap bags, hessian sacks]
+  category: component
+  description: Woven jute bags (60–70 kg) in which green coffee and cocoa beans are shipped.
+  wikipedia: Hessian_fabric

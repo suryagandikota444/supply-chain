@@ -90,3 +90,14 @@ details.tree .via { color: var(--muted); font-size: .8rem; }
             border: 1px solid var(--line); border-radius: 8px; padding: .6rem .8rem; font-size: .88rem; display: none; }
 .empty { color: var(--muted); font-style: italic; }
 code { background: var(--accent-soft); padding: 0 .25rem; border-radius: 3px; font-size: .88em; }
+
+/* flow (Sankey-style) view */
+.flow-wrap { overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; max-height: calc(100vh - 220px); }
+#flow { display: block; font-size: 11px; }
+#flow text { fill: var(--ink); pointer-events: none; }
+#flow .flink { fill: none; stroke-opacity: .28; transition: stroke-opacity .15s; }
+#flow .fnode { cursor: pointer; }
+#flow.dim .flink { stroke-opacity: .05; }
+#flow.dim .flink.on { stroke-opacity: .6; }
+#flow.dim .fnode { opacity: .25; }
+#flow.dim .fnode.on { opacity: 1; }

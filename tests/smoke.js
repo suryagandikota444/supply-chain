@@ -11,6 +11,8 @@ const pages = {
   recipe: "#/recipe/cocoa-pressing",
   web: "#/web",
   webfocus: "#/web?focus=pencil",
+  flow: "#/flow/milk-chocolate-bar",
+  flowebike: "#/flow/e-bike?depth=3",
   search: "#/search?q=copper&mode=inputs",
   path: "#/query?type=path&a=natural-gas&b=milk-chocolate-bar",
   shared: "#/query?type=shared&ids=coffee-maker,led-bulb,bicycle",
@@ -28,7 +30,7 @@ const pages = {
   page.on("pageerror", e => errors.push(String(e)));
   for (const [name, hash] of Object.entries(pages)) {
     await page.goto(base + hash);
-    await page.waitForTimeout(name.startsWith("web") ? 2500 : 600);
+    await page.waitForTimeout(name.startsWith("web") || name.startsWith("flow") ? 2500 : 600);
     const text = await page.locator("#app").innerText();
     if (text.trim().length < 50) errors.push(`${name}: page looks empty`);
     await page.screenshot({ path: `${out}/${name}.png` });

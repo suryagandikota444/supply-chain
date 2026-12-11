@@ -172,3 +172,39 @@
   confidence: medium
   sources: [wp:Seed]
   notes: Simplified — seed crops are grown, cleaned and treated. Creates cycles back into farming.
+# --- added with products 11–20
+- id: coffee-farming
+  name: Coffee farming and harvesting
+  inputs:
+    material: [water, sunlight, nitrogen-fertilizer, potash-fertilizer, pesticides]
+  outputs:
+    primary: [coffee-cherries]
+  confidence: high
+  sources: [wp:Coffee_production, wp:Coffee]
+  notes: Mostly smallholder farms in Brazil, Vietnam, Colombia and Ethiopia; arabica is often hand-picked.
+- id: citrus-farming
+  name: Citrus growing
+  inputs:
+    material: [water, sunlight, nitrogen-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [citrus-fruit]
+  confidence: high
+  sources: [wp:Citrus, wp:Orange_juice]
+- id: mint-farming
+  name: Mint growing
+  inputs:
+    material: [water, sunlight, nitrogen-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [mint]
+  confidence: high
+  sources: [wp:Peppermint]
+- id: achiote-farming
+  name: Achiote growing
+  inputs:
+    material: [water, sunlight]
+  outputs:
+    primary: [achiote-seeds]
+  confidence: high
+  sources: [wp:Annatto]

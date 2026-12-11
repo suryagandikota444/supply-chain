@@ -234,3 +234,154 @@
     co-product: [copra-meal]
   confidence: high
   sources: [wp:Coconut_oil]
+# --- added with products 11–20
+- id: coffee-wet-processing
+  name: Coffee pulping, fermenting, drying and hulling
+  inputs:
+    material: [coffee-cherries, water]
+    energy: [sunlight, electricity]
+    packaging: [jute-sacks]
+  outputs:
+    primary: [green-coffee]
+    co-product: [coffee-pulp]
+    byproduct: [coffee-husks]
+  confidence: high
+  sources: [wp:Coffee_production, wp:Green_coffee]
+  notes: The "washed" method. The natural (dry) method dries whole cherries and hulls them later, leaving husks instead of wet pulp. Green coffee is shipped in jute sacks.
+- id: coffee-roasting
+  name: Coffee roasting
+  inputs:
+    material: [green-coffee]
+    energy: [natural-gas, electricity]
+  outputs:
+    primary: [roasted-coffee]
+    byproduct: [coffee-chaff, carbon-dioxide]
+  confidence: high
+  sources: [wp:Coffee_roasting]
+  notes: Freshly roasted beans keep releasing CO2 for days — the reason coffee bags need a one-way valve.
+- id: decaffeination
+  name: Supercritical CO2 decaffeination
+  inputs:
+    material: [green-coffee, water, carbon-dioxide]
+    energy: [electricity]
+    consumable: [activated-carbon]
+  outputs:
+    primary: [decaf-green-coffee]
+    co-product: [caffeine]
+  confidence: high
+  sources: [wp:Decaffeination, wp:Caffeine]
+  notes: Other routes use water (Swiss Water) or ethyl acetate / dichloromethane solvents. Recovered caffeine is sold to drinks and pharmaceutical makers.
+- id: caffeine-synthesis
+  name: Synthetic caffeine production
+  inputs:
+    material: [urea, acetic-acid, chlorine, methanol, ammonia]
+  outputs:
+    primary: [caffeine]
+  confidence: low
+  sources: [wp:Caffeine]
+  notes: Alternative route, mostly in China and India; built from dimethylurea (urea + methylamine) and cyanoacetic acid (from chloroacetic acid).
+- id: rennet-fermentation
+  name: Fermentation-produced chymosin
+  inputs:
+    material: [molasses, corn, water]
+    energy: [electricity]
+  outputs:
+    primary: [rennet]
+  confidence: medium
+  sources: [wp:Rennet]
+  notes: Most cheese now uses chymosin made by engineered fungi or yeast, replacing calf rennet.
+- id: starter-culture-production
+  name: Starter culture fermentation and freeze-drying
+  inputs:
+    material: [raw-milk, lactose, water]
+    energy: [electricity]
+  outputs:
+    primary: [starter-cultures]
+  confidence: medium
+  sources: [wp:Starter_culture]
+- id: annatto-extraction
+  name: Annatto extraction
+  inputs:
+    material: [achiote-seeds, sodium-hydroxide, vegetable-oil]
+  outputs:
+    primary: [annatto]
+  confidence: medium
+  sources: [wp:Annatto]
+- id: whey-processing
+  name: Whey ultrafiltration and lactose crystallisation
+  inputs:
+    material: [whey]
+    energy: [electricity, process-heat]
+  outputs:
+    primary: [whey-protein]
+    co-product: [lactose]
+  confidence: high
+  sources: [wp:Whey_protein, wp:Lactose, wp:Whey]
+- id: hfcs-production
+  name: Starch hydrolysis and isomerisation (HFCS)
+  inputs:
+    material: [starch, water, food-additives]
+    consumable: [activated-carbon]
+    energy: [process-heat]
+  outputs:
+    primary: [hfcs]
+  confidence: high
+  sources: [wp:High-fructose_corn_syrup]
+  notes: Enzymes (alpha-amylase, glucoamylase, then glucose isomerase) turn starch into a 42% then 55% fructose syrup.
+- id: caramel-color-production
+  name: Class IV caramel colour production
+  inputs:
+    material: [hfcs, ammonia, sulfur, water]
+    energy: [process-heat]
+  outputs:
+    primary: [caramel-color]
+  confidence: medium
+  sources: [wp:Caramel_color]
+  notes: Sugars are heated with ammonium sulfite (made from ammonia and sulfur dioxide).
+- id: citrus-processing
+  name: Citrus juice extraction
+  inputs:
+    material: [citrus-fruit, water]
+    energy: [electricity, process-heat]
+  outputs:
+    primary: [orange-juice]
+    co-product: [citrus-oil, citrus-pulp-pellets]
+  confidence: high
+  sources: [wp:Orange_juice, wp:Orange_oil]
+  notes: About half the fruit becomes juice; peel oil is recovered during extraction and the rest is dried into cattle feed.
+- id: cola-flavour-blending
+  name: Cola flavour concentrate blending
+  inputs:
+    material: [citrus-oil, vanillin, ethanol, phosphoric-acid]
+  outputs:
+    primary: [cola-flavouring]
+  confidence: low
+  sources: [wp:Cola]
+  notes: Exact recipes are trade secrets; typical cola flavour combines citrus oils, vanilla, cinnamon and nutmeg extracts.
+- id: mint-distillation
+  name: Mint oil steam distillation
+  inputs:
+    material: [mint, water]
+    energy: [process-heat]
+  outputs:
+    primary: [mint-oil]
+  confidence: high
+  sources: [wp:Peppermint, wp:Menthol]
+- id: sorbitol-production
+  name: Glucose hydrogenation to sorbitol
+  inputs:
+    material: [starch, hydrogen]
+    consumable: [catalysts]
+  outputs:
+    primary: [sorbitol]
+  confidence: high
+  sources: [wp:Sorbitol]
+- id: saccharin-synthesis
+  name: Saccharin synthesis
+  inputs:
+    material: [reformate, sulfuric-acid, chlorine, ammonia, sodium-hydroxide]
+  outputs:
+    primary: [saccharin]
+  confidence: low
+  sources: [wp:Saccharin]
+  notes: Remsen–Fahlberg route from toluene (a reformate aromatic); the Maumee route starts from phthalic anhydride.

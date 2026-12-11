@@ -310,3 +310,40 @@
     primary: [hexane]
   confidence: high
   sources: [wp:Hexane]
+# --- added with products 11–20
+- id: eva-copolymerisation
+  name: EVA high-pressure copolymerisation
+  inputs:
+    material: [ethylene, vinyl-acetate]
+    energy: [electricity]
+  outputs:
+    primary: [eva]
+  confidence: high
+  sources: [wp:Ethylene-vinyl_acetate]
+- id: tpu-production
+  name: TPU polymerisation
+  inputs:
+    material: [isocyanates, propylene-oxide, ethylene-glycol]
+  outputs:
+    primary: [tpu]
+  confidence: medium
+  sources: [wp:Thermoplastic_polyurethane]
+- id: elastane-spinning
+  name: Elastane dry spinning
+  inputs:
+    material: [isocyanates, propylene-oxide, solvents]
+    energy: [electricity]
+  outputs:
+    primary: [elastane]
+  confidence: medium
+  sources: [wp:Spandex]
+  notes: A prepolymer of polyether glycol and MDI is chain-extended with a diamine and spun from solvent.
+- id: nonwoven-spunbonding
+  name: Spunbond / meltblown nonwoven production
+  inputs:
+    material: [polypropylene]
+    energy: [electricity]
+  outputs:
+    primary: [nonwoven-fabric]
+  confidence: high
+  sources: [wp:Nonwoven_fabric]

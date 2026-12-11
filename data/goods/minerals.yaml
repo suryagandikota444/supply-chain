@@ -132,3 +132,49 @@
   category: intermediate
   description: Magnetic ceramic of iron oxide with manganese and zinc oxides; the core of inductors and transformers.
   wikipedia: Ferrite_(magnet)
+# --- added with products 11–20
+- id: feldspar
+  name: Feldspar
+  category: raw
+  description: Common aluminosilicate mineral; the flux that melts and binds stoneware bodies and glazes.
+  wikipedia: Feldspar
+- id: ball-clay
+  name: Ball clay
+  category: raw
+  description: Very plastic, fine sedimentary clay mined mainly in Devon (UK) and Tennessee; makes ceramic bodies workable.
+  wikipedia: Ball_clay
+- id: plaster-of-paris
+  name: Plaster of Paris
+  aliases: [plaster molds, calcium sulfate hemihydrate]
+  category: commodity
+  description: Calcined gypsum; cast into the porous molds used for slip casting ceramics.
+  wikipedia: Plaster
+- id: ceramic-glaze
+  name: Ceramic glaze
+  category: intermediate
+  description: Suspension of silica, feldspar, kaolin, whiting, zinc oxide and colourants that fuses into glass on firing.
+  wikipedia: Ceramic_glaze
+- id: ceramic-rejects
+  name: Fired ceramic rejects
+  aliases: [grog]
+  category: intermediate
+  description: Cracked or flawed fired pieces; crushed into grog and partly reused in new bodies.
+  wikipedia: Grog_(clay)
+- id: sodium-silicate
+  name: Sodium silicate
+  aliases: [water glass]
+  category: commodity
+  description: Glassy compound of silica sand and soda ash, dissolved in water; precursor of precipitated silica.
+  wikipedia: Sodium_silicate
+- id: precipitated-silica
+  name: Precipitated silica
+  aliases: [hydrated silica, silica filler]
+  category: commodity
+  description: Fine amorphous silica precipitated from sodium silicate with acid; toothpaste abrasive and tyre filler.
+  wikipedia: Precipitated_silica
+- id: solar-glass
+  name: Solar glass
+  aliases: [low-iron tempered glass]
+  category: intermediate
+  description: Low-iron, anti-reflective coated, tempered soda-lime glass that covers solar panels.
+  wikipedia: Solar_panel

@@ -233,3 +233,28 @@
   category: commodity
   description: Light petroleum solvent used to extract oil from soybeans and other oilseeds.
   wikipedia: Hexane
+# --- added with products 11–20
+- id: eva
+  name: Ethylene-vinyl acetate
+  aliases: [EVA]
+  category: commodity
+  description: Flexible copolymer of ethylene and vinyl acetate; foamed for shoe midsoles and filmed to encapsulate solar cells.
+  wikipedia: Ethylene-vinyl_acetate
+- id: tpu
+  name: Thermoplastic polyurethane
+  aliases: [TPU]
+  category: commodity
+  description: Meltable, elastic polyurethane; shoe overlays, heel counters and cable jackets.
+  wikipedia: Thermoplastic_polyurethane
+- id: elastane
+  name: Elastane
+  aliases: [spandex, Lycra]
+  category: commodity
+  description: Highly stretchy polyurethane-urea fibre; diaper leg cuffs and stretch fabrics.
+  wikipedia: Spandex
+- id: nonwoven-fabric
+  name: Polypropylene nonwoven
+  aliases: [spunbond, meltblown]
+  category: intermediate
+  description: Sheet of polypropylene filaments bonded without weaving; diaper topsheets, masks and wipes.
+  wikipedia: Nonwoven_fabric

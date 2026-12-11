@@ -315,3 +315,79 @@
     primary: [formic-acid]
   confidence: high
   sources: [wp:Formic_acid]
+# --- added with products 11–20
+- id: sodium-fluoride-production
+  name: Sodium fluoride production
+  inputs:
+    material: [hydrofluoric-acid, sodium-hydroxide]
+  outputs:
+    primary: [sodium-fluoride]
+  confidence: high
+  sources: [wp:Sodium_fluoride]
+- id: fatty-alcohol-production
+  name: Fatty alcohol production (oil hydrogenation)
+  inputs:
+    material: [palm-kernel-oil, coconut-oil, methanol, hydrogen]
+    consumable: [catalysts]
+  outputs:
+    primary: [fatty-alcohols]
+    co-product: [glycerin]
+  confidence: high
+  sources: [wp:Fatty_alcohol]
+  notes: Oils are converted to methyl esters (releasing glycerin), then hydrogenated to alcohols. Synthetic routes from ethylene also exist.
+- id: sls-production
+  name: Lauryl alcohol sulfation
+  inputs:
+    material: [fatty-alcohols, sulfur, air, sodium-hydroxide]
+  outputs:
+    primary: [sls]
+  confidence: high
+  sources: [wp:Sodium_dodecyl_sulfate]
+  notes: Sulfur is burned to SO3, which sulfates the alcohol before neutralising with caustic soda.
+- id: azodicarbonamide-production
+  name: Azodicarbonamide production
+  inputs:
+    material: [urea, chlorine, sodium-hydroxide]
+  outputs:
+    primary: [azodicarbonamide]
+    byproduct: [salt]
+  confidence: medium
+  sources: [wp:Azodicarbonamide]
+  notes: Hydrazine (from urea or ammonia with hypochlorite) reacts with urea, then is oxidised with chlorine.
+- id: acrylic-acid-production
+  name: Two-step propylene oxidation
+  inputs:
+    material: [propylene, oxygen]
+    consumable: [catalysts]
+  outputs:
+    primary: [acrylic-acid]
+    byproduct: [acetic-acid]
+  confidence: high
+  sources: [wp:Acrylic_acid]
+- id: sap-polymerisation
+  name: Superabsorbent polymer polymerisation
+  inputs:
+    material: [acrylic-acid, sodium-hydroxide, water]
+    energy: [electricity, process-heat]
+  outputs:
+    primary: [superabsorbent-polymer]
+  confidence: high
+  sources: [wp:Superabsorbent_polymer, wp:Sodium_polyacrylate]
+- id: hot-melt-compounding
+  name: Hot-melt adhesive compounding
+  inputs:
+    material: [styrene, butadiene, tall-oil, paraffin-wax, pyrolysis-gasoline]
+  outputs:
+    primary: [hot-melt-adhesive]
+  confidence: medium
+  sources: [wp:Hot-melt_adhesive]
+  notes: SBS block copolymer (styrene + butadiene) is blended with rosin-ester tackifier (from tall oil) or C5/C9 hydrocarbon resins (from pyrolysis gasoline) and wax.
+- id: silver-paste-production
+  name: Silver paste formulation
+  inputs:
+    material: [silver, soda-lime-glass, solvents]
+  outputs:
+    primary: [silver-paste]
+  confidence: medium
+  sources: [wp:Solar_cell]
+  notes: Solar is now one of the largest uses of silver. The glass frit lets the paste fire through the silicon nitride coating.

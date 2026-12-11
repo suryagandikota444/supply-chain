@@ -2,17 +2,21 @@
 
 A connected web of how things are made. Every good is broken down into the goods
 it is made from, and every process lists **all** of its outputs — including
-co-products, byproducts and waste. The first version traces ten everyday products:
+co-products, byproducts and waste. It currently traces twenty products:
 
 | Food | Technology | Everyday goods |
 |---|---|---|
 | Loaf of bread | Drip coffee maker | Wooden pencil |
 | Can of beer | LED light bulb | Bicycle |
 | Milk chocolate bar | 18650 lithium-ion cell | Cotton T-shirt |
-| | | Bar of soap |
+| Bag of roasted coffee | Solar panel | Bar of soap |
+| Block of cheddar cheese | USB-C phone charger | Running shoe |
+| Bottle of cola | Electric bicycle | Tube of toothpaste |
+| | | Ceramic mug |
+| | | Disposable diaper |
 
 They share hubs such as steel, aluminium, sulfuric acid, ammonia, paper and
-polyethylene, so they form one web instead of ten separate trees.
+polyethylene, so they form one web instead of twenty separate trees.
 
 ## Open the site
 
@@ -33,11 +37,13 @@ Then go to http://localhost:8000.
 
 ### What you can do
 
-- **Products**: the ten products, with upstream counts and example queries.
+- **Products**: the twenty products, with upstream counts and example queries.
 - **Good pages**: what a good is made by (with alternative recipes), what it is
   used in, its co-products, a local graph and an unfoldable supply tree.
 - **Full web**: the whole graph. Hide utility hubs, filter by domain, or focus on
   one good to see only its chain, laid out from raw materials (top) to the product (bottom).
+- **Flow**: a Sankey-style diagram per product, from raw materials (left) to the
+  product (right). There are no quantities, so band widths count links, not tonnage.
 - **Search**: goods, "what uses X" (inputs), "what produces X" (outputs) and processes.
 - **Query**: shortest path from A to B, shared inputs of several products, raw
   materials of X, and everything upstream or downstream of X.
@@ -56,8 +62,9 @@ scripts/
   build.py            validate data and write site/data/graph.json + graph.js
   verify_sources.py   fetch cited sources and check which links they mention
 site/                 the static website (vanilla JS + Cytoscape.js)
+pipeline/             scaffold for LLM-assisted data drafting with human review
 tests/smoke.js        Playwright smoke test of every page
-docs/                 data model and how to add a product
+docs/                 data model, how to add a product, the pipeline design
 ```
 
 ## Workflow
@@ -78,7 +85,8 @@ python3 scripts/verify_sources.py     # optional: re-check sources (needs intern
 python3 scripts/build.py && node tests/smoke.js /tmp/shots   # smoke test (needs playwright)
 ```
 
-See [docs/DATA_MODEL.md](docs/DATA_MODEL.md) and [docs/ADDING_A_PRODUCT.md](docs/ADDING_A_PRODUCT.md).
+See [docs/DATA_MODEL.md](docs/DATA_MODEL.md), [docs/ADDING_A_PRODUCT.md](docs/ADDING_A_PRODUCT.md)
+and [docs/PIPELINE.md](docs/PIPELINE.md) (LLM-assisted drafting, scaffold only).
 
 ## How trustworthy is the data?
 

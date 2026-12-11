@@ -118,3 +118,9 @@
   category: commodity
   description: Highly porous carbon from coconut shells, wood or coal; decolourises sugar and purifies water.
   wikipedia: Activated_carbon
+# --- added with products 11–20
+- id: fluff-pulp
+  name: Fluff pulp
+  category: commodity
+  description: Bulky bleached softwood kraft pulp dried in rolls and shredded into the absorbent core of diapers.
+  wikipedia: Fluff_pulp

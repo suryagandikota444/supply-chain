@@ -238,3 +238,127 @@
   category: commodity
   description: Pellets of neutralised fatty acid salts — the base that soap factories mill, scent and stamp.
   wikipedia: Soap
+# ================================================================ products 11–20
+- id: bag-of-coffee
+  name: Bag of roasted coffee
+  aliases: [coffee, ground coffee, coffee beans]
+  final: true
+  domains: [food]
+  category: product
+  description: A 340 g (12 oz) valve bag of roasted whole-bean arabica coffee.
+  wikipedia: Coffee
+- id: cheddar-cheese
+  name: Block of cheddar cheese
+  aliases: [cheese, cheddar]
+  final: true
+  domains: [food]
+  category: product
+  description: A vacuum-packed 225 g block of mild cheddar made from pasteurised cow's milk.
+  wikipedia: Cheddar_cheese
+- id: bottle-of-cola
+  name: Bottle of cola
+  aliases: [cola, soda, soft drink]
+  final: true
+  domains: [food]
+  category: product
+  description: A 500 ml PET bottle of caffeinated cola sweetened with high-fructose corn syrup.
+  wikipedia: Cola
+- id: solar-panel
+  name: Solar panel
+  aliases: [PV module, photovoltaic panel]
+  final: true
+  domains: [technology]
+  category: product
+  description: A 400 W, 108-cell monocrystalline silicon panel with a glass front and aluminium frame.
+  wikipedia: Solar_panel
+- id: usb-c-charger
+  name: USB-C phone charger
+  aliases: [phone charger, GaN charger, wall charger]
+  final: true
+  domains: [technology]
+  category: product
+  description: A compact 30 W GaN wall charger with a USB-C port.
+  wikipedia: Battery_charger
+- id: e-bike
+  name: Electric bicycle
+  aliases: [e-bike, pedelec]
+  final: true
+  domains: [technology]
+  category: product
+  description: A commuter e-bike — the bicycle's parts plus a rear hub motor, lithium-ion pack and controller.
+  wikipedia: Electric_bicycle
+- id: running-shoe
+  name: Running shoe
+  aliases: [sneaker, trainer]
+  final: true
+  domains: [everyday]
+  category: product
+  description: A road running shoe with a knit polyester upper, EVA foam midsole and rubber outsole.
+  wikipedia: Sneakers
+- id: toothpaste
+  name: Tube of toothpaste
+  aliases: [fluoride toothpaste]
+  final: true
+  domains: [everyday]
+  category: product
+  description: A 100 ml tube of fluoride toothpaste with a silica abrasive and mint flavour.
+  wikipedia: Toothpaste
+- id: ceramic-mug
+  name: Ceramic mug
+  aliases: [coffee mug, stoneware mug]
+  final: true
+  domains: [everyday]
+  category: product
+  description: A glazed stoneware mug, slip-cast and fired twice.
+  wikipedia: Mug
+- id: diaper
+  name: Disposable diaper
+  aliases: [nappy]
+  final: true
+  domains: [everyday]
+  category: product
+  description: A single-use baby diaper with a fluff-pulp and superabsorbent core between polypropylene and polyethylene sheets.
+  wikipedia: Diaper
+# components
+- id: coffee-bag
+  name: Coffee valve bag
+  domains: [components]
+  category: component
+  description: Laminated PET / aluminium foil / polyethylene bag with a one-way degassing valve.
+  wikipedia: Coffee_bag
+- id: pet-bottle
+  name: PET bottle and cap
+  domains: [components]
+  category: component
+  description: Stretch-blow-moulded PET bottle with a polyethylene cap and polypropylene label.
+  wikipedia: Plastic_bottle
+- id: cheese-packaging
+  name: Cheese vacuum pack
+  domains: [components]
+  category: component
+  description: Multilayer polyethylene/nylon barrier film that keeps oxygen out.
+  wikipedia: Vacuum_packing
+- id: shoe-upper
+  name: Shoe upper
+  domains: [components]
+  category: component
+  description: Knit polyester mesh with TPU overlays, foam collar lining and polyester laces.
+  wikipedia: Sneakers
+- id: eva-midsole
+  name: EVA foam midsole
+  domains: [components]
+  category: component
+  description: Compression-moulded foam of EVA with a chemical blowing agent; the cushioning layer.
+  wikipedia: Ethylene-vinyl_acetate
+- id: rubber-outsole
+  name: Rubber outsole
+  domains: [components]
+  category: component
+  description: Carbon rubber (natural + SBR, carbon black, silica) vulcanised in a mould.
+  wikipedia: Sneakers
+- id: toothpaste-tube
+  name: Laminated toothpaste tube
+  domains: [components]
+  category: component
+  description: Polyethylene laminate tube (often with a thin aluminium barrier) and polypropylene cap.
+  wikipedia: Collapsible_tube

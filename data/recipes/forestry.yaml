@@ -125,3 +125,14 @@
     primary: [activated-carbon]
   confidence: high
   sources: [wp:Activated_carbon]
+# --- added with products 11–20
+- id: fluff-pulp-production
+  name: Fluff pulp drying and reeling
+  inputs:
+    material: [bleached-pulp]
+    energy: [process-heat]
+  outputs:
+    primary: [fluff-pulp]
+  confidence: high
+  sources: [wp:Fluff_pulp]
+  notes: Made from long-fibre southern pine; dried as rolls rather than sheets and fluffed at the diaper factory.

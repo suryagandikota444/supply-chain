@@ -384,3 +384,36 @@
     co-product: [nickel]
   confidence: medium
   sources: [wp:Platinum_group, usgs:Platinum-Group_Metals]
+# --- added with products 11–20
+- id: neodymium-electrolysis
+  name: Rare earth molten-salt electrolysis
+  inputs:
+    material: [rare-earth-oxides, hydrofluoric-acid]
+    energy: [electricity]
+    consumable: [graphite-electrode]
+  outputs:
+    primary: [neodymium]
+    byproduct: [carbon-dioxide]
+  confidence: medium
+  sources: [wp:Neodymium, usgs:Rare_Earths]
+  notes: Neodymium-praseodymium oxide is reduced in a fluoride salt bath; almost all capacity is in China.
+- id: magnet-sintering
+  name: NdFeB magnet sintering
+  inputs:
+    material: [neodymium, steel-scrap, boric-acid, rare-earth-oxides, nickel]
+    energy: [electricity]
+    consumable: [argon]
+  outputs:
+    primary: [ndfeb-magnet]
+  confidence: medium
+  sources: [wp:Neodymium_magnet]
+  notes: Pure iron and ferroboron are melted with Nd(Pr) and a little dysprosium (a heavy rare earth), milled to powder, aligned in a magnetic field, sintered and nickel-plated. Steel scrap stands in for the electrolytic iron here.
+- id: electrical-steel-rolling
+  name: Electrical steel rolling and coating
+  inputs:
+    material: [steel, ferrosilicon, magnesium-oxide]
+    energy: [electricity]
+  outputs:
+    primary: [electrical-steel]
+  confidence: high
+  sources: [wp:Electrical_steel]

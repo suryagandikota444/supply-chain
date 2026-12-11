@@ -346,3 +346,22 @@
   category: intermediate
   description: Byproduct of titanium dioxide and steel pickling; used for water treatment and iron oxide pigments.
   wikipedia: Iron(II)_sulfate
+# --- added with products 11–20
+- id: neodymium
+  name: Neodymium metal
+  aliases: [NdPr metal]
+  category: commodity
+  description: Rare earth metal reduced from oxide by molten-salt electrolysis; the key ingredient of strong permanent magnets.
+  wikipedia: Neodymium
+- id: ndfeb-magnet
+  name: Neodymium magnet
+  aliases: [NdFeB magnet, rare-earth magnet]
+  category: component
+  description: Sintered neodymium-iron-boron magnet, nickel-plated; the strongest permanent magnets made.
+  wikipedia: Neodymium_magnet
+- id: electrical-steel
+  name: Electrical steel
+  aliases: [silicon steel, lamination steel]
+  category: commodity
+  description: Steel with about 3% silicon, rolled thin and coated; stacked into motor and transformer cores.
+  wikipedia: Electrical_steel

@@ -140,3 +140,28 @@
   category: commodity
   description: Commercial seed for planting; for grains, it is part of the previous harvest.
   wikipedia: Seed
+# --- added with products 11–20
+- id: coffee-cherries
+  name: Coffee cherries
+  aliases: [coffee fruit]
+  category: commodity
+  description: Red fruit of the coffee shrub (arabica or robusta); each holds two seeds — the coffee beans.
+  wikipedia: Coffee_production
+- id: citrus-fruit
+  name: Citrus fruit
+  aliases: [oranges]
+  category: commodity
+  description: Oranges and other citrus, mostly from Brazil and Florida when grown for juice processing.
+  wikipedia: Citrus
+- id: mint
+  name: Mint
+  aliases: [peppermint, spearmint]
+  category: commodity
+  description: Mint plants grown (largely in the US Pacific Northwest and India) to be distilled for their oil.
+  wikipedia: Peppermint
+- id: achiote-seeds
+  name: Achiote seeds
+  aliases: [annatto seeds]
+  category: commodity
+  description: Seeds of the achiote shrub; source of the orange food colour annatto.
+  wikipedia: Annatto

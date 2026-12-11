@@ -262,13 +262,13 @@
 - id: tire-manufacturing
   name: Tyre compounding, building and curing
   inputs:
-    material: [natural-rubber, sbr-rubber, carbon-black, silica-sand, sulfur, zinc-oxide, steel-wire, nylon]
+    material: [natural-rubber, sbr-rubber, carbon-black, precipitated-silica, sulfur, zinc-oxide, steel-wire, nylon]
     energy: [process-heat]
   outputs:
     primary: [bicycle-tire]
   confidence: high
   sources: [wp:Bicycle_tire, wp:Vulcanization]
-  notes: Silica here stands for precipitated silica filler (made from sand and soda ash). Zinc oxide activates sulfur vulcanisation.
+  notes: Precipitated silica reinforces the tread; zinc oxide activates sulfur vulcanisation.
 - id: inner-tube-manufacturing
   name: Inner tube extrusion and curing
   inputs:

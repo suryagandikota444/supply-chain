@@ -1,0 +1,45 @@
+# Example of a draft file as the pipeline stores it (pipeline/drafts/<target>.yaml).
+# The `draft` block is the model output (draft.schema.json); `meta` and `review`
+# are added by the pipeline and the reviewer.
+meta:
+  target: ceramic-tile
+  status: drafted            # queued → gathered → drafted → checked → approved | rejected → merged
+  created: 2026-12-11T00:00:00Z
+  model: claude-opus-5-5
+  sources_gathered: [wp:Tile, wp:Ceramic, usgs:Clays, usgs:Feldspar_and_Nepheline_Syenite]
+check:                       # written by `pipeline.py check`
+  schema_ok: true
+  unknown_ids: []
+  duplicate_of_existing: []
+  evidence: { links_total: 9, links_mentioned: 7 }
+review:                      # filled in by a person
+  reviewer: null
+  decision: null             # approve | reject | edit
+  comments: null
+draft:
+  target: ceramic-tile
+  recipes:
+    - id: tile-pressing-firing
+      name: Tile dry pressing, glazing and firing
+      inputs:
+        material: [ball-clay, kaolin, feldspar, silica-sand, ceramic-glaze, water]
+        energy: [natural-gas, electricity]
+        packaging: [corrugated-box]
+      outputs:
+        primary: [ceramic-tile]
+        waste: [ceramic-rejects]
+      confidence: high
+      sources: [wp:Tile, usgs:Clays]
+      notes: Spray-dried body powder is pressed, dried, glazed and fired once in a roller kiln.
+      quotes:
+        - source: wp:Tile
+          text: "…(example quote would go here)…"
+  new_goods:
+    - id: ceramic-tile
+      name: Ceramic floor tile
+      category: product
+      domains: [everyday]
+      description: A glazed porcelain floor tile.
+      wikipedia: Tile
+  open_questions:
+    - Should porcelain and ordinary ceramic tile be separate goods?

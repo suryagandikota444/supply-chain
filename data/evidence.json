@@ -1,8 +1,8 @@
 {
  "meta": {
-  "checked_at": "2026-12-11T01:28:15+00:00",
-  "edges_mentioned": 1082,
-  "edges_total": 1490,
+  "checked_at": "2026-12-11T03:17:40+00:00",
+  "edges_mentioned": 1349,
+  "edges_total": 1947,
   "method": "Each recipe input/output is searched (name, aliases, spelling variants) in the plain text of each source the recipe cites.",
   "sources": {
    "ifixit-coffee-maker": "not-fetched",
@@ -12,12 +12,15 @@
    "usgs:Boron": "fetched",
    "usgs:Bromine": "fetched",
    "usgs:Chromium": "fetched",
+   "usgs:Clays": "fetched",
    "usgs:Cobalt": "fetched",
    "usgs:Copper": "fetched",
+   "usgs:Feldspar_and_Nepheline_Syenite": "fetched",
    "usgs:Fluorspar": "fetched",
    "usgs:Gallium": "fetched",
    "usgs:Gold": "fetched",
    "usgs:Graphite": "fetched",
+   "usgs:Gypsum": "fetched",
    "usgs:Indium": "fetched",
    "usgs:Iron_Ore": "fetched",
    "usgs:Iron_and_Steel": "fetched",
@@ -40,6 +43,7 @@
    "wp:18650_battery": "fetched",
    "wp:Acetic_acid": "fetched",
    "wp:Acheson_process": "fetched",
+   "wp:Acrylic_acid": "fetched",
    "wp:Activated_carbon": "fetched",
    "wp:Adipic_acid": "fetched",
    "wp:Air_separation": "fetched",
@@ -50,12 +54,14 @@
    "wp:Aluminium_recycling": "fetched",
    "wp:Aluminum_electrolytic_capacitor": "fetched",
    "wp:Ammonia_production": "fetched",
+   "wp:Annatto": "fetched",
    "wp:Anode_slime": "fetched",
    "wp:Anthraquinone_process": "fetched",
    "wp:Argon_oxygen_decarburization": "fetched",
    "wp:Aroma_compound": "fetched",
    "wp:Ascorbic_acid": "fetched",
    "wp:Azo_compound": "fetched",
+   "wp:Azodicarbonamide": "fetched",
    "wp:BTX_(chemistry)": "fetched",
    "wp:Bagasse": "fetched",
    "wp:Baker's_yeast": "fetched",
@@ -63,6 +69,8 @@
    "wp:Barium_titanate": "fetched",
    "wp:Barley": "fetched",
    "wp:Basic_oxygen_steelmaking": "fetched",
+   "wp:Battery_charger": "fetched",
+   "wp:Battery_pack": "fetched",
    "wp:Battery_recycling": "fetched",
    "wp:Bayer_process": "fetched",
    "wp:Beer": "fetched",
@@ -91,20 +99,27 @@
    "wp:Brewer's_yeast": "fetched",
    "wp:Brewing": "fetched",
    "wp:Bromine": "fetched",
+   "wp:Brushless_DC_electric_motor": "fetched",
    "wp:Butyl_rubber": "fetched",
+   "wp:Caffeine": "fetched",
    "wp:Calcium_carbonate": "fetched",
    "wp:Calocedrus_decurrens": "fetched",
+   "wp:Caramel_color": "fetched",
    "wp:Carbon_black": "fetched",
    "wp:Carboxymethyl_cellulose": "fetched",
    "wp:Catalysis": "fetched",
    "wp:Catalytic_reforming": "fetched",
    "wp:Ceramic_capacitor": "fetched",
+   "wp:Ceramic_glaze": "fetched",
+   "wp:Cheddar_cheese": "fetched",
+   "wp:Cheesemaking": "fetched",
    "wp:Chloralkali_process": "fetched",
    "wp:Chlorine_dioxide": "fetched",
    "wp:Chocolate": "fetched",
    "wp:Chocolate_liquor": "fetched",
    "wp:Chorleywood_bread_process": "fetched",
    "wp:Chromium": "fetched",
+   "wp:Citrus": "fetched",
    "wp:Coal_tar": "fetched",
    "wp:Cobalt(II)_sulfate": "fetched",
    "wp:Cocoa_bean": "fetched",
@@ -112,8 +127,14 @@
    "wp:Cocoa_solids": "fetched",
    "wp:Coconut": "fetched",
    "wp:Coconut_oil": "fetched",
+   "wp:Coffee": "fetched",
+   "wp:Coffee_bag": "fetched",
+   "wp:Coffee_production": "fetched",
+   "wp:Coffee_roasting": "fetched",
    "wp:Coffeemaker": "fetched",
    "wp:Coke_(fuel)": "fetched",
+   "wp:Cola": "fetched",
+   "wp:Collapsible_tube": "fetched",
    "wp:Combing": "fetched",
    "wp:Conche": "fetched",
    "wp:Contact_process": "fetched",
@@ -128,10 +149,13 @@
    "wp:Cotton_gin": "fetched",
    "wp:Cotton_linters": "fetched",
    "wp:Cottonseed": "fetched",
+   "wp:Crystalline_silicon": "fetched",
    "wp:Cumene_process": "fetched",
    "wp:Czochralski_method": "fetched",
    "wp:Dairy_farming": "fetched",
+   "wp:Decaffeination": "fetched",
    "wp:Derailleur_gears": "fetched",
+   "wp:Diaper": "fetched",
    "wp:Die_casting": "fetched",
    "wp:Dimethyl_carbonate": "fetched",
    "wp:Direct_process": "fetched",
@@ -139,12 +163,15 @@
    "wp:Edison_screw": "fetched",
    "wp:Elaeis_guineensis": "fetched",
    "wp:Electric_arc_furnace": "fetched",
+   "wp:Electric_bicycle": "fetched",
+   "wp:Electrical_steel": "fetched",
    "wp:Electricity_generation": "fetched",
    "wp:Epichlorohydrin": "fetched",
    "wp:Epoxy": "fetched",
    "wp:Eraser": "fetched",
    "wp:Ethanol_fermentation": "fetched",
    "wp:Ethyl_acetate": "fetched",
+   "wp:Ethylene-vinyl_acetate": "fetched",
    "wp:Ethylene_carbonate": "fetched",
    "wp:Ethylene_glycol": "fetched",
    "wp:Ethylene_oxide": "fetched",
@@ -153,12 +180,14 @@
    "wp:FR-4": "fetched",
    "wp:Fabric_softener": "fetched",
    "wp:Factice": "fetched",
+   "wp:Fatty_alcohol": "fetched",
    "wp:Ferrite_(magnet)": "fetched",
    "wp:Ferrochrome": "fetched",
    "wp:Ferromanganese": "fetched",
    "wp:Ferrosilicon": "fetched",
    "wp:Flour": "fetched",
    "wp:Flour_treatment_agent": "fetched",
+   "wp:Fluff_pulp": "fetched",
    "wp:Fodder": "fetched",
    "wp:Formic_acid": "fetched",
    "wp:Froth_flotation": "fetched",
@@ -170,13 +199,17 @@
    "wp:Glycerol": "fetched",
    "wp:Gold_mining": "fetched",
    "wp:Graphite": "fetched",
+   "wp:Green_coffee": "fetched",
    "wp:Gristmill": "fetched",
    "wp:Haber_process": "fetched",
    "wp:Hall\u2013H\u00e9roult_process": "fetched",
    "wp:Heat_sink": "fetched",
    "wp:Heating_element": "fetched",
+   "wp:Hessian_fabric": "fetched",
    "wp:Hexane": "fetched",
+   "wp:High-fructose_corn_syrup": "fetched",
    "wp:Hops": "fetched",
+   "wp:Hot-melt_adhesive": "fetched",
    "wp:Hydrochloric_acid": "fetched",
    "wp:Hydrogen_fluoride": "fetched",
    "wp:Inductor": "fetched",
@@ -184,11 +217,14 @@
    "wp:Integrated_circuit_packaging": "fetched",
    "wp:Iron_oxide": "fetched",
    "wp:Jersey_(fabric)": "fetched",
+   "wp:Junction_box": "fetched",
+   "wp:Jute": "fetched",
    "wp:Knitting": "fetched",
    "wp:Kraft_process": "fetched",
    "wp:Kyropoulos_method": "fetched",
    "wp:LED_lamp": "fetched",
    "wp:Lacquer": "fetched",
+   "wp:Lactose": "fetched",
    "wp:Lecithin": "fetched",
    "wp:Light-emitting_diode": "fetched",
    "wp:Lime_(material)": "fetched",
@@ -205,21 +241,29 @@
    "wp:Malt": "fetched",
    "wp:Malting": "fetched",
    "wp:Manganese(II)_sulfate": "fetched",
+   "wp:Menthol": "fetched",
    "wp:Metalorganic_vapour-phase_epitaxy": "fetched",
    "wp:Methanol": "fetched",
    "wp:Methylene_diphenyl_diisocyanate": "fetched",
    "wp:Milk_chocolate": "fetched",
+   "wp:Motor_controller": "fetched",
+   "wp:Mug": "fetched",
    "wp:N-Methyl-2-pyrrolidone": "fetched",
    "wp:Natural-gas_processing": "fetched",
    "wp:Natural_rubber": "fetched",
+   "wp:Neodymium": "fetched",
+   "wp:Neodymium_magnet": "fetched",
    "wp:Nichrome": "fetched",
    "wp:Nickel": "fetched",
    "wp:Nickel(II)_sulfate": "fetched",
    "wp:Nitrocellulose": "fetched",
    "wp:Nitrogen_fertilizer": "fetched",
+   "wp:Nonwoven_fabric": "fetched",
    "wp:Nuclear_fuel_cycle": "fetched",
    "wp:Nylon_66": "fetched",
    "wp:Oil_refinery": "fetched",
+   "wp:Orange_juice": "fetched",
+   "wp:Orange_oil": "fetched",
    "wp:Ostwald_process": "fetched",
    "wp:P-Xylene": "fetched",
    "wp:Palm_kernel_oil": "fetched",
@@ -230,6 +274,7 @@
    "wp:Papermaking": "fetched",
    "wp:Paraffin_wax": "fetched",
    "wp:Pencil": "fetched",
+   "wp:Peppermint": "fetched",
    "wp:Pesticide": "fetched",
    "wp:Phosgene": "fetched",
    "wp:Phosphate_fertilizer": "fetched",
@@ -241,6 +286,8 @@
    "wp:Photoresist": "fetched",
    "wp:Pidgeon_process": "fetched",
    "wp:Pigment": "fetched",
+   "wp:Plaster": "fetched",
+   "wp:Plastic_bottle": "fetched",
    "wp:Plasticizer": "fetched",
    "wp:Plastisol": "fetched",
    "wp:Platinum_group": "fetched",
@@ -260,6 +307,7 @@
    "wp:Powder_coating": "fetched",
    "wp:Powdered_milk": "fetched",
    "wp:Power_cord": "fetched",
+   "wp:Precipitated_silica": "fetched",
    "wp:Printed_circuit_board": "fetched",
    "wp:Process_heat": "fetched",
    "wp:Propylene_oxide": "fetched",
@@ -270,8 +318,10 @@
    "wp:Recovery_boiler": "fetched",
    "wp:Red_mud": "fetched",
    "wp:Rendering_(animal_products)": "fetched",
+   "wp:Rennet": "fetched",
    "wp:Resistor": "fetched",
    "wp:Rolling_(metalworking)": "fetched",
+   "wp:Saccharin": "fetched",
    "wp:Salt": "fetched",
    "wp:Saponification": "fetched",
    "wp:Sapphire": "fetched",
@@ -281,45 +331,66 @@
    "wp:Seed": "fetched",
    "wp:Semiconductor_device_fabrication": "fetched",
    "wp:Separator_(electricity)": "fetched",
+   "wp:Shoemaking": "fetched",
    "wp:Silicon": "fetched",
    "wp:Silicone": "fetched",
+   "wp:Slipcasting": "fetched",
+   "wp:Sneakers": "fetched",
    "wp:Soap": "fetched",
    "wp:Soda\u2013lime_glass": "fetched",
+   "wp:Sodium_dodecyl_sulfate": "fetched",
+   "wp:Sodium_fluoride": "fetched",
+   "wp:Sodium_polyacrylate": "fetched",
+   "wp:Sodium_silicate": "fetched",
    "wp:Sodium_sulfide": "fetched",
    "wp:Softwood": "fetched",
+   "wp:Solar_cell": "fetched",
+   "wp:Solar_panel": "fetched",
    "wp:Solder": "fetched",
    "wp:Solvay_process": "fetched",
+   "wp:Sorbitol": "fetched",
    "wp:Soybean": "fetched",
    "wp:Soybean_meal": "fetched",
    "wp:Soybean_oil": "fetched",
+   "wp:Spandex": "fetched",
    "wp:Spinning_(textiles)": "fetched",
    "wp:Spodumene": "fetched",
    "wp:Stainless_steel": "fetched",
    "wp:Starch": "fetched",
+   "wp:Starter_culture": "fetched",
    "wp:Steam_cracking": "fetched",
    "wp:Steam_reforming": "fetched",
+   "wp:Stoneware": "fetched",
    "wp:Styrene": "fetched",
    "wp:Styrene-butadiene": "fetched",
    "wp:Sugar": "fetched",
    "wp:Sugar_beet": "fetched",
    "wp:Sugar_refinery": "fetched",
    "wp:Sugarcane": "fetched",
+   "wp:Superabsorbent_polymer": "fetched",
    "wp:Surface-mount_technology": "fetched",
    "wp:Switch": "fetched",
+   "wp:Switched-mode_power_supply": "fetched",
    "wp:T-shirt": "fetched",
    "wp:Tall_oil": "fetched",
    "wp:Tallow": "fetched",
+   "wp:Tempered_glass": "fetched",
    "wp:Terephthalic_acid": "fetched",
    "wp:Tetrabromobisphenol_A": "fetched",
    "wp:Textile_industry": "fetched",
    "wp:Thermal_cutoff": "fetched",
+   "wp:Thermoplastic_polyurethane": "fetched",
    "wp:Thermostat": "fetched",
    "wp:Tin": "fetched",
    "wp:Titanium_dioxide": "fetched",
+   "wp:Toothpaste": "fetched",
+   "wp:Transformer": "fetched",
    "wp:Trichlorosilane": "fetched",
    "wp:Trona": "fetched",
    "wp:Turpentine": "fetched",
+   "wp:USB-C": "fetched",
    "wp:Urea": "fetched",
+   "wp:Vacuum_packing": "fetched",
    "wp:Vanillin": "fetched",
    "wp:Vegetable_oil_refining": "fetched",
    "wp:Vinyl_acetate": "fetched",
@@ -327,6 +398,9 @@
    "wp:Vulcanization": "fetched",
    "wp:Wafer_(electronics)": "fetched",
    "wp:Wheat": "fetched",
+   "wp:Wheel_hub_motor": "fetched",
+   "wp:Whey": "fetched",
+   "wp:Whey_protein": "fetched",
    "wp:Wire_drawing": "fetched",
    "wp:Wort": "fetched",
    "wp:Yttrium_aluminium_garnet": "fetched",
@@ -344,6 +418,28 @@
    ],
    "methanol": [
     "wp:Acetic_acid"
+   ]
+  },
+  "achiote-farming": {
+   "achiote-seeds": [
+    "wp:Annatto"
+   ],
+   "water": [
+    "wp:Annatto"
+   ]
+  },
+  "acrylic-acid-production": {
+   "acetic-acid": [
+    "wp:Acrylic_acid"
+   ],
+   "acrylic-acid": [
+    "wp:Acrylic_acid"
+   ],
+   "catalysts": [
+    "wp:Acrylic_acid"
+   ],
+   "propylene": [
+    "wp:Acrylic_acid"
    ]
   },
   "air-separation": {
@@ -442,6 +538,14 @@
     "wp:Rolling_(metalworking)"
    ]
   },
+  "annatto-extraction": {
+   "achiote-seeds": [
+    "wp:Annatto"
+   ],
+   "annatto": [
+    "wp:Annatto"
+   ]
+  },
   "anode-baking": {
    "carbon-anode": [
     "wp:Hall\u2013H\u00e9roult_process"
@@ -504,6 +608,18 @@
     "wp:P-Xylene"
    ]
   },
+  "azodicarbonamide-production": {
+   "azodicarbonamide": [
+    "wp:Azodicarbonamide"
+   ],
+   "chlorine": [
+    "wp:Azodicarbonamide"
+   ],
+   "urea": [
+    "wp:Azodicarbonamide"
+   ]
+  },
+  "backsheet-lamination": {},
   "barium-titanate-synthesis": {
    "barium-titanate": [
     "wp:Barium_titanate"
@@ -571,6 +687,23 @@
    ],
    "hydrofluoric-acid": [
     "wp:Graphite"
+   ]
+  },
+  "battery-pack-assembly": {
+   "battery-pack": [
+    "wp:Battery_pack",
+    "wp:Electric_bicycle"
+   ],
+   "electricity": [
+    "wp:Battery_pack",
+    "wp:Electric_bicycle"
+   ],
+   "li-ion-cell": [
+    "wp:Battery_pack",
+    "wp:Electric_bicycle"
+   ],
+   "nickel": [
+    "wp:Electric_bicycle"
    ]
   },
   "battery-recycling": {
@@ -871,6 +1004,17 @@
     "wp:Butyl_rubber"
    ]
   },
+  "caffeine-synthesis": {
+   "ammonia": [
+    "wp:Caffeine"
+   ],
+   "caffeine": [
+    "wp:Caffeine"
+   ],
+   "urea": [
+    "wp:Caffeine"
+   ]
+  },
   "cam-calcination": {
    "electricity": [
     "wp:Lithium_nickel_manganese_cobalt_oxides"
@@ -919,6 +1063,20 @@
   "carafe-manufacturing": {
    "borosilicate-glass": [
     "wp:Borosilicate_glass"
+   ]
+  },
+  "caramel-color-production": {
+   "ammonia": [
+    "wp:Caramel_color"
+   ],
+   "caramel-color": [
+    "wp:Caramel_color"
+   ],
+   "process-heat": [
+    "wp:Caramel_color"
+   ],
+   "water": [
+    "wp:Caramel_color"
    ]
   },
   "carbon-activation": {
@@ -1095,6 +1253,66 @@
     "wp:Bicycle_chain"
    ]
   },
+  "charger-assembly": {
+   "electricity": [
+    "wp:Battery_charger",
+    "wp:Switched-mode_power_supply",
+    "wp:Gallium_nitride"
+   ],
+   "gan-transistor": [
+    "wp:Gallium_nitride"
+   ],
+   "passive-components": [
+    "wp:Switched-mode_power_supply"
+   ],
+   "transformer": [
+    "wp:Switched-mode_power_supply"
+   ],
+   "usb-c-charger": [
+    "wp:Battery_charger",
+    "wp:Switched-mode_power_supply",
+    "wp:Gallium_nitride"
+   ]
+  },
+  "cheddar-making": {
+   "annatto": [
+    "wp:Cheddar_cheese"
+   ],
+   "cheddar-cheese": [
+    "wp:Cheddar_cheese",
+    "wp:Cheesemaking",
+    "wp:Whey"
+   ],
+   "cheese-packaging": [
+    "wp:Cheddar_cheese"
+   ],
+   "process-heat": [
+    "wp:Whey"
+   ],
+   "raw-milk": [
+    "wp:Cheddar_cheese",
+    "wp:Cheesemaking",
+    "wp:Whey"
+   ],
+   "rennet": [
+    "wp:Cheddar_cheese",
+    "wp:Cheesemaking",
+    "wp:Whey"
+   ],
+   "salt": [
+    "wp:Cheddar_cheese",
+    "wp:Cheesemaking"
+   ],
+   "starter-cultures": [
+    "wp:Cheesemaking"
+   ],
+   "whey": [
+    "wp:Cheddar_cheese",
+    "wp:Cheesemaking",
+    "wp:Whey"
+   ]
+  },
+  "cheese-packaging-film": {},
   "chemical-recovery": {
    "black-liquor": [
     "wp:Recovery_boiler",
@@ -1207,6 +1425,36 @@
     "wp:Chromium"
    ]
   },
+  "citrus-farming": {
+   "citrus-fruit": [
+    "wp:Citrus",
+    "wp:Orange_juice"
+   ],
+   "water": [
+    "wp:Citrus",
+    "wp:Orange_juice"
+   ]
+  },
+  "citrus-processing": {
+   "citrus-fruit": [
+    "wp:Orange_juice",
+    "wp:Orange_oil"
+   ],
+   "citrus-oil": [
+    "wp:Orange_juice",
+    "wp:Orange_oil"
+   ],
+   "orange-juice": [
+    "wp:Orange_juice",
+    "wp:Orange_oil"
+   ],
+   "process-heat": [
+    "wp:Orange_juice"
+   ],
+   "water": [
+    "wp:Orange_juice"
+   ]
+  },
   "cmc-production": {
    "acetic-acid": [
     "wp:Carboxymethyl_cellulose"
@@ -1295,12 +1543,98 @@
     "wp:Coconut"
    ]
   },
+  "coffee-bag-converting": {
+   "coffee-bag": [
+    "wp:Coffee_bag"
+   ],
+   "polyethylene": [
+    "wp:Coffee_bag"
+   ]
+  },
+  "coffee-farming": {
+   "coffee-cherries": [
+    "wp:Coffee_production",
+    "wp:Coffee"
+   ],
+   "pesticides": [
+    "wp:Coffee_production",
+    "wp:Coffee"
+   ],
+   "sunlight": [
+    "wp:Coffee_production"
+   ],
+   "water": [
+    "wp:Coffee_production",
+    "wp:Coffee"
+   ]
+  },
   "coffee-maker-assembly": {
    "coffee-maker": [
     "wp:Coffeemaker"
    ],
    "paper": [
     "wp:Coffeemaker"
+   ]
+  },
+  "coffee-packing": {
+   "bag-of-coffee": [
+    "wp:Coffee_bag",
+    "wp:Coffee_roasting"
+   ],
+   "coffee-bag": [
+    "wp:Coffee_bag"
+   ],
+   "nitrogen": [
+    "wp:Coffee_roasting"
+   ],
+   "roasted-coffee": [
+    "wp:Coffee_roasting"
+   ]
+  },
+  "coffee-roasting": {
+   "carbon-dioxide": [
+    "wp:Coffee_roasting"
+   ],
+   "electricity": [
+    "wp:Coffee_roasting"
+   ],
+   "green-coffee": [
+    "wp:Coffee_roasting"
+   ],
+   "natural-gas": [
+    "wp:Coffee_roasting"
+   ],
+   "roasted-coffee": [
+    "wp:Coffee_roasting"
+   ]
+  },
+  "coffee-wet-processing": {
+   "coffee-cherries": [
+    "wp:Coffee_production",
+    "wp:Green_coffee"
+   ],
+   "coffee-husks": [
+    "wp:Coffee_production"
+   ],
+   "coffee-pulp": [
+    "wp:Coffee_production"
+   ],
+   "electricity": [
+    "wp:Coffee_production"
+   ],
+   "green-coffee": [
+    "wp:Coffee_production",
+    "wp:Green_coffee"
+   ],
+   "jute-sacks": [
+    "wp:Coffee_production"
+   ],
+   "sunlight": [
+    "wp:Coffee_production"
+   ],
+   "water": [
+    "wp:Coffee_production",
+    "wp:Green_coffee"
    ]
   },
   "coke-making": {
@@ -1318,6 +1652,47 @@
    ],
    "process-heat": [
     "wp:Coke_(fuel)"
+   ]
+  },
+  "cola-bottling": {
+   "activated-carbon": [
+    "wp:High-fructose_corn_syrup",
+    "wp:Phosphoric_acid"
+   ],
+   "bottle-of-cola": [
+    "wp:Cola",
+    "wp:High-fructose_corn_syrup",
+    "wp:Phosphoric_acid"
+   ],
+   "caffeine": [
+    "wp:Cola"
+   ],
+   "caramel-color": [
+    "wp:Cola"
+   ],
+   "cola-flavouring": [
+    "wp:Cola"
+   ],
+   "hfcs": [
+    "wp:Cola",
+    "wp:High-fructose_corn_syrup"
+   ],
+   "phosphoric-acid": [
+    "wp:Cola",
+    "wp:Phosphoric_acid"
+   ],
+   "water": [
+    "wp:Cola",
+    "wp:High-fructose_corn_syrup",
+    "wp:Phosphoric_acid"
+   ]
+  },
+  "cola-flavour-blending": {
+   "cola-flavouring": [
+    "wp:Cola"
+   ],
+   "phosphoric-acid": [
+    "wp:Cola"
    ]
   },
   "contact-process": {
@@ -1673,6 +2048,60 @@
     "wp:Dairy_farming"
    ]
   },
+  "decaffeination": {
+   "activated-carbon": [
+    "wp:Decaffeination",
+    "wp:Caffeine"
+   ],
+   "caffeine": [
+    "wp:Decaffeination",
+    "wp:Caffeine"
+   ],
+   "carbon-dioxide": [
+    "wp:Decaffeination",
+    "wp:Caffeine"
+   ],
+   "electricity": [
+    "wp:Caffeine"
+   ],
+   "green-coffee": [
+    "wp:Decaffeination",
+    "wp:Caffeine"
+   ],
+   "water": [
+    "wp:Decaffeination",
+    "wp:Caffeine"
+   ]
+  },
+  "diaper-converting": {
+   "diaper": [
+    "wp:Diaper",
+    "wp:Superabsorbent_polymer",
+    "wp:Fluff_pulp"
+   ],
+   "electricity": [
+    "wp:Superabsorbent_polymer"
+   ],
+   "fluff-pulp": [
+    "wp:Superabsorbent_polymer",
+    "wp:Fluff_pulp"
+   ],
+   "hot-melt-adhesive": [
+    "wp:Diaper"
+   ],
+   "nonwoven-fabric": [
+    "wp:Diaper"
+   ],
+   "polyethylene": [
+    "wp:Diaper",
+    "wp:Superabsorbent_polymer"
+   ],
+   "superabsorbent-polymer": [
+    "wp:Diaper",
+    "wp:Superabsorbent_polymer",
+    "wp:Fluff_pulp"
+   ]
+  },
   "drivetrain-manufacturing": {
    "aluminium-alloy": [
     "wp:Derailleur_gears"
@@ -1688,12 +2117,46 @@
     "wp:Bicycle_drivetrain_systems"
    ]
   },
+  "e-bike-assembly": {
+   "battery-pack": [
+    "wp:Electric_bicycle"
+   ],
+   "bicycle-tire": [
+    "wp:Electric_bicycle"
+   ],
+   "drivetrain": [
+    "wp:Electric_bicycle"
+   ],
+   "e-bike": [
+    "wp:Electric_bicycle"
+   ],
+   "fasteners": [
+    "wp:Electric_bicycle"
+   ],
+   "hub-motor": [
+    "wp:Electric_bicycle"
+   ],
+   "wheelset": [
+    "wp:Electric_bicycle"
+   ]
+  },
   "edta-production": {
    "ammonia": [
     "wp:Ethylenediaminetetraacetic_acid"
    ],
    "chelating-agents": [
     "wp:Ethylenediaminetetraacetic_acid"
+   ]
+  },
+  "elastane-spinning": {
+   "elastane": [
+    "wp:Spandex"
+   ],
+   "isocyanates": [
+    "wp:Spandex"
+   ],
+   "solvents": [
+    "wp:Spandex"
    ]
   },
   "electric-arc-steelmaking": {
@@ -1717,6 +2180,20 @@
    ],
    "steel-scrap": [
     "wp:Electric_arc_furnace"
+   ]
+  },
+  "electrical-steel-rolling": {
+   "electrical-steel": [
+    "wp:Electrical_steel"
+   ],
+   "electricity": [
+    "wp:Electrical_steel"
+   ],
+   "ferrosilicon": [
+    "wp:Electrical_steel"
+   ],
+   "steel": [
+    "wp:Electrical_steel"
    ]
   },
   "electricity-generation": {
@@ -1870,6 +2347,17 @@
     "wp:Ethylene_glycol"
    ]
   },
+  "eva-copolymerisation": {
+   "ethylene": [
+    "wp:Ethylene-vinyl_acetate"
+   ],
+   "eva": [
+    "wp:Ethylene-vinyl_acetate"
+   ],
+   "vinyl-acetate": [
+    "wp:Ethylene-vinyl_acetate"
+   ]
+  },
   "factice-making": {
    "factice": [
     "wp:Factice"
@@ -1892,6 +2380,17 @@
    "zinc": [
     "wp:Screw",
     "wp:Galvanization"
+   ]
+  },
+  "fatty-alcohol-production": {
+   "coconut-oil": [
+    "wp:Fatty_alcohol"
+   ],
+   "fatty-alcohols": [
+    "wp:Fatty_alcohol"
+   ],
+   "palm-kernel-oil": [
+    "wp:Fatty_alcohol"
    ]
   },
   "fermentation-and-conditioning": {
@@ -2000,6 +2499,14 @@
     "wp:Gristmill"
    ]
   },
+  "fluff-pulp-production": {
+   "bleached-pulp": [
+    "wp:Fluff_pulp"
+   ],
+   "fluff-pulp": [
+    "wp:Fluff_pulp"
+   ]
+  },
   "food-additive-fermentation": {
    "food-additives": [
     "wp:Flour_treatment_agent",
@@ -2032,6 +2539,29 @@
     "wp:Turpentine"
    ]
   },
+  "gan-device-fabrication": {
+   "aluminium": [
+    "wp:Gallium_nitride"
+   ],
+   "ammonia": [
+    "wp:Gallium_nitride"
+   ],
+   "electricity": [
+    "wp:Gallium_nitride"
+   ],
+   "gallium": [
+    "wp:Gallium_nitride"
+   ],
+   "gan-transistor": [
+    "wp:Gallium_nitride"
+   ],
+   "hydrogen": [
+    "wp:Gallium_nitride"
+   ],
+   "silicon-wafer": [
+    "wp:Gallium_nitride"
+   ]
+  },
   "glass-fiber-drawing": {
    "glass-fiber": [
     "wp:Glass_fiber"
@@ -2043,6 +2573,27 @@
    ],
    "soda-lime-glass": [
     "wp:Glass_recycling"
+   ]
+  },
+  "glaze-preparation": {
+   "ceramic-glaze": [
+    "wp:Ceramic_glaze"
+   ],
+   "electricity": [
+    "wp:Ceramic_glaze"
+   ],
+   "feldspar": [
+    "wp:Ceramic_glaze",
+    "usgs:Feldspar_and_Nepheline_Syenite"
+   ],
+   "kaolin": [
+    "wp:Ceramic_glaze"
+   ],
+   "silica-sand": [
+    "usgs:Feldspar_and_Nepheline_Syenite"
+   ],
+   "water": [
+    "wp:Ceramic_glaze"
    ]
   },
   "gold-mining": {
@@ -2191,6 +2742,26 @@
     "wp:Hydrogen_fluoride"
    ]
   },
+  "hfcs-production": {
+   "activated-carbon": [
+    "wp:High-fructose_corn_syrup"
+   ],
+   "food-additives": [
+    "wp:High-fructose_corn_syrup"
+   ],
+   "hfcs": [
+    "wp:High-fructose_corn_syrup"
+   ],
+   "process-heat": [
+    "wp:High-fructose_corn_syrup"
+   ],
+   "starch": [
+    "wp:High-fructose_corn_syrup"
+   ],
+   "water": [
+    "wp:High-fructose_corn_syrup"
+   ]
+  },
   "hop-farming": {
    "hops": [
     "wp:Hops"
@@ -2200,6 +2771,41 @@
    ],
    "water": [
     "wp:Hops"
+   ]
+  },
+  "hot-melt-compounding": {
+   "butadiene": [
+    "wp:Hot-melt_adhesive"
+   ],
+   "hot-melt-adhesive": [
+    "wp:Hot-melt_adhesive"
+   ],
+   "paraffin-wax": [
+    "wp:Hot-melt_adhesive"
+   ],
+   "styrene": [
+    "wp:Hot-melt_adhesive"
+   ]
+  },
+  "hub-motor-manufacturing": {
+   "bearings": [
+    "wp:Brushless_DC_electric_motor"
+   ],
+   "copper-wire": [
+    "wp:Brushless_DC_electric_motor"
+   ],
+   "electricity": [
+    "wp:Wheel_hub_motor",
+    "wp:Brushless_DC_electric_motor"
+   ],
+   "hub-motor": [
+    "wp:Wheel_hub_motor"
+   ],
+   "ndfeb-magnet": [
+    "wp:Brushless_DC_electric_motor"
+   ],
+   "nylon": [
+    "wp:Brushless_DC_electric_motor"
    ]
   },
   "inductor-winding": {
@@ -2304,6 +2910,29 @@
    ],
    "phosgene": [
     "wp:Methylene_diphenyl_diisocyanate"
+   ]
+  },
+  "junction-box-assembly": {
+   "junction-box": [
+    "wp:Junction_box",
+    "wp:Solar_panel"
+   ]
+  },
+  "jute-growing-retting": {
+   "jute": [
+    "wp:Jute"
+   ],
+   "water": [
+    "wp:Jute"
+   ]
+  },
+  "jute-weaving": {
+   "jute": [
+    "wp:Jute",
+    "wp:Hessian_fabric"
+   ],
+   "jute-sacks": [
+    "wp:Hessian_fabric"
    ]
   },
   "knitting": {
@@ -2519,6 +3148,20 @@
     "wp:Magnesium_oxide"
    ]
   },
+  "magnet-sintering": {
+   "electricity": [
+    "wp:Neodymium_magnet"
+   ],
+   "ndfeb-magnet": [
+    "wp:Neodymium_magnet"
+   ],
+   "neodymium": [
+    "wp:Neodymium_magnet"
+   ],
+   "nickel": [
+    "wp:Neodymium_magnet"
+   ]
+  },
   "malting": {
    "barley": [
     "wp:Malting",
@@ -2609,6 +3252,15 @@
     "wp:Methanol"
    ]
   },
+  "midsole-moulding": {
+   "azodicarbonamide": [
+    "wp:Azodicarbonamide"
+   ],
+   "eva": [
+    "wp:Ethylene-vinyl_acetate",
+    "wp:Azodicarbonamide"
+   ]
+  },
   "milk-chocolate-making": {
    "cocoa-butter": [
     "wp:Milk_chocolate",
@@ -2659,6 +3311,89 @@
     "wp:Powdered_milk"
    ]
   },
+  "mint-distillation": {
+   "mint": [
+    "wp:Peppermint",
+    "wp:Menthol"
+   ],
+   "mint-oil": [
+    "wp:Peppermint",
+    "wp:Menthol"
+   ],
+   "process-heat": [
+    "wp:Menthol"
+   ],
+   "water": [
+    "wp:Peppermint",
+    "wp:Menthol"
+   ]
+  },
+  "mint-farming": {
+   "mint": [
+    "wp:Peppermint"
+   ],
+   "pesticides": [
+    "wp:Peppermint"
+   ],
+   "water": [
+    "wp:Peppermint"
+   ]
+  },
+  "motor-controller-assembly": {
+   "integrated-circuit": [
+    "wp:Electric_bicycle"
+   ],
+   "motor-controller": [
+    "wp:Motor_controller"
+   ]
+  },
+  "mug-making": {
+   "ball-clay": [
+    "wp:Stoneware",
+    "usgs:Clays"
+   ],
+   "ceramic-glaze": [
+    "wp:Stoneware",
+    "wp:Ceramic_glaze"
+   ],
+   "ceramic-mug": [
+    "wp:Mug"
+   ],
+   "ceramic-rejects": [
+    "wp:Stoneware"
+   ],
+   "electricity": [
+    "wp:Ceramic_glaze"
+   ],
+   "feldspar": [
+    "wp:Stoneware",
+    "wp:Ceramic_glaze"
+   ],
+   "kaolin": [
+    "wp:Stoneware",
+    "wp:Ceramic_glaze",
+    "usgs:Clays"
+   ],
+   "natural-gas": [
+    "wp:Ceramic_glaze"
+   ],
+   "paper": [
+    "wp:Mug",
+    "usgs:Clays"
+   ],
+   "plaster-of-paris": [
+    "wp:Slipcasting"
+   ],
+   "sodium-silicate": [
+    "wp:Slipcasting"
+   ],
+   "water": [
+    "wp:Mug",
+    "wp:Stoneware",
+    "wp:Slipcasting",
+    "wp:Ceramic_glaze"
+   ]
+  },
   "natural-gas-processing": {
    "carbon-dioxide": [
     "wp:Natural-gas_processing"
@@ -2677,6 +3412,21 @@
    ],
    "sulfur": [
     "wp:Natural-gas_processing"
+   ]
+  },
+  "neodymium-electrolysis": {
+   "carbon-dioxide": [
+    "wp:Neodymium"
+   ],
+   "electricity": [
+    "wp:Neodymium"
+   ],
+   "neodymium": [
+    "wp:Neodymium",
+    "usgs:Rare_Earths"
+   ],
+   "rare-earth-oxides": [
+    "usgs:Rare_Earths"
    ]
   },
   "nichrome-production": {
@@ -2763,6 +3513,14 @@
   "nmp-production": {
    "nmp-solvent": [
     "wp:N-Methyl-2-pyrrolidone"
+   ]
+  },
+  "nonwoven-spunbonding": {
+   "nonwoven-fabric": [
+    "wp:Nonwoven_fabric"
+   ],
+   "polypropylene": [
+    "wp:Nonwoven_fabric"
    ]
   },
   "nuclear-fuel-cycle": {
@@ -2852,6 +3610,25 @@
    ],
    "water": [
     "wp:Ostwald_process"
+   ]
+  },
+  "outsole-moulding": {
+   "natural-rubber": [
+    "wp:Sneakers",
+    "wp:Vulcanization"
+   ],
+   "process-heat": [
+    "wp:Vulcanization"
+   ],
+   "sbr-rubber": [
+    "wp:Sneakers",
+    "wp:Vulcanization"
+   ],
+   "sulfur": [
+    "wp:Vulcanization"
+   ],
+   "zinc-oxide": [
+    "wp:Vulcanization"
    ]
   },
   "palm-kernel-crushing": {
@@ -3077,6 +3854,27 @@
     "wp:Pesticide"
    ]
   },
+  "pet-bottle-making": {
+   "electricity": [
+    "wp:Polyethylene_terephthalate"
+   ],
+   "pet": [
+    "wp:Plastic_bottle",
+    "wp:Polyethylene_terephthalate"
+   ],
+   "pet-bottle": [
+    "wp:Plastic_bottle",
+    "wp:Polyethylene_terephthalate"
+   ],
+   "polyethylene": [
+    "wp:Plastic_bottle",
+    "wp:Polyethylene_terephthalate"
+   ],
+   "polypropylene": [
+    "wp:Plastic_bottle",
+    "wp:Polyethylene_terephthalate"
+   ]
+  },
   "pet-polymerisation": {
    "ethylene-glycol": [
     "wp:Polyethylene_terephthalate"
@@ -3162,6 +3960,18 @@
    ],
    "slag": [
     "wp:Pidgeon_process"
+   ]
+  },
+  "plaster-calcining": {
+   "gypsum": [
+    "wp:Plaster",
+    "usgs:Gypsum"
+   ],
+   "plaster-of-paris": [
+    "wp:Plaster"
+   ],
+   "process-heat": [
+    "wp:Plaster"
    ]
   },
   "plasticizer-production": {
@@ -3449,6 +4259,14 @@
     "wp:Tallow"
    ]
   },
+  "rennet-fermentation": {
+   "rennet": [
+    "wp:Rennet"
+   ],
+   "water": [
+    "wp:Rennet"
+   ]
+  },
   "rubber-tapping": {
    "formic-acid": [
     "wp:Natural_rubber"
@@ -3461,6 +4279,20 @@
    ],
    "water": [
     "wp:Natural_rubber"
+   ]
+  },
+  "saccharin-synthesis": {
+   "ammonia": [
+    "wp:Saccharin"
+   ],
+   "chlorine": [
+    "wp:Saccharin"
+   ],
+   "reformate": [
+    "wp:Saccharin"
+   ],
+   "saccharin": [
+    "wp:Saccharin"
    ]
   },
   "saddle-manufacturing": {
@@ -3483,6 +4315,30 @@
    "water": [
     "wp:Salt",
     "usgs:Salt"
+   ]
+  },
+  "sap-polymerisation": {
+   "acrylic-acid": [
+    "wp:Superabsorbent_polymer",
+    "wp:Sodium_polyacrylate"
+   ],
+   "electricity": [
+    "wp:Superabsorbent_polymer"
+   ],
+   "process-heat": [
+    "wp:Sodium_polyacrylate"
+   ],
+   "sodium-hydroxide": [
+    "wp:Superabsorbent_polymer",
+    "wp:Sodium_polyacrylate"
+   ],
+   "superabsorbent-polymer": [
+    "wp:Superabsorbent_polymer",
+    "wp:Sodium_polyacrylate"
+   ],
+   "water": [
+    "wp:Superabsorbent_polymer",
+    "wp:Sodium_polyacrylate"
    ]
   },
   "saponification": {
@@ -3614,6 +4470,34 @@
     "wp:Separator_(electricity)"
    ]
   },
+  "shoe-lasting": {
+   "electricity": [
+    "wp:Shoemaking"
+   ],
+   "polyester-fiber": [
+    "wp:Shoemaking"
+   ],
+   "process-heat": [
+    "wp:Shoemaking"
+   ],
+   "running-shoe": [
+    "wp:Sneakers"
+   ]
+  },
+  "shoe-upper-making": {
+   "electricity": [
+    "wp:Thermoplastic_polyurethane"
+   ],
+   "polyester-fiber": [
+    "wp:Thermoplastic_polyurethane"
+   ],
+   "polyurethane": [
+    "wp:Thermoplastic_polyurethane"
+   ],
+   "tpu": [
+    "wp:Thermoplastic_polyurethane"
+   ]
+  },
   "siemens-process": {
    "electricity": [
     "wp:Polycrystalline_silicon"
@@ -3636,6 +4520,20 @@
    "silicon-tetrachloride": [
     "wp:Polycrystalline_silicon",
     "wp:Trichlorosilane"
+   ]
+  },
+  "silica-precipitation": {
+   "precipitated-silica": [
+    "wp:Precipitated_silica"
+   ],
+   "sodium-silicate": [
+    "wp:Precipitated_silica"
+   ],
+   "sulfuric-acid": [
+    "wp:Precipitated_silica"
+   ],
+   "water": [
+    "wp:Precipitated_silica"
    ]
   },
   "silicon-smelting": {
@@ -3667,6 +4565,14 @@
     "wp:Direct_process"
    ]
   },
+  "silver-paste-production": {
+   "silver": [
+    "wp:Solar_cell"
+   ],
+   "solvents": [
+    "wp:Solar_cell"
+   ]
+  },
   "slat-making": {
    "cedar-logs": [
     "wp:Calocedrus_decurrens"
@@ -3676,6 +4582,17 @@
    ],
    "paraffin-wax": [
     "wp:Pencil"
+   ]
+  },
+  "sls-production": {
+   "fatty-alcohols": [
+    "wp:Sodium_dodecyl_sulfate"
+   ],
+   "sls": [
+    "wp:Sodium_dodecyl_sulfate"
+   ],
+   "sulfur": [
+    "wp:Sodium_dodecyl_sulfate"
    ]
   },
   "smt-assembly": {
@@ -3732,6 +4649,34 @@
     "wp:Soda\u2013lime_glass"
    ]
   },
+  "sodium-fluoride-production": {
+   "hydrofluoric-acid": [
+    "wp:Sodium_fluoride"
+   ],
+   "sodium-fluoride": [
+    "wp:Sodium_fluoride"
+   ],
+   "sodium-hydroxide": [
+    "wp:Sodium_fluoride"
+   ]
+  },
+  "sodium-silicate-production": {
+   "carbon-dioxide": [
+    "wp:Sodium_silicate"
+   ],
+   "natural-gas": [
+    "wp:Sodium_silicate"
+   ],
+   "silica-sand": [
+    "wp:Sodium_silicate"
+   ],
+   "soda-ash": [
+    "wp:Sodium_silicate"
+   ],
+   "sodium-silicate": [
+    "wp:Sodium_silicate"
+   ]
+  },
   "sodium-sulfide-production": {
    "coal": [
     "wp:Sodium_sulfide"
@@ -3753,6 +4698,53 @@
    "standing-timber": [
     "wp:Logging",
     "wp:Softwood"
+   ]
+  },
+  "solar-cell-processing": {
+   "aluminium": [
+    "wp:Solar_cell",
+    "wp:Crystalline_silicon"
+   ],
+   "electricity": [
+    "wp:Solar_cell",
+    "wp:Crystalline_silicon"
+   ],
+   "silicon-wafer": [
+    "wp:Solar_cell",
+    "wp:Crystalline_silicon"
+   ],
+   "sodium-hydroxide": [
+    "wp:Crystalline_silicon"
+   ],
+   "solar-cell": [
+    "wp:Solar_cell",
+    "wp:Crystalline_silicon"
+   ]
+  },
+  "solar-glass-making": {
+   "electricity": [
+    "wp:Solar_panel"
+   ],
+   "natural-gas": [
+    "wp:Solar_panel"
+   ]
+  },
+  "solar-panel-assembly": {
+   "electricity": [
+    "wp:Solar_panel"
+   ],
+   "eva": [
+    "wp:Ethylene-vinyl_acetate"
+   ],
+   "junction-box": [
+    "wp:Solar_panel"
+   ],
+   "solar-cell": [
+    "wp:Solar_panel",
+    "wp:Ethylene-vinyl_acetate"
+   ],
+   "solar-panel": [
+    "wp:Solar_panel"
    ]
   },
   "solder-alloying": {
@@ -3795,6 +4787,20 @@
    ],
    "solvents": [
     "wp:Ethyl_acetate"
+   ]
+  },
+  "sorbitol-production": {
+   "catalysts": [
+    "wp:Sorbitol"
+   ],
+   "hydrogen": [
+    "wp:Sorbitol"
+   ],
+   "sorbitol": [
+    "wp:Sorbitol"
+   ],
+   "starch": [
+    "wp:Sorbitol"
    ]
   },
   "soybean-crushing": {
@@ -3893,6 +4899,11 @@
    ],
    "steel-scrap": [
     "wp:Stainless_steel"
+   ]
+  },
+  "starter-culture-production": {
+   "starter-cultures": [
+    "wp:Starter_culture"
    ]
   },
   "steam-cracking": {
@@ -4237,9 +5248,6 @@
     "wp:Bicycle_tire",
     "wp:Vulcanization"
    ],
-   "silica-sand": [
-    "wp:Bicycle_tire"
-   ],
    "steel-wire": [
     "wp:Bicycle_tire"
    ],
@@ -4250,6 +5258,73 @@
    "zinc-oxide": [
     "wp:Bicycle_tire",
     "wp:Vulcanization"
+   ]
+  },
+  "toothpaste-making": {
+   "electricity": [
+    "wp:Toothpaste"
+   ],
+   "glycerin": [
+    "wp:Toothpaste"
+   ],
+   "mint-oil": [
+    "wp:Toothpaste"
+   ],
+   "sls": [
+    "wp:Toothpaste"
+   ],
+   "sodium-fluoride": [
+    "wp:Toothpaste",
+    "wp:Sodium_fluoride"
+   ],
+   "sorbitol": [
+    "wp:Toothpaste",
+    "wp:Sorbitol"
+   ],
+   "toothpaste": [
+    "wp:Toothpaste",
+    "wp:Sodium_fluoride",
+    "wp:Sorbitol"
+   ],
+   "toothpaste-tube": [
+    "wp:Toothpaste"
+   ],
+   "water": [
+    "wp:Toothpaste",
+    "wp:Sodium_fluoride",
+    "wp:Sorbitol"
+   ]
+  },
+  "toothpaste-tube-making": {
+   "polyethylene": [
+    "wp:Collapsible_tube"
+   ],
+   "toothpaste-tube": [
+    "wp:Collapsible_tube"
+   ]
+  },
+  "tpu-production": {
+   "isocyanates": [
+    "wp:Thermoplastic_polyurethane"
+   ],
+   "tpu": [
+    "wp:Thermoplastic_polyurethane"
+   ]
+  },
+  "transformer-winding": {
+   "copper-wire": [
+    "wp:Transformer"
+   ],
+   "ferrite": [
+    "wp:Transformer",
+    "wp:Switched-mode_power_supply"
+   ],
+   "nylon": [
+    "wp:Switched-mode_power_supply"
+   ],
+   "transformer": [
+    "wp:Transformer",
+    "wp:Switched-mode_power_supply"
    ]
   },
   "trona-refining": {
@@ -4293,6 +5368,11 @@
    ],
    "urea": [
     "wp:Urea"
+   ]
+  },
+  "usb-c-connector-making": {
+   "usb-c-connector": [
+    "wp:USB-C"
    ]
   },
   "vam-production": {
@@ -4383,6 +5463,30 @@
    ],
    "wheelset": [
     "wp:Bicycle_wheel"
+   ]
+  },
+  "whey-processing": {
+   "electricity": [
+    "wp:Lactose"
+   ],
+   "lactose": [
+    "wp:Whey_protein",
+    "wp:Lactose",
+    "wp:Whey"
+   ],
+   "process-heat": [
+    "wp:Whey_protein",
+    "wp:Lactose",
+    "wp:Whey"
+   ],
+   "whey": [
+    "wp:Whey_protein",
+    "wp:Lactose",
+    "wp:Whey"
+   ],
+   "whey-protein": [
+    "wp:Whey_protein",
+    "wp:Whey"
    ]
   },
   "wire-drawing-steel": {

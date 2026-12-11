@@ -1,0 +1,270 @@
+# Final assembly of products 11–20 and their specific components.
+# ---------------------------------------------------------------- coffee
+- id: coffee-bag-converting
+  name: Laminating and converting valve bags
+  inputs:
+    material: [pet, aluminium-foil, polyethylene, organic-pigments]
+  outputs:
+    primary: [coffee-bag]
+  confidence: high
+  sources: [wp:Coffee_bag]
+- id: coffee-packing
+  name: Coffee packing with nitrogen flush
+  inputs:
+    material: [roasted-coffee, nitrogen]
+    packaging: [coffee-bag, corrugated-box]
+  outputs:
+    primary: [bag-of-coffee]
+  confidence: high
+  sources: [wp:Coffee_bag, wp:Coffee_roasting]
+# ---------------------------------------------------------------- cheddar
+- id: cheese-packaging-film
+  name: Barrier film extrusion
+  inputs:
+    material: [polyethylene, nylon]
+  outputs:
+    primary: [cheese-packaging]
+  confidence: medium
+  sources: [wp:Vacuum_packing]
+- id: cheddar-making
+  name: Cheddar making (curdling, cheddaring, pressing, ageing)
+  inputs:
+    material: [raw-milk, starter-cultures, rennet, salt, annatto, calcium-chloride]
+    energy: [process-heat, electricity]
+    packaging: [cheese-packaging, corrugated-box]
+  outputs:
+    primary: [cheddar-cheese]
+    co-product: [whey]
+  confidence: high
+  sources: [wp:Cheddar_cheese, wp:Cheesemaking, wp:Whey]
+  notes: About 10 kg of milk makes 1 kg of cheese — the other ~9 kg is whey. Milk is pasteurised first; annatto is only used in orange cheddar.
+# ---------------------------------------------------------------- cola
+- id: pet-bottle-making
+  name: Preform moulding and stretch blow moulding
+  inputs:
+    material: [pet, polyethylene, polypropylene, organic-pigments]
+    energy: [electricity]
+  outputs:
+    primary: [pet-bottle]
+  confidence: high
+  sources: [wp:Plastic_bottle, wp:Polyethylene_terephthalate]
+  notes: PET bottle, polyethylene cap and polypropylene film label.
+- id: cola-bottling
+  name: Syrup mixing, carbonation and bottling
+  inputs:
+    material: [water, hfcs, carbon-dioxide, caramel-color, phosphoric-acid, caffeine, cola-flavouring]
+    consumable: [activated-carbon]
+    energy: [electricity]
+    packaging: [pet-bottle, polyethylene, corrugated-box]
+  outputs:
+    primary: [bottle-of-cola]
+  confidence: high
+  sources: [wp:Cola, wp:High-fructose_corn_syrup, wp:Phosphoric_acid]
+  notes: Water is filtered and treated first. In Mexico and Europe, cane or beet sugar often replaces HFCS.
+# ---------------------------------------------------------------- solar panel
+- id: solar-cell-processing
+  name: Solar cell processing (texturing, diffusion, coating, metallisation)
+  inputs:
+    material: [silicon-wafer, silver-paste, aluminium, phosphorus-pentachloride, ammonia]
+    consumable: [hydrofluoric-acid, nitric-acid, sodium-hydroxide, nitrogen]
+    energy: [electricity]
+  outputs:
+    primary: [solar-cell]
+  confidence: high
+  sources: [wp:Solar_cell, wp:Crystalline_silicon]
+  notes: Wafers are etched to a light-trapping texture, phosphorus-doped (POCl3), coated with silicon nitride (from silane + ammonia), then screen-printed with silver (front) and aluminium (back) and fired.
+- id: backsheet-lamination
+  name: Backsheet lamination
+  inputs:
+    material: [pet, pvdf, polyethylene]
+  outputs:
+    primary: [pv-backsheet]
+  confidence: medium
+  sources: [wp:Solar_panel]
+- id: junction-box-assembly
+  name: Junction box assembly
+  inputs:
+    material: [polycarbonate, integrated-circuit, copper-wire, pvc, brass, silicone]
+  outputs:
+    primary: [junction-box]
+  confidence: medium
+  sources: [wp:Junction_box, wp:Solar_panel]
+  notes: Bypass diodes (semiconductor devices) prevent shaded cells from overheating.
+- id: solar-panel-assembly
+  name: Stringing, lamination and framing
+  inputs:
+    material: [solar-cell, solar-glass, eva, pv-backsheet, copper-wire, tin, aluminium-extrusion, junction-box, silicone]
+    energy: [electricity]
+    packaging: [corrugated-box, lumber]
+  outputs:
+    primary: [solar-panel]
+  confidence: high
+  sources: [wp:Solar_panel, wp:Ethylene-vinyl_acetate]
+  notes: Cells are soldered into strings with tin-coated copper ribbon, sandwiched glass/EVA/cells/EVA/backsheet and laminated under heat and vacuum, then framed. Panels ship stacked on wooden pallets.
+# ---------------------------------------------------------------- USB-C charger
+- id: gan-device-fabrication
+  name: GaN-on-silicon transistor fabrication
+  inputs:
+    material: [silicon-wafer, gallium, ammonia, aluminium, gold, epoxy-resin, copper]
+    consumable: [semiconductor-process-chemicals, hydrogen]
+    energy: [electricity]
+  outputs:
+    primary: [gan-transistor]
+  confidence: medium
+  sources: [wp:Gallium_nitride]
+  notes: Aluminium gallium nitride / gallium nitride layers are grown by MOCVD on large silicon wafers, then processed and packaged.
+- id: transformer-winding
+  name: Transformer winding
+  inputs:
+    material: [copper-wire, ferrite, pet, nylon]
+  outputs:
+    primary: [transformer]
+  confidence: high
+  sources: [wp:Transformer, wp:Switched-mode_power_supply]
+- id: usb-c-connector-making
+  name: USB-C connector stamping, plating and moulding
+  inputs:
+    material: [stainless-steel, brass, gold, nickel, nylon]
+  outputs:
+    primary: [usb-c-connector]
+  confidence: medium
+  sources: [wp:USB-C]
+  notes: Contacts are a copper alloy (here brass) plated with nickel and gold; the insulator is a high-temperature polymer (LCP or nylon).
+- id: charger-assembly
+  name: Charger assembly
+  inputs:
+    material: [pcba, gan-transistor, transformer, passive-components, usb-c-connector, polycarbonate, brass, solder]
+    energy: [electricity]
+    packaging: [paperboard]
+  outputs:
+    primary: [usb-c-charger]
+  confidence: high
+  sources: [wp:Battery_charger, wp:Switched-mode_power_supply, wp:Gallium_nitride]
+  notes: A switch-mode supply — rectify mains, switch at high frequency with the GaN transistor through the small transformer, then regulate to USB-C power. Plug pins are brass.
+# ---------------------------------------------------------------- e-bike
+- id: hub-motor-manufacturing
+  name: Hub motor manufacturing
+  inputs:
+    material: [ndfeb-magnet, electrical-steel, copper-wire, aluminium-extrusion, bearings, steel, nylon, epoxy-resin]
+    energy: [electricity]
+  outputs:
+    primary: [hub-motor]
+  confidence: high
+  sources: [wp:Wheel_hub_motor, wp:Brushless_DC_electric_motor]
+  notes: Geared hub motors add nylon planetary gears; direct-drive ones don't.
+- id: battery-pack-assembly
+  name: Battery pack assembly
+  inputs:
+    material: [li-ion-cell, nickel, pcba, aluminium-extrusion, polycarbonate, copper-wire, pvc]
+    energy: [electricity]
+  outputs:
+    primary: [battery-pack]
+  confidence: high
+  sources: [wp:Battery_pack, wp:Electric_bicycle]
+  notes: A product used as an input — the 18650 cell is one of the first ten products. A 36 V, 14 Ah pack holds about 40 cells (10 in series, 4 in parallel) monitored by a BMS board.
+- id: motor-controller-assembly
+  name: Motor controller and display assembly
+  inputs:
+    material: [pcba, integrated-circuit, aluminium-extrusion, polycarbonate, copper-wire, pvc]
+  outputs:
+    primary: [motor-controller]
+  confidence: medium
+  sources: [wp:Motor_controller, wp:Electric_bicycle]
+- id: e-bike-assembly
+  name: E-bike assembly
+  inputs:
+    material: [bicycle-frame, wheelset, bicycle-tire, inner-tube, bicycle-chain, drivetrain, brakes-and-cables, saddle, bearings, hub-motor, battery-pack, motor-controller, sbr-rubber, fasteners, lithium-grease]
+    packaging: [corrugated-box, polyethylene]
+  outputs:
+    primary: [e-bike]
+  confidence: high
+  sources: [wp:Electric_bicycle]
+  notes: Shares nearly all of its mechanical parts with the bicycle. Many e-bikes use hydraulic disc brakes instead of rim brakes.
+# ---------------------------------------------------------------- running shoe
+- id: shoe-upper-making
+  name: Upper knitting, cutting and stitching
+  inputs:
+    material: [polyester-fiber, tpu, polyurethane, organic-pigments]
+    energy: [electricity]
+  outputs:
+    primary: [shoe-upper]
+    byproduct: [fabric-scraps]
+  confidence: high
+  sources: [wp:Sneakers, wp:Thermoplastic_polyurethane]
+- id: midsole-moulding
+  name: EVA midsole compression moulding
+  inputs:
+    material: [eva, azodicarbonamide, zinc-oxide, calcium-carbonate]
+    energy: [process-heat]
+  outputs:
+    primary: [eva-midsole]
+  confidence: high
+  sources: [wp:Ethylene-vinyl_acetate, wp:Azodicarbonamide]
+  notes: Zinc oxide activates the blowing agent; a peroxide cross-links the foam.
+- id: outsole-moulding
+  name: Outsole compounding and vulcanising
+  inputs:
+    material: [natural-rubber, sbr-rubber, carbon-black, precipitated-silica, sulfur, zinc-oxide]
+    energy: [process-heat]
+  outputs:
+    primary: [rubber-outsole]
+  confidence: high
+  sources: [wp:Sneakers, wp:Vulcanization]
+- id: shoe-lasting
+  name: Lasting, cementing and finishing
+  inputs:
+    material: [shoe-upper, eva-midsole, rubber-outsole, polyurethane, solvents, polyester-fiber]
+    energy: [electricity, process-heat]
+    packaging: [paperboard, paper]
+  outputs:
+    primary: [running-shoe]
+  confidence: high
+  sources: [wp:Sneakers, wp:Shoemaking]
+  notes: The upper is pulled over a last and cemented to the sole with solvent- or water-based polyurethane adhesive. Ships in a cardboard shoebox with tissue paper.
+# ---------------------------------------------------------------- toothpaste
+- id: toothpaste-tube-making
+  name: Laminate tube making
+  inputs:
+    material: [polyethylene, aluminium-foil, polypropylene, organic-pigments]
+  outputs:
+    primary: [toothpaste-tube]
+  confidence: medium
+  sources: [wp:Collapsible_tube]
+- id: toothpaste-making
+  name: Toothpaste mixing and filling
+  inputs:
+    material: [precipitated-silica, sorbitol, glycerin, water, sls, sodium-fluoride, cmc-binder, mint-oil, saccharin, titanium-dioxide]
+    energy: [electricity]
+    packaging: [toothpaste-tube, paperboard]
+  outputs:
+    primary: [toothpaste]
+  confidence: high
+  sources: [wp:Toothpaste, wp:Sodium_fluoride, wp:Sorbitol]
+  notes: Typical recipe — about 20% silica abrasive, 40% humectants (sorbitol, glycerin), water, 1–2% SLS, ~0.24% sodium fluoride (1450 ppm F), a gum thickener and flavour.
+# ---------------------------------------------------------------- mug
+- id: mug-making
+  name: Slip casting, glazing and firing
+  inputs:
+    material: [ball-clay, kaolin, feldspar, silica-sand, water, ceramic-glaze, sodium-silicate]
+    consumable: [plaster-of-paris]
+    energy: [natural-gas, electricity]
+    packaging: [corrugated-box, paper]
+  outputs:
+    primary: [ceramic-mug]
+    waste: [ceramic-rejects]
+  confidence: high
+  sources: [wp:Mug, wp:Stoneware, wp:Slipcasting, wp:Ceramic_glaze, usgs:Clays]
+  notes: Sodium silicate deflocculates the slip so it pours with little water. Pieces are bisque-fired, glazed, then fired again at about 1200 °C. Plaster molds wear out after ~100 casts.
+# ---------------------------------------------------------------- diaper
+- id: diaper-converting
+  name: Diaper converting line
+  inputs:
+    material: [fluff-pulp, superabsorbent-polymer, nonwoven-fabric, polyethylene, calcium-carbonate, elastane, hot-melt-adhesive, polypropylene]
+    energy: [electricity]
+    packaging: [corrugated-box]
+  outputs:
+    primary: [diaper]
+    byproduct: [recovered-paper]
+  confidence: high
+  sources: [wp:Diaper, wp:Superabsorbent_polymer, wp:Fluff_pulp]
+  notes: The backsheet is breathable polyethylene film made microporous with calcium carbonate filler. Elastane strands gather the leg cuffs; polypropylene tapes fasten it. Pulp trim is recycled. Diapers are sold in polyethylene bags (the same polyethylene input).

@@ -198,3 +198,51 @@
   category: component
   description: Nickel-plated steel can, aluminium cap with safety vent, PTC device and polypropylene gasket.
   wikipedia: 18650_battery
+# --- added with products 11–20
+- id: solar-cell
+  name: Crystalline silicon solar cell
+  aliases: [PV cell, PERC cell, TOPCon cell]
+  category: component
+  description: Silicon wafer textured, doped, coated with silicon nitride and printed with silver and aluminium contacts.
+  wikipedia: Solar_cell
+- id: pv-backsheet
+  name: PV backsheet
+  category: component
+  description: Laminated PET film with fluoropolymer outer layers that seals the back of a solar panel.
+  wikipedia: Solar_panel
+- id: junction-box
+  name: PV junction box
+  category: component
+  description: Plastic box on the back of the panel holding bypass diodes and the output cables and connectors.
+  wikipedia: Junction_box
+- id: gan-transistor
+  name: GaN power transistor
+  aliases: [GaN HEMT, GaN FET]
+  category: component
+  description: Gallium nitride grown on a silicon wafer; switches faster and cooler than silicon, making small fast chargers possible.
+  wikipedia: Gallium_nitride
+- id: transformer
+  name: Switch-mode transformer
+  category: component
+  description: Small high-frequency transformer of enamelled copper wire on a ferrite core, insulated with polyester tape.
+  wikipedia: Transformer
+- id: usb-c-connector
+  name: USB-C connector
+  category: component
+  description: Stainless steel shell around gold-plated copper-alloy contacts held in a high-temperature plastic tongue.
+  wikipedia: USB-C
+- id: hub-motor
+  name: E-bike hub motor
+  category: component
+  description: Brushless DC motor built into the rear hub — copper windings on an electrical-steel stator, NdFeB magnets on the rotor.
+  wikipedia: Wheel_hub_motor
+- id: battery-pack
+  name: E-bike battery pack
+  category: component
+  description: About 40–50 18650 cells welded with nickel strips, with a battery-management board, in an aluminium case.
+  wikipedia: Battery_pack
+- id: motor-controller
+  name: Motor controller
+  category: component
+  description: Board of power MOSFETs and a microcontroller that drives the motor from battery power; with a handlebar display.
+  wikipedia: Motor_controller

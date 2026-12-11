@@ -287,3 +287,51 @@
   category: commodity
   description: Metal-based catalysts (nickel, platinum, iron) used in refining, ammonia synthesis and fat hydrogenation.
   wikipedia: Catalysis
+# --- added with products 11–20
+- id: sodium-fluoride
+  name: Sodium fluoride
+  aliases: [fluoride]
+  category: commodity
+  description: Fluoride salt added to toothpaste to strengthen enamel; made from hydrofluoric acid and caustic soda.
+  wikipedia: Sodium_fluoride
+- id: fatty-alcohols
+  name: Fatty alcohols
+  aliases: [lauryl alcohol]
+  category: commodity
+  description: Long-chain alcohols made by hydrogenating coconut or palm kernel oil (or from ethylene); feedstock for surfactants.
+  wikipedia: Fatty_alcohol
+- id: sls
+  name: Sodium lauryl sulfate
+  aliases: [SLS, sodium dodecyl sulfate]
+  category: commodity
+  description: Foaming surfactant made by sulfating lauryl alcohol and neutralising with caustic soda.
+  wikipedia: Sodium_dodecyl_sulfate
+- id: azodicarbonamide
+  name: Azodicarbonamide
+  aliases: [ADC, blowing agent]
+  category: commodity
+  description: Chemical blowing agent that releases gas when heated, foaming EVA midsoles.
+  wikipedia: Azodicarbonamide
+- id: acrylic-acid
+  name: Acrylic acid
+  category: commodity
+  description: Made by oxidising propylene; monomer for superabsorbents, paints and adhesives.
+  wikipedia: Acrylic_acid
+- id: superabsorbent-polymer
+  name: Superabsorbent polymer
+  aliases: [SAP, sodium polyacrylate]
+  category: commodity
+  description: Cross-linked sodium polyacrylate that absorbs hundreds of times its weight in water.
+  wikipedia: Superabsorbent_polymer
+- id: hot-melt-adhesive
+  name: Hot-melt adhesive
+  aliases: [SBS adhesive]
+  category: commodity
+  description: Styrenic block copolymer blended with rosin or hydrocarbon tackifiers and wax; glues diaper layers.
+  wikipedia: Hot-melt_adhesive
+- id: silver-paste
+  name: Silver paste
+  aliases: [front-side metallisation paste]
+  category: intermediate
+  description: Silver powder in glass frit and organic binder, screen-printed onto solar cells as the front contacts.
+  wikipedia: Solar_cell

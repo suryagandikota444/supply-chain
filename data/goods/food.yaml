@@ -230,3 +230,130 @@
   category: intermediate
   description: Fermented, conditioned and filtered beer, ready to package.
   wikipedia: Beer
+# --- added with products 11–20
+- id: green-coffee
+  name: Green coffee
+  aliases: [green coffee beans, raw coffee]
+  category: commodity
+  description: Unroasted coffee seeds after pulping, drying and hulling; the form in which coffee is traded.
+  wikipedia: Green_coffee
+- id: coffee-pulp
+  name: Coffee pulp
+  aliases: [cascara]
+  category: commodity
+  description: Fruit skin and flesh removed from coffee cherries; composted, fed to animals or dried as cascara tea.
+  wikipedia: Coffee_production
+- id: coffee-husks
+  name: Coffee husks and parchment
+  category: intermediate
+  description: Dry outer layers removed when hulling; burned as fuel or used as mulch.
+  wikipedia: Coffee_production
+- id: roasted-coffee
+  name: Roasted coffee beans
+  category: intermediate
+  description: Green coffee roasted at about 200 °C, developing flavour and colour.
+  wikipedia: Coffee_roasting
+- id: coffee-chaff
+  name: Coffee chaff
+  aliases: [silverskin]
+  category: intermediate
+  description: Papery skin that flakes off beans during roasting; collected as compost or fuel.
+  wikipedia: Coffee_roasting
+- id: decaf-green-coffee
+  name: Decaffeinated green coffee
+  category: commodity
+  description: Green coffee with ~97% of its caffeine removed with water, CO2 or a solvent.
+  wikipedia: Decaffeination
+- id: caffeine
+  name: Caffeine
+  category: commodity
+  description: Stimulant used in soft drinks and pills; recovered from decaffeination or synthesised from urea-derived chemicals.
+  wikipedia: Caffeine
+- id: starter-cultures
+  name: Dairy starter cultures
+  aliases: [lactic acid bacteria, mesophilic culture]
+  category: commodity
+  description: Freeze-dried lactic acid bacteria that acidify milk and develop cheese flavour.
+  wikipedia: Starter_culture
+- id: rennet
+  name: Rennet
+  aliases: [chymosin, fermentation-produced chymosin]
+  category: commodity
+  description: Enzyme that curdles milk; today mostly chymosin made by fermentation with engineered microbes.
+  wikipedia: Rennet
+- id: annatto
+  name: Annatto
+  aliases: [E160b]
+  category: commodity
+  description: Orange colour extracted from achiote seeds; makes cheddar orange.
+  wikipedia: Annatto
+- id: whey
+  name: Whey
+  aliases: [sweet whey]
+  category: commodity
+  description: The liquid left after curds form — about 90% of the milk volume. Once a waste, now a valuable co-product.
+  wikipedia: Whey
+- id: whey-protein
+  name: Whey protein concentrate
+  aliases: [WPC, whey protein isolate]
+  category: commodity
+  description: Protein filtered out of whey; sports nutrition and food ingredient.
+  wikipedia: Whey_protein
+- id: lactose
+  name: Lactose
+  aliases: [milk sugar, whey permeate]
+  category: commodity
+  description: Milk sugar crystallised from whey permeate; used in infant formula and as a pharmaceutical filler.
+  wikipedia: Lactose
+- id: hfcs
+  name: High-fructose corn syrup
+  aliases: [HFCS, glucose-fructose syrup, corn syrup]
+  category: commodity
+  description: Sweetener made by enzymatically converting corn starch to glucose and then partly to fructose.
+  wikipedia: High-fructose_corn_syrup
+- id: caramel-color
+  name: Caramel colour
+  aliases: [E150d, class IV caramel]
+  category: commodity
+  description: Brown colour made by heating sugars with ammonium sulfite; gives cola its colour.
+  wikipedia: Caramel_color
+- id: orange-juice
+  name: Orange juice
+  aliases: [FCOJ, NFC juice]
+  category: commodity
+  description: Juice extracted from oranges, sold fresh or as frozen concentrate.
+  wikipedia: Orange_juice
+- id: citrus-oil
+  name: Citrus peel oil
+  aliases: [orange oil, d-limonene]
+  category: commodity
+  description: Essential oil pressed from citrus peel during juicing; a flavour and solvent.
+  wikipedia: Orange_oil
+- id: citrus-pulp-pellets
+  name: Citrus pulp pellets
+  category: commodity
+  description: Dried peel and pulp left after juicing; cattle feed.
+  wikipedia: Citrus_pulp
+- id: cola-flavouring
+  name: Cola flavouring
+  aliases: [natural flavors]
+  category: intermediate
+  description: Concentrate of citrus oils, vanilla and spice extracts that gives cola its taste.
+  wikipedia: Cola
+- id: mint-oil
+  name: Peppermint oil
+  aliases: [menthol]
+  category: commodity
+  description: Essential oil steam-distilled from mint leaves; rich in menthol.
+  wikipedia: Peppermint
+- id: sorbitol
+  name: Sorbitol
+  category: commodity
+  description: Sugar alcohol made by hydrogenating glucose from starch; keeps toothpaste moist and sweet.
+  wikipedia: Sorbitol
+- id: saccharin
+  name: Sodium saccharin
+  aliases: [saccharin]
+  category: commodity
+  description: Intense sweetener synthesised from toluene derivatives (or phthalic anhydride).
+  wikipedia: Saccharin

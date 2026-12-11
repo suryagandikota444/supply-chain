@@ -1,12 +1,12 @@
 {
  "meta": {
-  "built_at": "2026-12-11T01:28:16+00:00",
+  "built_at": "2026-12-11T03:20:17+00:00",
   "schema_version": 1,
   "counts": {
-   "goods": 386,
-   "recipes": 262,
-   "sources": 449,
-   "cycles": 3
+   "goods": 464,
+   "recipes": 330,
+   "sources": 527,
+   "cycles": 4
   },
   "categories": [
    "raw",
@@ -59,6 +59,34 @@
    "aliases": [],
    "expansion": "expanded",
    "file": "data/goods/petrochemicals.yaml"
+  },
+  {
+   "id": "achiote-seeds",
+   "name": "Achiote seeds",
+   "aliases": [
+    "annatto seeds"
+   ],
+   "category": "commodity",
+   "description": "Seeds of the achiote shrub; source of the orange food colour annatto.",
+   "wikipedia": "Annatto",
+   "domains": [
+    "agriculture"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/agriculture.yaml"
+  },
+  {
+   "id": "acrylic-acid",
+   "name": "Acrylic acid",
+   "category": "commodity",
+   "description": "Made by oxidising propylene; monomer for superabsorbents, paints and adhesives.",
+   "wikipedia": "Acrylic_acid",
+   "domains": [
+    "chemicals"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/chemicals.yaml"
   },
   {
    "id": "activated-carbon",
@@ -294,6 +322,21 @@
    "file": "data/goods/agriculture.yaml"
   },
   {
+   "id": "annatto",
+   "name": "Annatto",
+   "aliases": [
+    "E160b"
+   ],
+   "category": "commodity",
+   "description": "Orange colour extracted from achiote seeds; makes cheddar orange.",
+   "wikipedia": "Annatto",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
    "id": "anode-electrode",
    "name": "Anode electrode",
    "category": "intermediate",
@@ -333,6 +376,40 @@
    "file": "data/goods/chemicals.yaml"
   },
   {
+   "id": "azodicarbonamide",
+   "name": "Azodicarbonamide",
+   "aliases": [
+    "ADC",
+    "blowing agent"
+   ],
+   "category": "commodity",
+   "description": "Chemical blowing agent that releases gas when heated, foaming EVA midsoles.",
+   "wikipedia": "Azodicarbonamide",
+   "domains": [
+    "chemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/chemicals.yaml"
+  },
+  {
+   "id": "bag-of-coffee",
+   "name": "Bag of roasted coffee",
+   "aliases": [
+    "coffee",
+    "ground coffee",
+    "coffee beans"
+   ],
+   "final": true,
+   "domains": [
+    "food"
+   ],
+   "category": "product",
+   "description": "A 340 g (12 oz) valve bag of roasted whole-bean arabica coffee.",
+   "wikipedia": "Coffee",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
    "id": "bagasse",
    "name": "Bagasse",
    "category": "commodity",
@@ -359,6 +436,19 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/food.yaml"
+  },
+  {
+   "id": "ball-clay",
+   "name": "Ball clay",
+   "category": "raw",
+   "description": "Very plastic, fine sedimentary clay mined mainly in Devon (UK) and Tennessee; makes ceramic bodies workable.",
+   "wikipedia": "Ball_clay",
+   "domains": [
+    "minerals"
+   ],
+   "aliases": [],
+   "expansion": "terminal",
+   "file": "data/goods/minerals.yaml"
   },
   {
    "id": "bare-pcb",
@@ -444,6 +534,19 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/minerals.yaml"
+  },
+  {
+   "id": "battery-pack",
+   "name": "E-bike battery pack",
+   "category": "component",
+   "description": "About 40–50 18650 cells welded with nickel strips, with a battery-management board, in an aluminium case.",
+   "wikipedia": "Battery_pack",
+   "domains": [
+    "electronics"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/electronics.yaml"
   },
   {
    "id": "bauxite",
@@ -705,6 +808,24 @@
    "file": "data/goods/minerals.yaml"
   },
   {
+   "id": "bottle-of-cola",
+   "name": "Bottle of cola",
+   "aliases": [
+    "cola",
+    "soda",
+    "soft drink"
+   ],
+   "final": true,
+   "domains": [
+    "food"
+   ],
+   "category": "product",
+   "description": "A 500 ml PET bottle of caffeinated cola sweetened with high-fructose corn syrup.",
+   "wikipedia": "Cola",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
    "id": "brakes-and-cables",
    "name": "Brakes and cables",
    "domains": [
@@ -848,6 +969,19 @@
    "file": "data/goods/minerals.yaml"
   },
   {
+   "id": "caffeine",
+   "name": "Caffeine",
+   "category": "commodity",
+   "description": "Stimulant used in soft drinks and pills; recovered from decaffeination or synthesised from urea-derived chemicals.",
+   "wikipedia": "Caffeine",
+   "domains": [
+    "food"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
    "id": "calcium-carbonate",
    "name": "Ground calcium carbonate",
    "aliases": [
@@ -893,6 +1027,22 @@
    "wikipedia": "Beer",
    "expansion": "expanded",
    "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "caramel-color",
+   "name": "Caramel colour",
+   "aliases": [
+    "E150d",
+    "class IV caramel"
+   ],
+   "category": "commodity",
+   "description": "Brown colour made by heating sugars with ammonium sulfite; gives cola its colour.",
+   "wikipedia": "Caramel_color",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
   },
   {
    "id": "carbon-anode",
@@ -1080,6 +1230,81 @@
    "file": "data/goods/electronics.yaml"
   },
   {
+   "id": "ceramic-glaze",
+   "name": "Ceramic glaze",
+   "category": "intermediate",
+   "description": "Suspension of silica, feldspar, kaolin, whiting, zinc oxide and colourants that fuses into glass on firing.",
+   "wikipedia": "Ceramic_glaze",
+   "domains": [
+    "minerals"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/minerals.yaml"
+  },
+  {
+   "id": "ceramic-mug",
+   "name": "Ceramic mug",
+   "aliases": [
+    "coffee mug",
+    "stoneware mug"
+   ],
+   "final": true,
+   "domains": [
+    "everyday"
+   ],
+   "category": "product",
+   "description": "A glazed stoneware mug, slip-cast and fired twice.",
+   "wikipedia": "Mug",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "ceramic-rejects",
+   "name": "Fired ceramic rejects",
+   "aliases": [
+    "grog"
+   ],
+   "category": "intermediate",
+   "description": "Cracked or flawed fired pieces; crushed into grog and partly reused in new bodies.",
+   "wikipedia": "Grog_(clay)",
+   "domains": [
+    "minerals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/minerals.yaml"
+  },
+  {
+   "id": "cheddar-cheese",
+   "name": "Block of cheddar cheese",
+   "aliases": [
+    "cheese",
+    "cheddar"
+   ],
+   "final": true,
+   "domains": [
+    "food"
+   ],
+   "category": "product",
+   "description": "A vacuum-packed 225 g block of mild cheddar made from pasteurised cow's milk.",
+   "wikipedia": "Cheddar_cheese",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "cheese-packaging",
+   "name": "Cheese vacuum pack",
+   "domains": [
+    "components"
+   ],
+   "category": "component",
+   "description": "Multilayer polyethylene/nylon barrier film that keeps oxygen out.",
+   "wikipedia": "Vacuum_packing",
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
    "id": "chelating-agents",
    "name": "Chelating agents",
    "aliases": [
@@ -1160,6 +1385,50 @@
    "aliases": [],
    "expansion": "expanded",
    "file": "data/goods/metals.yaml"
+  },
+  {
+   "id": "citrus-fruit",
+   "name": "Citrus fruit",
+   "aliases": [
+    "oranges"
+   ],
+   "category": "commodity",
+   "description": "Oranges and other citrus, mostly from Brazil and Florida when grown for juice processing.",
+   "wikipedia": "Citrus",
+   "domains": [
+    "agriculture"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/agriculture.yaml"
+  },
+  {
+   "id": "citrus-oil",
+   "name": "Citrus peel oil",
+   "aliases": [
+    "orange oil",
+    "d-limonene"
+   ],
+   "category": "commodity",
+   "description": "Essential oil pressed from citrus peel during juicing; a flavour and solvent.",
+   "wikipedia": "Orange_oil",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
+   "id": "citrus-pulp-pellets",
+   "name": "Citrus pulp pellets",
+   "category": "commodity",
+   "description": "Dried peel and pulp left after juicing; cattle feed.",
+   "wikipedia": "Citrus_pulp",
+   "domains": [
+    "food"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
   },
   {
    "id": "cmc-binder",
@@ -1376,6 +1645,62 @@
    "file": "data/goods/agriculture.yaml"
   },
   {
+   "id": "coffee-bag",
+   "name": "Coffee valve bag",
+   "domains": [
+    "components"
+   ],
+   "category": "component",
+   "description": "Laminated PET / aluminium foil / polyethylene bag with a one-way degassing valve.",
+   "wikipedia": "Coffee_bag",
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "coffee-chaff",
+   "name": "Coffee chaff",
+   "aliases": [
+    "silverskin"
+   ],
+   "category": "intermediate",
+   "description": "Papery skin that flakes off beans during roasting; collected as compost or fuel.",
+   "wikipedia": "Coffee_roasting",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
+   "id": "coffee-cherries",
+   "name": "Coffee cherries",
+   "aliases": [
+    "coffee fruit"
+   ],
+   "category": "commodity",
+   "description": "Red fruit of the coffee shrub (arabica or robusta); each holds two seeds — the coffee beans.",
+   "wikipedia": "Coffee_production",
+   "domains": [
+    "agriculture"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/agriculture.yaml"
+  },
+  {
+   "id": "coffee-husks",
+   "name": "Coffee husks and parchment",
+   "category": "intermediate",
+   "description": "Dry outer layers removed when hulling; burned as fuel or used as mulch.",
+   "wikipedia": "Coffee_production",
+   "domains": [
+    "food"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
    "id": "coffee-maker",
    "name": "Drip coffee maker",
    "aliases": [
@@ -1393,6 +1718,21 @@
    "file": "data/goods/products.yaml"
   },
   {
+   "id": "coffee-pulp",
+   "name": "Coffee pulp",
+   "aliases": [
+    "cascara"
+   ],
+   "category": "commodity",
+   "description": "Fruit skin and flesh removed from coffee cherries; composted, fed to animals or dried as cascara tea.",
+   "wikipedia": "Coffee_production",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
    "id": "coke",
    "name": "Coke",
    "aliases": [
@@ -1406,6 +1746,21 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/energy.yaml"
+  },
+  {
+   "id": "cola-flavouring",
+   "name": "Cola flavouring",
+   "aliases": [
+    "natural flavors"
+   ],
+   "category": "intermediate",
+   "description": "Concentrate of citrus oils, vanilla and spice extracts that gives cola its taste.",
+   "wikipedia": "Cola",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
   },
   {
    "id": "comber-noil",
@@ -1799,6 +2154,35 @@
    "file": "data/goods/misc.yaml"
   },
   {
+   "id": "decaf-green-coffee",
+   "name": "Decaffeinated green coffee",
+   "category": "commodity",
+   "description": "Green coffee with ~97% of its caffeine removed with water, CO2 or a solvent.",
+   "wikipedia": "Decaffeination",
+   "domains": [
+    "food"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
+   "id": "diaper",
+   "name": "Disposable diaper",
+   "aliases": [
+    "nappy"
+   ],
+   "final": true,
+   "domains": [
+    "everyday"
+   ],
+   "category": "product",
+   "description": "A single-use baby diaper with a fluff-pulp and superabsorbent core between polypropylene and polyethylene sheets.",
+   "wikipedia": "Diaper",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
    "id": "diesel",
    "name": "Diesel fuel",
    "aliases": [
@@ -1872,6 +2256,55 @@
    "aliases": [],
    "expansion": "expanded",
    "file": "data/goods/textiles.yaml"
+  },
+  {
+   "id": "e-bike",
+   "name": "Electric bicycle",
+   "aliases": [
+    "e-bike",
+    "pedelec"
+   ],
+   "final": true,
+   "domains": [
+    "technology"
+   ],
+   "category": "product",
+   "description": "A commuter e-bike — the bicycle's parts plus a rear hub motor, lithium-ion pack and controller.",
+   "wikipedia": "Electric_bicycle",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "elastane",
+   "name": "Elastane",
+   "aliases": [
+    "spandex",
+    "Lycra"
+   ],
+   "category": "commodity",
+   "description": "Highly stretchy polyurethane-urea fibre; diaper leg cuffs and stretch fabrics.",
+   "wikipedia": "Spandex",
+   "domains": [
+    "petrochemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/petrochemicals.yaml"
+  },
+  {
+   "id": "electrical-steel",
+   "name": "Electrical steel",
+   "aliases": [
+    "silicon steel",
+    "lamination steel"
+   ],
+   "category": "commodity",
+   "description": "Steel with about 3% silicon, rolled thin and coated; stacked into motor and transformer cores.",
+   "wikipedia": "Electrical_steel",
+   "domains": [
+    "metals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/metals.yaml"
   },
   {
    "id": "electricity",
@@ -2047,6 +2480,34 @@
    "file": "data/goods/petrochemicals.yaml"
   },
   {
+   "id": "eva",
+   "name": "Ethylene-vinyl acetate",
+   "aliases": [
+    "EVA"
+   ],
+   "category": "commodity",
+   "description": "Flexible copolymer of ethylene and vinyl acetate; foamed for shoe midsoles and filmed to encapsulate solar cells.",
+   "wikipedia": "Ethylene-vinyl_acetate",
+   "domains": [
+    "petrochemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/petrochemicals.yaml"
+  },
+  {
+   "id": "eva-midsole",
+   "name": "EVA foam midsole",
+   "domains": [
+    "components"
+   ],
+   "category": "component",
+   "description": "Compression-moulded foam of EVA with a chemical blowing agent; the cushioning layer.",
+   "wikipedia": "Ethylene-vinyl_acetate",
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
    "id": "fabric-scraps",
    "name": "Fabric cutting scraps",
    "aliases": [
@@ -2092,6 +2553,34 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/electronics.yaml"
+  },
+  {
+   "id": "fatty-alcohols",
+   "name": "Fatty alcohols",
+   "aliases": [
+    "lauryl alcohol"
+   ],
+   "category": "commodity",
+   "description": "Long-chain alcohols made by hydrogenating coconut or palm kernel oil (or from ethylene); feedstock for surfactants.",
+   "wikipedia": "Fatty_alcohol",
+   "domains": [
+    "chemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/chemicals.yaml"
+  },
+  {
+   "id": "feldspar",
+   "name": "Feldspar",
+   "category": "raw",
+   "description": "Common aluminosilicate mineral; the flux that melts and binds stoneware bodies and glazes.",
+   "wikipedia": "Feldspar",
+   "domains": [
+    "minerals"
+   ],
+   "aliases": [],
+   "expansion": "terminal",
+   "file": "data/goods/minerals.yaml"
   },
   {
    "id": "ferrite",
@@ -2189,6 +2678,19 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/food.yaml"
+  },
+  {
+   "id": "fluff-pulp",
+   "name": "Fluff pulp",
+   "category": "commodity",
+   "description": "Bulky bleached softwood kraft pulp dried in rolls and shredded into the absorbent core of diapers.",
+   "wikipedia": "Fluff_pulp",
+   "domains": [
+    "forestry"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/forestry.yaml"
   },
   {
    "id": "fluorspar",
@@ -2303,6 +2805,22 @@
    ],
    "category": "intermediate",
    "description": "Indium gallium nitride layers grown on sapphire by MOCVD; emits blue light.",
+   "wikipedia": "Gallium_nitride",
+   "domains": [
+    "electronics"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/electronics.yaml"
+  },
+  {
+   "id": "gan-transistor",
+   "name": "GaN power transistor",
+   "aliases": [
+    "GaN HEMT",
+    "GaN FET"
+   ],
+   "category": "component",
+   "description": "Gallium nitride grown on a silicon wafer; switches faster and cooler than silicon, making small fast chargers possible.",
    "wikipedia": "Gallium_nitride",
    "domains": [
     "electronics"
@@ -2437,6 +2955,22 @@
    "file": "data/goods/misc.yaml"
   },
   {
+   "id": "green-coffee",
+   "name": "Green coffee",
+   "aliases": [
+    "green coffee beans",
+    "raw coffee"
+   ],
+   "category": "commodity",
+   "description": "Unroasted coffee seeds after pulping, drying and hulling; the form in which coffee is traded.",
+   "wikipedia": "Green_coffee",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
    "id": "greige-fabric",
    "name": "Greige knit fabric",
    "aliases": [
@@ -2511,6 +3045,23 @@
    "file": "data/goods/petrochemicals.yaml"
   },
   {
+   "id": "hfcs",
+   "name": "High-fructose corn syrup",
+   "aliases": [
+    "HFCS",
+    "glucose-fructose syrup",
+    "corn syrup"
+   ],
+   "category": "commodity",
+   "description": "Sweetener made by enzymatically converting corn starch to glucose and then partly to fructose.",
+   "wikipedia": "High-fructose_corn_syrup",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
    "id": "hops",
    "name": "Hops",
    "aliases": [
@@ -2525,6 +3076,34 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/agriculture.yaml"
+  },
+  {
+   "id": "hot-melt-adhesive",
+   "name": "Hot-melt adhesive",
+   "aliases": [
+    "SBS adhesive"
+   ],
+   "category": "commodity",
+   "description": "Styrenic block copolymer blended with rosin or hydrocarbon tackifiers and wax; glues diaper layers.",
+   "wikipedia": "Hot-melt_adhesive",
+   "domains": [
+    "chemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/chemicals.yaml"
+  },
+  {
+   "id": "hub-motor",
+   "name": "E-bike hub motor",
+   "category": "component",
+   "description": "Brushless DC motor built into the rear hub — copper windings on an electrical-steel stator, NdFeB magnets on the rotor.",
+   "wikipedia": "Wheel_hub_motor",
+   "domains": [
+    "electronics"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/electronics.yaml"
   },
   {
    "id": "hydrochloric-acid",
@@ -2735,6 +3314,48 @@
    "file": "data/goods/petrochemicals.yaml"
   },
   {
+   "id": "junction-box",
+   "name": "PV junction box",
+   "category": "component",
+   "description": "Plastic box on the back of the panel holding bypass diodes and the output cables and connectors.",
+   "wikipedia": "Junction_box",
+   "domains": [
+    "electronics"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/electronics.yaml"
+  },
+  {
+   "id": "jute",
+   "name": "Jute fibre",
+   "category": "commodity",
+   "description": "Long bast fibre grown mainly in Bangladesh and India; woven into sacks.",
+   "wikipedia": "Jute",
+   "domains": [
+    "textiles"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/textiles.yaml"
+  },
+  {
+   "id": "jute-sacks",
+   "name": "Jute sacks",
+   "aliases": [
+    "burlap bags",
+    "hessian sacks"
+   ],
+   "category": "component",
+   "description": "Woven jute bags (60–70 kg) in which green coffee and cocoa beans are shipped.",
+   "wikipedia": "Hessian_fabric",
+   "domains": [
+    "textiles"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/textiles.yaml"
+  },
+  {
    "id": "kaolin",
    "name": "Kaolin clay",
    "aliases": [
@@ -2780,6 +3401,22 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/forestry.yaml"
+  },
+  {
+   "id": "lactose",
+   "name": "Lactose",
+   "aliases": [
+    "milk sugar",
+    "whey permeate"
+   ],
+   "category": "commodity",
+   "description": "Milk sugar crystallised from whey permeate; used in infant formula and as a pharmaceutical filler.",
+   "wikipedia": "Lactose",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
   },
   {
    "id": "lamp-base",
@@ -3222,6 +3859,37 @@
    "file": "data/goods/metals.yaml"
   },
   {
+   "id": "mint",
+   "name": "Mint",
+   "aliases": [
+    "peppermint",
+    "spearmint"
+   ],
+   "category": "commodity",
+   "description": "Mint plants grown (largely in the US Pacific Northwest and India) to be distilled for their oil.",
+   "wikipedia": "Peppermint",
+   "domains": [
+    "agriculture"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/agriculture.yaml"
+  },
+  {
+   "id": "mint-oil",
+   "name": "Peppermint oil",
+   "aliases": [
+    "menthol"
+   ],
+   "category": "commodity",
+   "description": "Essential oil steam-distilled from mint leaves; rich in menthol.",
+   "wikipedia": "Peppermint",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
    "id": "molasses",
    "name": "Molasses",
    "category": "commodity",
@@ -3246,6 +3914,19 @@
    "aliases": [],
    "expansion": "expanded",
    "file": "data/goods/metals.yaml"
+  },
+  {
+   "id": "motor-controller",
+   "name": "Motor controller",
+   "category": "component",
+   "description": "Board of power MOSFETs and a microcontroller that drives the motor from battery power; with a handlebar display.",
+   "wikipedia": "Motor_controller",
+   "domains": [
+    "electronics"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/electronics.yaml"
   },
   {
    "id": "naphtha",
@@ -3305,6 +3986,37 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/agriculture.yaml"
+  },
+  {
+   "id": "ndfeb-magnet",
+   "name": "Neodymium magnet",
+   "aliases": [
+    "NdFeB magnet",
+    "rare-earth magnet"
+   ],
+   "category": "component",
+   "description": "Sintered neodymium-iron-boron magnet, nickel-plated; the strongest permanent magnets made.",
+   "wikipedia": "Neodymium_magnet",
+   "domains": [
+    "metals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/metals.yaml"
+  },
+  {
+   "id": "neodymium",
+   "name": "Neodymium metal",
+   "aliases": [
+    "NdPr metal"
+   ],
+   "category": "commodity",
+   "description": "Rare earth metal reduced from oxide by molten-salt electrolysis; the key ingredient of strong permanent magnets.",
+   "wikipedia": "Neodymium",
+   "domains": [
+    "metals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/metals.yaml"
   },
   {
    "id": "nichrome",
@@ -3485,6 +4197,22 @@
    "file": "data/goods/electronics.yaml"
   },
   {
+   "id": "nonwoven-fabric",
+   "name": "Polypropylene nonwoven",
+   "aliases": [
+    "spunbond",
+    "meltblown"
+   ],
+   "category": "intermediate",
+   "description": "Sheet of polypropylene filaments bonded without weaving; diaper topsheets, masks and wipes.",
+   "wikipedia": "Nonwoven_fabric",
+   "domains": [
+    "petrochemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/petrochemicals.yaml"
+  },
+  {
    "id": "nuclear-fuel",
    "name": "Nuclear fuel",
    "aliases": [
@@ -3531,6 +4259,22 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/agriculture.yaml"
+  },
+  {
+   "id": "orange-juice",
+   "name": "Orange juice",
+   "aliases": [
+    "FCOJ",
+    "NFC juice"
+   ],
+   "category": "commodity",
+   "description": "Juice extracted from oranges, sold fresh or as frozen concentrate.",
+   "wikipedia": "Orange_juice",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
   },
   {
    "id": "organic-pigments",
@@ -3830,6 +4574,19 @@
    "file": "data/goods/petrochemicals.yaml"
   },
   {
+   "id": "pet-bottle",
+   "name": "PET bottle and cap",
+   "domains": [
+    "components"
+   ],
+   "category": "component",
+   "description": "Stretch-blow-moulded PET bottle with a polyethylene cap and polypropylene label.",
+   "wikipedia": "Plastic_bottle",
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
    "id": "petroleum-coke",
    "name": "Petroleum coke",
    "aliases": [
@@ -3957,6 +4714,22 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/metals.yaml"
+  },
+  {
+   "id": "plaster-of-paris",
+   "name": "Plaster of Paris",
+   "aliases": [
+    "plaster molds",
+    "calcium sulfate hemihydrate"
+   ],
+   "category": "commodity",
+   "description": "Calcined gypsum; cast into the porous molds used for slip casting ceramics.",
+   "wikipedia": "Plaster",
+   "domains": [
+    "minerals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/minerals.yaml"
   },
   {
    "id": "plasticizers",
@@ -4176,6 +4949,22 @@
    "file": "data/goods/electronics.yaml"
   },
   {
+   "id": "precipitated-silica",
+   "name": "Precipitated silica",
+   "aliases": [
+    "hydrated silica",
+    "silica filler"
+   ],
+   "category": "commodity",
+   "description": "Fine amorphous silica precipitated from sodium silicate with acid; toothpaste abrasive and tyre filler.",
+   "wikipedia": "Precipitated_silica",
+   "domains": [
+    "minerals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/minerals.yaml"
+  },
+  {
    "id": "process-heat",
    "name": "Process heat",
    "aliases": [
@@ -4247,6 +5036,19 @@
    "aliases": [],
    "expansion": "terminal",
    "file": "data/goods/minerals.yaml"
+  },
+  {
+   "id": "pv-backsheet",
+   "name": "PV backsheet",
+   "category": "component",
+   "description": "Laminated PET film with fluoropolymer outer layers that seals the back of a solar panel.",
+   "wikipedia": "Solar_panel",
+   "domains": [
+    "electronics"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/electronics.yaml"
   },
   {
    "id": "pva-glue",
@@ -4526,6 +5328,35 @@
    "file": "data/goods/energy.yaml"
   },
   {
+   "id": "rennet",
+   "name": "Rennet",
+   "aliases": [
+    "chymosin",
+    "fermentation-produced chymosin"
+   ],
+   "category": "commodity",
+   "description": "Enzyme that curdles milk; today mostly chymosin made by fermentation with engineered microbes.",
+   "wikipedia": "Rennet",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
+   "id": "roasted-coffee",
+   "name": "Roasted coffee beans",
+   "category": "intermediate",
+   "description": "Green coffee roasted at about 200 °C, developing flavour and colour.",
+   "wikipedia": "Coffee_roasting",
+   "domains": [
+    "food"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
    "id": "rock-salt",
    "name": "Rock salt and brine",
    "aliases": [
@@ -4554,6 +5385,51 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/electronics.yaml"
+  },
+  {
+   "id": "rubber-outsole",
+   "name": "Rubber outsole",
+   "domains": [
+    "components"
+   ],
+   "category": "component",
+   "description": "Carbon rubber (natural + SBR, carbon black, silica) vulcanised in a mould.",
+   "wikipedia": "Sneakers",
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "running-shoe",
+   "name": "Running shoe",
+   "aliases": [
+    "sneaker",
+    "trainer"
+   ],
+   "final": true,
+   "domains": [
+    "everyday"
+   ],
+   "category": "product",
+   "description": "A road running shoe with a knit polyester upper, EVA foam midsole and rubber outsole.",
+   "wikipedia": "Sneakers",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "saccharin",
+   "name": "Sodium saccharin",
+   "aliases": [
+    "saccharin"
+   ],
+   "category": "commodity",
+   "description": "Intense sweetener synthesised from toluene derivatives (or phthalic anhydride).",
+   "wikipedia": "Saccharin",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
   },
   {
    "id": "saddle",
@@ -4660,6 +5536,19 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/electronics.yaml"
+  },
+  {
+   "id": "shoe-upper",
+   "name": "Shoe upper",
+   "domains": [
+    "components"
+   ],
+   "category": "component",
+   "description": "Knit polyester mesh with TPU overlays, foam collar lining and polyester laces.",
+   "wikipedia": "Sneakers",
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
   },
   {
    "id": "silica-fume",
@@ -4776,6 +5665,21 @@
    "file": "data/goods/metals.yaml"
   },
   {
+   "id": "silver-paste",
+   "name": "Silver paste",
+   "aliases": [
+    "front-side metallisation paste"
+   ],
+   "category": "intermediate",
+   "description": "Silver powder in glass frit and organic binder, screen-printed onto solar cells as the front contacts.",
+   "wikipedia": "Solar_cell",
+   "domains": [
+    "chemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/chemicals.yaml"
+  },
+  {
    "id": "slag",
    "name": "Slag",
    "aliases": [
@@ -4790,6 +5694,22 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/metals.yaml"
+  },
+  {
+   "id": "sls",
+   "name": "Sodium lauryl sulfate",
+   "aliases": [
+    "SLS",
+    "sodium dodecyl sulfate"
+   ],
+   "category": "commodity",
+   "description": "Foaming surfactant made by sulfating lauryl alcohol and neutralising with caustic soda.",
+   "wikipedia": "Sodium_dodecyl_sulfate",
+   "domains": [
+    "chemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/chemicals.yaml"
   },
   {
    "id": "soap-bar",
@@ -4865,6 +5785,21 @@
    "file": "data/goods/minerals.yaml"
   },
   {
+   "id": "sodium-fluoride",
+   "name": "Sodium fluoride",
+   "aliases": [
+    "fluoride"
+   ],
+   "category": "commodity",
+   "description": "Fluoride salt added to toothpaste to strengthen enamel; made from hydrofluoric acid and caustic soda.",
+   "wikipedia": "Sodium_fluoride",
+   "domains": [
+    "chemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/chemicals.yaml"
+  },
+  {
    "id": "sodium-hydroxide",
    "name": "Sodium hydroxide",
    "aliases": [
@@ -4880,6 +5815,21 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/chemicals.yaml"
+  },
+  {
+   "id": "sodium-silicate",
+   "name": "Sodium silicate",
+   "aliases": [
+    "water glass"
+   ],
+   "category": "commodity",
+   "description": "Glassy compound of silica sand and soda ash, dissolved in water; precursor of precipitated silica.",
+   "wikipedia": "Sodium_silicate",
+   "domains": [
+    "minerals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/minerals.yaml"
   },
   {
    "id": "sodium-sulfate",
@@ -4925,6 +5875,55 @@
    "file": "data/goods/forestry.yaml"
   },
   {
+   "id": "solar-cell",
+   "name": "Crystalline silicon solar cell",
+   "aliases": [
+    "PV cell",
+    "PERC cell",
+    "TOPCon cell"
+   ],
+   "category": "component",
+   "description": "Silicon wafer textured, doped, coated with silicon nitride and printed with silver and aluminium contacts.",
+   "wikipedia": "Solar_cell",
+   "domains": [
+    "electronics"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/electronics.yaml"
+  },
+  {
+   "id": "solar-glass",
+   "name": "Solar glass",
+   "aliases": [
+    "low-iron tempered glass"
+   ],
+   "category": "intermediate",
+   "description": "Low-iron, anti-reflective coated, tempered soda-lime glass that covers solar panels.",
+   "wikipedia": "Solar_panel",
+   "domains": [
+    "minerals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/minerals.yaml"
+  },
+  {
+   "id": "solar-panel",
+   "name": "Solar panel",
+   "aliases": [
+    "PV module",
+    "photovoltaic panel"
+   ],
+   "final": true,
+   "domains": [
+    "technology"
+   ],
+   "category": "product",
+   "description": "A 400 W, 108-cell monocrystalline silicon panel with a glass front and aluminium frame.",
+   "wikipedia": "Solar_panel",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
    "id": "solder",
    "name": "Lead-free solder",
    "aliases": [
@@ -4956,6 +5955,19 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/petrochemicals.yaml"
+  },
+  {
+   "id": "sorbitol",
+   "name": "Sorbitol",
+   "category": "commodity",
+   "description": "Sugar alcohol made by hydrogenating glucose from starch; keeps toothpaste moist and sweet.",
+   "wikipedia": "Sorbitol",
+   "domains": [
+    "food"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
   },
   {
    "id": "soy-lecithin",
@@ -5099,6 +6111,22 @@
    ],
    "expansion": "expanded",
    "file": "data/goods/forestry.yaml"
+  },
+  {
+   "id": "starter-cultures",
+   "name": "Dairy starter cultures",
+   "aliases": [
+    "lactic acid bacteria",
+    "mesophilic culture"
+   ],
+   "category": "commodity",
+   "description": "Freeze-dried lactic acid bacteria that acidify milk and develop cheese flavour.",
+   "wikipedia": "Starter_culture",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
   },
   {
    "id": "steel",
@@ -5265,6 +6293,22 @@
    "file": "data/goods/energy.yaml"
   },
   {
+   "id": "superabsorbent-polymer",
+   "name": "Superabsorbent polymer",
+   "aliases": [
+    "SAP",
+    "sodium polyacrylate"
+   ],
+   "category": "commodity",
+   "description": "Cross-linked sodium polyacrylate that absorbs hundreds of times its weight in water.",
+   "wikipedia": "Superabsorbent_polymer",
+   "domains": [
+    "chemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/chemicals.yaml"
+  },
+  {
    "id": "tall-oil",
    "name": "Tall oil",
    "aliases": [
@@ -5415,6 +6459,63 @@
    "file": "data/goods/chemicals.yaml"
   },
   {
+   "id": "toothpaste",
+   "name": "Tube of toothpaste",
+   "aliases": [
+    "fluoride toothpaste"
+   ],
+   "final": true,
+   "domains": [
+    "everyday"
+   ],
+   "category": "product",
+   "description": "A 100 ml tube of fluoride toothpaste with a silica abrasive and mint flavour.",
+   "wikipedia": "Toothpaste",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "toothpaste-tube",
+   "name": "Laminated toothpaste tube",
+   "domains": [
+    "components"
+   ],
+   "category": "component",
+   "description": "Polyethylene laminate tube (often with a thin aluminium barrier) and polypropylene cap.",
+   "wikipedia": "Collapsible_tube",
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "tpu",
+   "name": "Thermoplastic polyurethane",
+   "aliases": [
+    "TPU"
+   ],
+   "category": "commodity",
+   "description": "Meltable, elastic polyurethane; shoe overlays, heel counters and cable jackets.",
+   "wikipedia": "Thermoplastic_polyurethane",
+   "domains": [
+    "petrochemicals"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/petrochemicals.yaml"
+  },
+  {
+   "id": "transformer",
+   "name": "Switch-mode transformer",
+   "category": "component",
+   "description": "Small high-frequency transformer of enamelled copper wire on a ferrite core, insulated with polyester tape.",
+   "wikipedia": "Transformer",
+   "domains": [
+    "electronics"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/electronics.yaml"
+  },
+  {
    "id": "trona",
    "name": "Trona ore",
    "category": "raw",
@@ -5483,6 +6584,37 @@
    "aliases": [],
    "expansion": "expanded",
    "file": "data/goods/chemicals.yaml"
+  },
+  {
+   "id": "usb-c-charger",
+   "name": "USB-C phone charger",
+   "aliases": [
+    "phone charger",
+    "GaN charger",
+    "wall charger"
+   ],
+   "final": true,
+   "domains": [
+    "technology"
+   ],
+   "category": "product",
+   "description": "A compact 30 W GaN wall charger with a USB-C port.",
+   "wikipedia": "Battery_charger",
+   "expansion": "expanded",
+   "file": "data/goods/products.yaml"
+  },
+  {
+   "id": "usb-c-connector",
+   "name": "USB-C connector",
+   "category": "component",
+   "description": "Stainless steel shell around gold-plated copper-alloy contacts held in a high-temperature plastic tongue.",
+   "wikipedia": "USB-C",
+   "domains": [
+    "electronics"
+   ],
+   "aliases": [],
+   "expansion": "expanded",
+   "file": "data/goods/electronics.yaml"
   },
   {
    "id": "vanillin",
@@ -5635,6 +6767,37 @@
    "file": "data/goods/products.yaml"
   },
   {
+   "id": "whey",
+   "name": "Whey",
+   "aliases": [
+    "sweet whey"
+   ],
+   "category": "commodity",
+   "description": "The liquid left after curds form — about 90% of the milk volume. Once a waste, now a valuable co-product.",
+   "wikipedia": "Whey",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
+   "id": "whey-protein",
+   "name": "Whey protein concentrate",
+   "aliases": [
+    "WPC",
+    "whey protein isolate"
+   ],
+   "category": "commodity",
+   "description": "Protein filtered out of whey; sports nutrition and food ingredient.",
+   "wikipedia": "Whey_protein",
+   "domains": [
+    "food"
+   ],
+   "expansion": "expanded",
+   "file": "data/goods/food.yaml"
+  },
+  {
    "id": "wind",
    "name": "Wind",
    "category": "raw",
@@ -5764,6 +6927,86 @@
     ],
     "methanol": [
      "wp:Acetic_acid"
+    ]
+   }
+  },
+  {
+   "id": "achiote-farming",
+   "name": "Achiote growing",
+   "inputs": [
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "sunlight",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "achiote-seeds",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Annatto"
+   ],
+   "file": "data/recipes/agriculture.yaml",
+   "evidence": {
+    "achiote-seeds": [
+     "wp:Annatto"
+    ],
+    "water": [
+     "wp:Annatto"
+    ]
+   }
+  },
+  {
+   "id": "acrylic-acid-production",
+   "name": "Two-step propylene oxidation",
+   "inputs": [
+    {
+     "good": "propylene",
+     "role": "material"
+    },
+    {
+     "good": "oxygen",
+     "role": "material"
+    },
+    {
+     "good": "catalysts",
+     "role": "consumable"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "acrylic-acid",
+     "role": "primary"
+    },
+    {
+     "good": "acetic-acid",
+     "role": "byproduct"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Acrylic_acid"
+   ],
+   "file": "data/recipes/chemicals.yaml",
+   "evidence": {
+    "acetic-acid": [
+     "wp:Acrylic_acid"
+    ],
+    "acrylic-acid": [
+     "wp:Acrylic_acid"
+    ],
+    "catalysts": [
+     "wp:Acrylic_acid"
+    ],
+    "propylene": [
+     "wp:Acrylic_acid"
     ]
    }
   },
@@ -6130,6 +7373,43 @@
    }
   },
   {
+   "id": "annatto-extraction",
+   "name": "Annatto extraction",
+   "inputs": [
+    {
+     "good": "achiote-seeds",
+     "role": "material"
+    },
+    {
+     "good": "sodium-hydroxide",
+     "role": "material"
+    },
+    {
+     "good": "vegetable-oil",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "annatto",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Annatto"
+   ],
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "achiote-seeds": [
+     "wp:Annatto"
+    ],
+    "annatto": [
+     "wp:Annatto"
+    ]
+   }
+  },
+  {
    "id": "anode-baking",
    "name": "Carbon anode baking",
    "inputs": [
@@ -6352,6 +7632,81 @@
      "wp:P-Xylene"
     ]
    }
+  },
+  {
+   "id": "azodicarbonamide-production",
+   "name": "Azodicarbonamide production",
+   "inputs": [
+    {
+     "good": "urea",
+     "role": "material"
+    },
+    {
+     "good": "chlorine",
+     "role": "material"
+    },
+    {
+     "good": "sodium-hydroxide",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "azodicarbonamide",
+     "role": "primary"
+    },
+    {
+     "good": "salt",
+     "role": "byproduct"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Azodicarbonamide"
+   ],
+   "notes": "Hydrazine (from urea or ammonia with hypochlorite) reacts with urea, then is oxidised with chlorine.",
+   "file": "data/recipes/chemicals.yaml",
+   "evidence": {
+    "azodicarbonamide": [
+     "wp:Azodicarbonamide"
+    ],
+    "chlorine": [
+     "wp:Azodicarbonamide"
+    ],
+    "urea": [
+     "wp:Azodicarbonamide"
+    ]
+   }
+  },
+  {
+   "id": "backsheet-lamination",
+   "name": "Backsheet lamination",
+   "inputs": [
+    {
+     "good": "pet",
+     "role": "material"
+    },
+    {
+     "good": "pvdf",
+     "role": "material"
+    },
+    {
+     "good": "polyethylene",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "pv-backsheet",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Solar_panel"
+   ],
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {}
   },
   {
    "id": "barium-titanate-synthesis",
@@ -6587,6 +7942,74 @@
     ],
     "hydrofluoric-acid": [
      "wp:Graphite"
+    ]
+   }
+  },
+  {
+   "id": "battery-pack-assembly",
+   "name": "Battery pack assembly",
+   "inputs": [
+    {
+     "good": "li-ion-cell",
+     "role": "material"
+    },
+    {
+     "good": "nickel",
+     "role": "material"
+    },
+    {
+     "good": "pcba",
+     "role": "material"
+    },
+    {
+     "good": "aluminium-extrusion",
+     "role": "material"
+    },
+    {
+     "good": "polycarbonate",
+     "role": "material"
+    },
+    {
+     "good": "copper-wire",
+     "role": "material"
+    },
+    {
+     "good": "pvc",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "battery-pack",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Battery_pack",
+    "wp:Electric_bicycle"
+   ],
+   "notes": "A product used as an input — the 18650 cell is one of the first ten products. A 36 V, 14 Ah pack holds about 40 cells (10 in series, 4 in parallel) monitored by a BMS board.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "battery-pack": [
+     "wp:Battery_pack",
+     "wp:Electric_bicycle"
+    ],
+    "electricity": [
+     "wp:Battery_pack",
+     "wp:Electric_bicycle"
+    ],
+    "li-ion-cell": [
+     "wp:Battery_pack",
+     "wp:Electric_bicycle"
+    ],
+    "nickel": [
+     "wp:Electric_bicycle"
     ]
    }
   },
@@ -7499,6 +8922,55 @@
    }
   },
   {
+   "id": "caffeine-synthesis",
+   "name": "Synthetic caffeine production",
+   "inputs": [
+    {
+     "good": "urea",
+     "role": "material"
+    },
+    {
+     "good": "acetic-acid",
+     "role": "material"
+    },
+    {
+     "good": "chlorine",
+     "role": "material"
+    },
+    {
+     "good": "methanol",
+     "role": "material"
+    },
+    {
+     "good": "ammonia",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "caffeine",
+     "role": "primary"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "wp:Caffeine"
+   ],
+   "notes": "Alternative route, mostly in China and India; built from dimethylurea (urea + methylamine) and cyanoacetic acid (from chloroacetic acid).",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "ammonia": [
+     "wp:Caffeine"
+    ],
+    "caffeine": [
+     "wp:Caffeine"
+    ],
+    "urea": [
+     "wp:Caffeine"
+    ]
+   }
+  },
+  {
    "id": "cam-calcination",
    "name": "Cathode active material calcination",
    "inputs": [
@@ -7682,6 +9154,58 @@
    "evidence": {
     "borosilicate-glass": [
      "wp:Borosilicate_glass"
+    ]
+   }
+  },
+  {
+   "id": "caramel-color-production",
+   "name": "Class IV caramel colour production",
+   "inputs": [
+    {
+     "good": "hfcs",
+     "role": "material"
+    },
+    {
+     "good": "ammonia",
+     "role": "material"
+    },
+    {
+     "good": "sulfur",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "caramel-color",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Caramel_color"
+   ],
+   "notes": "Sugars are heated with ammonium sulfite (made from ammonia and sulfur dioxide).",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "ammonia": [
+     "wp:Caramel_color"
+    ],
+    "caramel-color": [
+     "wp:Caramel_color"
+    ],
+    "process-heat": [
+     "wp:Caramel_color"
+    ],
+    "water": [
+     "wp:Caramel_color"
     ]
    }
   },
@@ -8271,6 +9795,215 @@
    }
   },
   {
+   "id": "charger-assembly",
+   "name": "Charger assembly",
+   "inputs": [
+    {
+     "good": "pcba",
+     "role": "material"
+    },
+    {
+     "good": "gan-transistor",
+     "role": "material"
+    },
+    {
+     "good": "transformer",
+     "role": "material"
+    },
+    {
+     "good": "passive-components",
+     "role": "material"
+    },
+    {
+     "good": "usb-c-connector",
+     "role": "material"
+    },
+    {
+     "good": "polycarbonate",
+     "role": "material"
+    },
+    {
+     "good": "brass",
+     "role": "material"
+    },
+    {
+     "good": "solder",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "paperboard",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "usb-c-charger",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Battery_charger",
+    "wp:Switched-mode_power_supply",
+    "wp:Gallium_nitride"
+   ],
+   "notes": "A switch-mode supply — rectify mains, switch at high frequency with the GaN transistor through the small transformer, then regulate to USB-C power. Plug pins are brass.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "electricity": [
+     "wp:Battery_charger",
+     "wp:Switched-mode_power_supply",
+     "wp:Gallium_nitride"
+    ],
+    "gan-transistor": [
+     "wp:Gallium_nitride"
+    ],
+    "passive-components": [
+     "wp:Switched-mode_power_supply"
+    ],
+    "transformer": [
+     "wp:Switched-mode_power_supply"
+    ],
+    "usb-c-charger": [
+     "wp:Battery_charger",
+     "wp:Switched-mode_power_supply",
+     "wp:Gallium_nitride"
+    ]
+   }
+  },
+  {
+   "id": "cheddar-making",
+   "name": "Cheddar making (curdling, cheddaring, pressing, ageing)",
+   "inputs": [
+    {
+     "good": "raw-milk",
+     "role": "material"
+    },
+    {
+     "good": "starter-cultures",
+     "role": "material"
+    },
+    {
+     "good": "rennet",
+     "role": "material"
+    },
+    {
+     "good": "salt",
+     "role": "material"
+    },
+    {
+     "good": "annatto",
+     "role": "material"
+    },
+    {
+     "good": "calcium-chloride",
+     "role": "material"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "cheese-packaging",
+     "role": "packaging"
+    },
+    {
+     "good": "corrugated-box",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "cheddar-cheese",
+     "role": "primary"
+    },
+    {
+     "good": "whey",
+     "role": "co-product"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Cheddar_cheese",
+    "wp:Cheesemaking",
+    "wp:Whey"
+   ],
+   "notes": "About 10 kg of milk makes 1 kg of cheese — the other ~9 kg is whey. Milk is pasteurised first; annatto is only used in orange cheddar.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "annatto": [
+     "wp:Cheddar_cheese"
+    ],
+    "cheddar-cheese": [
+     "wp:Cheddar_cheese",
+     "wp:Cheesemaking",
+     "wp:Whey"
+    ],
+    "cheese-packaging": [
+     "wp:Cheddar_cheese"
+    ],
+    "process-heat": [
+     "wp:Whey"
+    ],
+    "raw-milk": [
+     "wp:Cheddar_cheese",
+     "wp:Cheesemaking",
+     "wp:Whey"
+    ],
+    "rennet": [
+     "wp:Cheddar_cheese",
+     "wp:Cheesemaking",
+     "wp:Whey"
+    ],
+    "salt": [
+     "wp:Cheddar_cheese",
+     "wp:Cheesemaking"
+    ],
+    "starter-cultures": [
+     "wp:Cheesemaking"
+    ],
+    "whey": [
+     "wp:Cheddar_cheese",
+     "wp:Cheesemaking",
+     "wp:Whey"
+    ]
+   }
+  },
+  {
+   "id": "cheese-packaging-film",
+   "name": "Barrier film extrusion",
+   "inputs": [
+    {
+     "good": "polyethylene",
+     "role": "material"
+    },
+    {
+     "good": "nylon",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "cheese-packaging",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Vacuum_packing"
+   ],
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {}
+  },
+  {
    "id": "chemical-recovery",
    "name": "Kraft chemical recovery (recovery boiler and causticising)",
    "inputs": [
@@ -8604,6 +10337,121 @@
    }
   },
   {
+   "id": "citrus-farming",
+   "name": "Citrus growing",
+   "inputs": [
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "sunlight",
+     "role": "material"
+    },
+    {
+     "good": "nitrogen-fertilizer",
+     "role": "material"
+    },
+    {
+     "good": "potash-fertilizer",
+     "role": "material"
+    },
+    {
+     "good": "pesticides",
+     "role": "material"
+    },
+    {
+     "good": "diesel",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "citrus-fruit",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Citrus",
+    "wp:Orange_juice"
+   ],
+   "file": "data/recipes/agriculture.yaml",
+   "evidence": {
+    "citrus-fruit": [
+     "wp:Citrus",
+     "wp:Orange_juice"
+    ],
+    "water": [
+     "wp:Citrus",
+     "wp:Orange_juice"
+    ]
+   }
+  },
+  {
+   "id": "citrus-processing",
+   "name": "Citrus juice extraction",
+   "inputs": [
+    {
+     "good": "citrus-fruit",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "orange-juice",
+     "role": "primary"
+    },
+    {
+     "good": "citrus-oil",
+     "role": "co-product"
+    },
+    {
+     "good": "citrus-pulp-pellets",
+     "role": "co-product"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Orange_juice",
+    "wp:Orange_oil"
+   ],
+   "notes": "About half the fruit becomes juice; peel oil is recovered during extraction and the rest is dried into cattle feed.",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "citrus-fruit": [
+     "wp:Orange_juice",
+     "wp:Orange_oil"
+    ],
+    "citrus-oil": [
+     "wp:Orange_juice",
+     "wp:Orange_oil"
+    ],
+    "orange-juice": [
+     "wp:Orange_juice",
+     "wp:Orange_oil"
+    ],
+    "process-heat": [
+     "wp:Orange_juice"
+    ],
+    "water": [
+     "wp:Orange_juice"
+    ]
+   }
+  },
+  {
    "id": "cmc-production",
    "name": "Carboxymethyl cellulose production",
    "inputs": [
@@ -8908,6 +10756,103 @@
    }
   },
   {
+   "id": "coffee-bag-converting",
+   "name": "Laminating and converting valve bags",
+   "inputs": [
+    {
+     "good": "pet",
+     "role": "material"
+    },
+    {
+     "good": "aluminium-foil",
+     "role": "material"
+    },
+    {
+     "good": "polyethylene",
+     "role": "material"
+    },
+    {
+     "good": "organic-pigments",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "coffee-bag",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Coffee_bag"
+   ],
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "coffee-bag": [
+     "wp:Coffee_bag"
+    ],
+    "polyethylene": [
+     "wp:Coffee_bag"
+    ]
+   }
+  },
+  {
+   "id": "coffee-farming",
+   "name": "Coffee farming and harvesting",
+   "inputs": [
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "sunlight",
+     "role": "material"
+    },
+    {
+     "good": "nitrogen-fertilizer",
+     "role": "material"
+    },
+    {
+     "good": "potash-fertilizer",
+     "role": "material"
+    },
+    {
+     "good": "pesticides",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "coffee-cherries",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Coffee_production",
+    "wp:Coffee"
+   ],
+   "notes": "Mostly smallholder farms in Brazil, Vietnam, Colombia and Ethiopia; arabica is often hand-picked.",
+   "file": "data/recipes/agriculture.yaml",
+   "evidence": {
+    "coffee-cherries": [
+     "wp:Coffee_production",
+     "wp:Coffee"
+    ],
+    "pesticides": [
+     "wp:Coffee_production",
+     "wp:Coffee"
+    ],
+    "sunlight": [
+     "wp:Coffee_production"
+    ],
+    "water": [
+     "wp:Coffee_production",
+     "wp:Coffee"
+    ]
+   }
+  },
+  {
    "id": "coffee-maker-assembly",
    "name": "Coffee maker moulding and assembly",
    "inputs": [
@@ -8999,6 +10944,186 @@
    }
   },
   {
+   "id": "coffee-packing",
+   "name": "Coffee packing with nitrogen flush",
+   "inputs": [
+    {
+     "good": "roasted-coffee",
+     "role": "material"
+    },
+    {
+     "good": "nitrogen",
+     "role": "material"
+    },
+    {
+     "good": "coffee-bag",
+     "role": "packaging"
+    },
+    {
+     "good": "corrugated-box",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "bag-of-coffee",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Coffee_bag",
+    "wp:Coffee_roasting"
+   ],
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "bag-of-coffee": [
+     "wp:Coffee_bag",
+     "wp:Coffee_roasting"
+    ],
+    "coffee-bag": [
+     "wp:Coffee_bag"
+    ],
+    "nitrogen": [
+     "wp:Coffee_roasting"
+    ],
+    "roasted-coffee": [
+     "wp:Coffee_roasting"
+    ]
+   }
+  },
+  {
+   "id": "coffee-roasting",
+   "name": "Coffee roasting",
+   "inputs": [
+    {
+     "good": "green-coffee",
+     "role": "material"
+    },
+    {
+     "good": "natural-gas",
+     "role": "energy"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "roasted-coffee",
+     "role": "primary"
+    },
+    {
+     "good": "coffee-chaff",
+     "role": "byproduct"
+    },
+    {
+     "good": "carbon-dioxide",
+     "role": "byproduct"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Coffee_roasting"
+   ],
+   "notes": "Freshly roasted beans keep releasing CO2 for days — the reason coffee bags need a one-way valve.",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "carbon-dioxide": [
+     "wp:Coffee_roasting"
+    ],
+    "electricity": [
+     "wp:Coffee_roasting"
+    ],
+    "green-coffee": [
+     "wp:Coffee_roasting"
+    ],
+    "natural-gas": [
+     "wp:Coffee_roasting"
+    ],
+    "roasted-coffee": [
+     "wp:Coffee_roasting"
+    ]
+   }
+  },
+  {
+   "id": "coffee-wet-processing",
+   "name": "Coffee pulping, fermenting, drying and hulling",
+   "inputs": [
+    {
+     "good": "coffee-cherries",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "sunlight",
+     "role": "energy"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "jute-sacks",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "green-coffee",
+     "role": "primary"
+    },
+    {
+     "good": "coffee-pulp",
+     "role": "co-product"
+    },
+    {
+     "good": "coffee-husks",
+     "role": "byproduct"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Coffee_production",
+    "wp:Green_coffee"
+   ],
+   "notes": "The \"washed\" method. The natural (dry) method dries whole cherries and hulls them later, leaving husks instead of wet pulp. Green coffee is shipped in jute sacks.",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "coffee-cherries": [
+     "wp:Coffee_production",
+     "wp:Green_coffee"
+    ],
+    "coffee-husks": [
+     "wp:Coffee_production"
+    ],
+    "coffee-pulp": [
+     "wp:Coffee_production"
+    ],
+    "electricity": [
+     "wp:Coffee_production"
+    ],
+    "green-coffee": [
+     "wp:Coffee_production",
+     "wp:Green_coffee"
+    ],
+    "jute-sacks": [
+     "wp:Coffee_production"
+    ],
+    "sunlight": [
+     "wp:Coffee_production"
+    ],
+    "water": [
+     "wp:Coffee_production",
+     "wp:Green_coffee"
+    ]
+   }
+  },
+  {
    "id": "coke-making",
    "name": "Coke making (coking ovens)",
    "inputs": [
@@ -9047,6 +11172,149 @@
     ],
     "process-heat": [
      "wp:Coke_(fuel)"
+    ]
+   }
+  },
+  {
+   "id": "cola-bottling",
+   "name": "Syrup mixing, carbonation and bottling",
+   "inputs": [
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "hfcs",
+     "role": "material"
+    },
+    {
+     "good": "carbon-dioxide",
+     "role": "material"
+    },
+    {
+     "good": "caramel-color",
+     "role": "material"
+    },
+    {
+     "good": "phosphoric-acid",
+     "role": "material"
+    },
+    {
+     "good": "caffeine",
+     "role": "material"
+    },
+    {
+     "good": "cola-flavouring",
+     "role": "material"
+    },
+    {
+     "good": "activated-carbon",
+     "role": "consumable"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "pet-bottle",
+     "role": "packaging"
+    },
+    {
+     "good": "polyethylene",
+     "role": "packaging"
+    },
+    {
+     "good": "corrugated-box",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "bottle-of-cola",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Cola",
+    "wp:High-fructose_corn_syrup",
+    "wp:Phosphoric_acid"
+   ],
+   "notes": "Water is filtered and treated first. In Mexico and Europe, cane or beet sugar often replaces HFCS.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "activated-carbon": [
+     "wp:High-fructose_corn_syrup",
+     "wp:Phosphoric_acid"
+    ],
+    "bottle-of-cola": [
+     "wp:Cola",
+     "wp:High-fructose_corn_syrup",
+     "wp:Phosphoric_acid"
+    ],
+    "caffeine": [
+     "wp:Cola"
+    ],
+    "caramel-color": [
+     "wp:Cola"
+    ],
+    "cola-flavouring": [
+     "wp:Cola"
+    ],
+    "hfcs": [
+     "wp:Cola",
+     "wp:High-fructose_corn_syrup"
+    ],
+    "phosphoric-acid": [
+     "wp:Cola",
+     "wp:Phosphoric_acid"
+    ],
+    "water": [
+     "wp:Cola",
+     "wp:High-fructose_corn_syrup",
+     "wp:Phosphoric_acid"
+    ]
+   }
+  },
+  {
+   "id": "cola-flavour-blending",
+   "name": "Cola flavour concentrate blending",
+   "inputs": [
+    {
+     "good": "citrus-oil",
+     "role": "material"
+    },
+    {
+     "good": "vanillin",
+     "role": "material"
+    },
+    {
+     "good": "ethanol",
+     "role": "material"
+    },
+    {
+     "good": "phosphoric-acid",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "cola-flavouring",
+     "role": "primary"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "wp:Cola"
+   ],
+   "notes": "Exact recipes are trade secrets; typical cola flavour combines citrus oils, vanilla, cinnamon and nutmeg extracts.",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "cola-flavouring": [
+     "wp:Cola"
+    ],
+    "phosphoric-acid": [
+     "wp:Cola"
     ]
    }
   },
@@ -10157,6 +12425,167 @@
    }
   },
   {
+   "id": "decaffeination",
+   "name": "Supercritical CO2 decaffeination",
+   "inputs": [
+    {
+     "good": "green-coffee",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "carbon-dioxide",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "activated-carbon",
+     "role": "consumable"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "decaf-green-coffee",
+     "role": "primary"
+    },
+    {
+     "good": "caffeine",
+     "role": "co-product"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Decaffeination",
+    "wp:Caffeine"
+   ],
+   "notes": "Other routes use water (Swiss Water) or ethyl acetate / dichloromethane solvents. Recovered caffeine is sold to drinks and pharmaceutical makers.",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "activated-carbon": [
+     "wp:Decaffeination",
+     "wp:Caffeine"
+    ],
+    "caffeine": [
+     "wp:Decaffeination",
+     "wp:Caffeine"
+    ],
+    "carbon-dioxide": [
+     "wp:Decaffeination",
+     "wp:Caffeine"
+    ],
+    "electricity": [
+     "wp:Caffeine"
+    ],
+    "green-coffee": [
+     "wp:Decaffeination",
+     "wp:Caffeine"
+    ],
+    "water": [
+     "wp:Decaffeination",
+     "wp:Caffeine"
+    ]
+   }
+  },
+  {
+   "id": "diaper-converting",
+   "name": "Diaper converting line",
+   "inputs": [
+    {
+     "good": "fluff-pulp",
+     "role": "material"
+    },
+    {
+     "good": "superabsorbent-polymer",
+     "role": "material"
+    },
+    {
+     "good": "nonwoven-fabric",
+     "role": "material"
+    },
+    {
+     "good": "polyethylene",
+     "role": "material"
+    },
+    {
+     "good": "calcium-carbonate",
+     "role": "material"
+    },
+    {
+     "good": "elastane",
+     "role": "material"
+    },
+    {
+     "good": "hot-melt-adhesive",
+     "role": "material"
+    },
+    {
+     "good": "polypropylene",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "corrugated-box",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "diaper",
+     "role": "primary"
+    },
+    {
+     "good": "recovered-paper",
+     "role": "byproduct"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Diaper",
+    "wp:Superabsorbent_polymer",
+    "wp:Fluff_pulp"
+   ],
+   "notes": "The backsheet is breathable polyethylene film made microporous with calcium carbonate filler. Elastane strands gather the leg cuffs; polypropylene tapes fasten it. Pulp trim is recycled. Diapers are sold in polyethylene bags (the same polyethylene input).",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "diaper": [
+     "wp:Diaper",
+     "wp:Superabsorbent_polymer",
+     "wp:Fluff_pulp"
+    ],
+    "electricity": [
+     "wp:Superabsorbent_polymer"
+    ],
+    "fluff-pulp": [
+     "wp:Superabsorbent_polymer",
+     "wp:Fluff_pulp"
+    ],
+    "hot-melt-adhesive": [
+     "wp:Diaper"
+    ],
+    "nonwoven-fabric": [
+     "wp:Diaper"
+    ],
+    "polyethylene": [
+     "wp:Diaper",
+     "wp:Superabsorbent_polymer"
+    ],
+    "superabsorbent-polymer": [
+     "wp:Diaper",
+     "wp:Superabsorbent_polymer",
+     "wp:Fluff_pulp"
+    ]
+   }
+  },
+  {
    "id": "drivetrain-manufacturing",
    "name": "Drivetrain manufacturing",
    "inputs": [
@@ -10214,6 +12643,115 @@
    }
   },
   {
+   "id": "e-bike-assembly",
+   "name": "E-bike assembly",
+   "inputs": [
+    {
+     "good": "bicycle-frame",
+     "role": "material"
+    },
+    {
+     "good": "wheelset",
+     "role": "material"
+    },
+    {
+     "good": "bicycle-tire",
+     "role": "material"
+    },
+    {
+     "good": "inner-tube",
+     "role": "material"
+    },
+    {
+     "good": "bicycle-chain",
+     "role": "material"
+    },
+    {
+     "good": "drivetrain",
+     "role": "material"
+    },
+    {
+     "good": "brakes-and-cables",
+     "role": "material"
+    },
+    {
+     "good": "saddle",
+     "role": "material"
+    },
+    {
+     "good": "bearings",
+     "role": "material"
+    },
+    {
+     "good": "hub-motor",
+     "role": "material"
+    },
+    {
+     "good": "battery-pack",
+     "role": "material"
+    },
+    {
+     "good": "motor-controller",
+     "role": "material"
+    },
+    {
+     "good": "sbr-rubber",
+     "role": "material"
+    },
+    {
+     "good": "fasteners",
+     "role": "material"
+    },
+    {
+     "good": "lithium-grease",
+     "role": "material"
+    },
+    {
+     "good": "corrugated-box",
+     "role": "packaging"
+    },
+    {
+     "good": "polyethylene",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "e-bike",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Electric_bicycle"
+   ],
+   "notes": "Shares nearly all of its mechanical parts with the bicycle. Many e-bikes use hydraulic disc brakes instead of rim brakes.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "battery-pack": [
+     "wp:Electric_bicycle"
+    ],
+    "bicycle-tire": [
+     "wp:Electric_bicycle"
+    ],
+    "drivetrain": [
+     "wp:Electric_bicycle"
+    ],
+    "e-bike": [
+     "wp:Electric_bicycle"
+    ],
+    "fasteners": [
+     "wp:Electric_bicycle"
+    ],
+    "hub-motor": [
+     "wp:Electric_bicycle"
+    ],
+    "wheelset": [
+     "wp:Electric_bicycle"
+    ]
+   }
+  },
+  {
    "id": "edta-production",
    "name": "EDTA production",
    "inputs": [
@@ -10248,6 +12786,51 @@
     ],
     "chelating-agents": [
      "wp:Ethylenediaminetetraacetic_acid"
+    ]
+   }
+  },
+  {
+   "id": "elastane-spinning",
+   "name": "Elastane dry spinning",
+   "inputs": [
+    {
+     "good": "isocyanates",
+     "role": "material"
+    },
+    {
+     "good": "propylene-oxide",
+     "role": "material"
+    },
+    {
+     "good": "solvents",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "elastane",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Spandex"
+   ],
+   "notes": "A prepolymer of polyether glycol and MDI is chain-extended with a diamine and spun from solvent.",
+   "file": "data/recipes/petrochemicals.yaml",
+   "evidence": {
+    "elastane": [
+     "wp:Spandex"
+    ],
+    "isocyanates": [
+     "wp:Spandex"
+    ],
+    "solvents": [
+     "wp:Spandex"
     ]
    }
   },
@@ -10313,6 +12896,53 @@
     ],
     "steel-scrap": [
      "wp:Electric_arc_furnace"
+    ]
+   }
+  },
+  {
+   "id": "electrical-steel-rolling",
+   "name": "Electrical steel rolling and coating",
+   "inputs": [
+    {
+     "good": "steel",
+     "role": "material"
+    },
+    {
+     "good": "ferrosilicon",
+     "role": "material"
+    },
+    {
+     "good": "magnesium-oxide",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "electrical-steel",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Electrical_steel"
+   ],
+   "file": "data/recipes/metals.yaml",
+   "evidence": {
+    "electrical-steel": [
+     "wp:Electrical_steel"
+    ],
+    "electricity": [
+     "wp:Electrical_steel"
+    ],
+    "ferrosilicon": [
+     "wp:Electrical_steel"
+    ],
+    "steel": [
+     "wp:Electrical_steel"
     ]
    }
   },
@@ -10780,6 +13410,46 @@
    }
   },
   {
+   "id": "eva-copolymerisation",
+   "name": "EVA high-pressure copolymerisation",
+   "inputs": [
+    {
+     "good": "ethylene",
+     "role": "material"
+    },
+    {
+     "good": "vinyl-acetate",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "eva",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Ethylene-vinyl_acetate"
+   ],
+   "file": "data/recipes/petrochemicals.yaml",
+   "evidence": {
+    "ethylene": [
+     "wp:Ethylene-vinyl_acetate"
+    ],
+    "eva": [
+     "wp:Ethylene-vinyl_acetate"
+    ],
+    "vinyl-acetate": [
+     "wp:Ethylene-vinyl_acetate"
+    ]
+   }
+  },
+  {
    "id": "factice-making",
    "name": "Factice production",
    "inputs": [
@@ -10855,6 +13525,59 @@
     "zinc": [
      "wp:Screw",
      "wp:Galvanization"
+    ]
+   }
+  },
+  {
+   "id": "fatty-alcohol-production",
+   "name": "Fatty alcohol production (oil hydrogenation)",
+   "inputs": [
+    {
+     "good": "palm-kernel-oil",
+     "role": "material"
+    },
+    {
+     "good": "coconut-oil",
+     "role": "material"
+    },
+    {
+     "good": "methanol",
+     "role": "material"
+    },
+    {
+     "good": "hydrogen",
+     "role": "material"
+    },
+    {
+     "good": "catalysts",
+     "role": "consumable"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "fatty-alcohols",
+     "role": "primary"
+    },
+    {
+     "good": "glycerin",
+     "role": "co-product"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Fatty_alcohol"
+   ],
+   "notes": "Oils are converted to methyl esters (releasing glycerin), then hydrogenated to alcohols. Synthetic routes from ethylene also exist.",
+   "file": "data/recipes/chemicals.yaml",
+   "evidence": {
+    "coconut-oil": [
+     "wp:Fatty_alcohol"
+    ],
+    "fatty-alcohols": [
+     "wp:Fatty_alcohol"
+    ],
+    "palm-kernel-oil": [
+     "wp:Fatty_alcohol"
     ]
    }
   },
@@ -11174,6 +13897,40 @@
    }
   },
   {
+   "id": "fluff-pulp-production",
+   "name": "Fluff pulp drying and reeling",
+   "inputs": [
+    {
+     "good": "bleached-pulp",
+     "role": "material"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "fluff-pulp",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Fluff_pulp"
+   ],
+   "notes": "Made from long-fibre southern pine; dried as rolls rather than sheets and fluffed at the diaper factory.",
+   "file": "data/recipes/forestry.yaml",
+   "evidence": {
+    "bleached-pulp": [
+     "wp:Fluff_pulp"
+    ],
+    "fluff-pulp": [
+     "wp:Fluff_pulp"
+    ]
+   }
+  },
+  {
    "id": "food-additive-fermentation",
    "name": "Enzyme and ascorbic acid fermentation",
    "inputs": [
@@ -11296,6 +14053,87 @@
    }
   },
   {
+   "id": "gan-device-fabrication",
+   "name": "GaN-on-silicon transistor fabrication",
+   "inputs": [
+    {
+     "good": "silicon-wafer",
+     "role": "material"
+    },
+    {
+     "good": "gallium",
+     "role": "material"
+    },
+    {
+     "good": "ammonia",
+     "role": "material"
+    },
+    {
+     "good": "aluminium",
+     "role": "material"
+    },
+    {
+     "good": "gold",
+     "role": "material"
+    },
+    {
+     "good": "epoxy-resin",
+     "role": "material"
+    },
+    {
+     "good": "copper",
+     "role": "material"
+    },
+    {
+     "good": "semiconductor-process-chemicals",
+     "role": "consumable"
+    },
+    {
+     "good": "hydrogen",
+     "role": "consumable"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "gan-transistor",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Gallium_nitride"
+   ],
+   "notes": "Aluminium gallium nitride / gallium nitride layers are grown by MOCVD on large silicon wafers, then processed and packaged.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "aluminium": [
+     "wp:Gallium_nitride"
+    ],
+    "ammonia": [
+     "wp:Gallium_nitride"
+    ],
+    "electricity": [
+     "wp:Gallium_nitride"
+    ],
+    "gallium": [
+     "wp:Gallium_nitride"
+    ],
+    "gan-transistor": [
+     "wp:Gallium_nitride"
+    ],
+    "hydrogen": [
+     "wp:Gallium_nitride"
+    ],
+    "silicon-wafer": [
+     "wp:Gallium_nitride"
+    ]
+   }
+  },
+  {
    "id": "glass-fiber-drawing",
    "name": "E-glass fibre drawing",
    "inputs": [
@@ -11371,6 +14209,82 @@
     ],
     "soda-lime-glass": [
      "wp:Glass_recycling"
+    ]
+   }
+  },
+  {
+   "id": "glaze-preparation",
+   "name": "Glaze batching and ball milling",
+   "inputs": [
+    {
+     "good": "feldspar",
+     "role": "material"
+    },
+    {
+     "good": "silica-sand",
+     "role": "material"
+    },
+    {
+     "good": "kaolin",
+     "role": "material"
+    },
+    {
+     "good": "calcium-carbonate",
+     "role": "material"
+    },
+    {
+     "good": "zinc-oxide",
+     "role": "material"
+    },
+    {
+     "good": "boric-acid",
+     "role": "material"
+    },
+    {
+     "good": "iron-oxide-pigment",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "ceramic-glaze",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Ceramic_glaze",
+    "usgs:Feldspar_and_Nepheline_Syenite"
+   ],
+   "notes": "Boron is usually added as a pre-melted frit; colour comes from metal oxides such as iron, cobalt or titanium.",
+   "file": "data/recipes/minerals.yaml",
+   "evidence": {
+    "ceramic-glaze": [
+     "wp:Ceramic_glaze"
+    ],
+    "electricity": [
+     "wp:Ceramic_glaze"
+    ],
+    "feldspar": [
+     "wp:Ceramic_glaze",
+     "usgs:Feldspar_and_Nepheline_Syenite"
+    ],
+    "kaolin": [
+     "wp:Ceramic_glaze"
+    ],
+    "silica-sand": [
+     "usgs:Feldspar_and_Nepheline_Syenite"
+    ],
+    "water": [
+     "wp:Ceramic_glaze"
     ]
    }
   },
@@ -11864,6 +14778,64 @@
    }
   },
   {
+   "id": "hfcs-production",
+   "name": "Starch hydrolysis and isomerisation (HFCS)",
+   "inputs": [
+    {
+     "good": "starch",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "food-additives",
+     "role": "material"
+    },
+    {
+     "good": "activated-carbon",
+     "role": "consumable"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "hfcs",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:High-fructose_corn_syrup"
+   ],
+   "notes": "Enzymes (alpha-amylase, glucoamylase, then glucose isomerase) turn starch into a 42% then 55% fructose syrup.",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "activated-carbon": [
+     "wp:High-fructose_corn_syrup"
+    ],
+    "food-additives": [
+     "wp:High-fructose_corn_syrup"
+    ],
+    "hfcs": [
+     "wp:High-fructose_corn_syrup"
+    ],
+    "process-heat": [
+     "wp:High-fructose_corn_syrup"
+    ],
+    "starch": [
+     "wp:High-fructose_corn_syrup"
+    ],
+    "water": [
+     "wp:High-fructose_corn_syrup"
+    ]
+   }
+  },
+  {
    "id": "hop-farming",
    "name": "Hop growing, drying and pelleting",
    "inputs": [
@@ -11917,6 +14889,134 @@
     ],
     "water": [
      "wp:Hops"
+    ]
+   }
+  },
+  {
+   "id": "hot-melt-compounding",
+   "name": "Hot-melt adhesive compounding",
+   "inputs": [
+    {
+     "good": "styrene",
+     "role": "material"
+    },
+    {
+     "good": "butadiene",
+     "role": "material"
+    },
+    {
+     "good": "tall-oil",
+     "role": "material"
+    },
+    {
+     "good": "paraffin-wax",
+     "role": "material"
+    },
+    {
+     "good": "pyrolysis-gasoline",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "hot-melt-adhesive",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Hot-melt_adhesive"
+   ],
+   "notes": "SBS block copolymer (styrene + butadiene) is blended with rosin-ester tackifier (from tall oil) or C5/C9 hydrocarbon resins (from pyrolysis gasoline) and wax.",
+   "file": "data/recipes/chemicals.yaml",
+   "evidence": {
+    "butadiene": [
+     "wp:Hot-melt_adhesive"
+    ],
+    "hot-melt-adhesive": [
+     "wp:Hot-melt_adhesive"
+    ],
+    "paraffin-wax": [
+     "wp:Hot-melt_adhesive"
+    ],
+    "styrene": [
+     "wp:Hot-melt_adhesive"
+    ]
+   }
+  },
+  {
+   "id": "hub-motor-manufacturing",
+   "name": "Hub motor manufacturing",
+   "inputs": [
+    {
+     "good": "ndfeb-magnet",
+     "role": "material"
+    },
+    {
+     "good": "electrical-steel",
+     "role": "material"
+    },
+    {
+     "good": "copper-wire",
+     "role": "material"
+    },
+    {
+     "good": "aluminium-extrusion",
+     "role": "material"
+    },
+    {
+     "good": "bearings",
+     "role": "material"
+    },
+    {
+     "good": "steel",
+     "role": "material"
+    },
+    {
+     "good": "nylon",
+     "role": "material"
+    },
+    {
+     "good": "epoxy-resin",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "hub-motor",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Wheel_hub_motor",
+    "wp:Brushless_DC_electric_motor"
+   ],
+   "notes": "Geared hub motors add nylon planetary gears; direct-drive ones don't.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "bearings": [
+     "wp:Brushless_DC_electric_motor"
+    ],
+    "copper-wire": [
+     "wp:Brushless_DC_electric_motor"
+    ],
+    "electricity": [
+     "wp:Wheel_hub_motor",
+     "wp:Brushless_DC_electric_motor"
+    ],
+    "hub-motor": [
+     "wp:Wheel_hub_motor"
+    ],
+    "ndfeb-magnet": [
+     "wp:Brushless_DC_electric_motor"
+    ],
+    "nylon": [
+     "wp:Brushless_DC_electric_motor"
     ]
    }
   },
@@ -12251,6 +15351,133 @@
     ],
     "phosgene": [
      "wp:Methylene_diphenyl_diisocyanate"
+    ]
+   }
+  },
+  {
+   "id": "junction-box-assembly",
+   "name": "Junction box assembly",
+   "inputs": [
+    {
+     "good": "polycarbonate",
+     "role": "material"
+    },
+    {
+     "good": "integrated-circuit",
+     "role": "material"
+    },
+    {
+     "good": "copper-wire",
+     "role": "material"
+    },
+    {
+     "good": "pvc",
+     "role": "material"
+    },
+    {
+     "good": "brass",
+     "role": "material"
+    },
+    {
+     "good": "silicone",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "junction-box",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Junction_box",
+    "wp:Solar_panel"
+   ],
+   "notes": "Bypass diodes (semiconductor devices) prevent shaded cells from overheating.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "junction-box": [
+     "wp:Junction_box",
+     "wp:Solar_panel"
+    ]
+   }
+  },
+  {
+   "id": "jute-growing-retting",
+   "name": "Jute growing and retting",
+   "inputs": [
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "sunlight",
+     "role": "material"
+    },
+    {
+     "good": "nitrogen-fertilizer",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "jute",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Jute"
+   ],
+   "notes": "Stalks are soaked in water for weeks (retting) so the fibre can be stripped.",
+   "file": "data/recipes/textiles.yaml",
+   "evidence": {
+    "jute": [
+     "wp:Jute"
+    ],
+    "water": [
+     "wp:Jute"
+    ]
+   }
+  },
+  {
+   "id": "jute-weaving",
+   "name": "Jute spinning and weaving into sacks",
+   "inputs": [
+    {
+     "good": "jute",
+     "role": "material"
+    },
+    {
+     "good": "vegetable-oil",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "jute-sacks",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Jute",
+    "wp:Hessian_fabric"
+   ],
+   "notes": "Jute batching oil (traditionally mineral oil, now often vegetable oil) softens the fibre for spinning.",
+   "file": "data/recipes/textiles.yaml",
+   "evidence": {
+    "jute": [
+     "wp:Jute",
+     "wp:Hessian_fabric"
+    ],
+    "jute-sacks": [
+     "wp:Hessian_fabric"
     ]
    }
   },
@@ -13010,6 +16237,66 @@
    }
   },
   {
+   "id": "magnet-sintering",
+   "name": "NdFeB magnet sintering",
+   "inputs": [
+    {
+     "good": "neodymium",
+     "role": "material"
+    },
+    {
+     "good": "steel-scrap",
+     "role": "material"
+    },
+    {
+     "good": "boric-acid",
+     "role": "material"
+    },
+    {
+     "good": "rare-earth-oxides",
+     "role": "material"
+    },
+    {
+     "good": "nickel",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "argon",
+     "role": "consumable"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "ndfeb-magnet",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Neodymium_magnet"
+   ],
+   "notes": "Pure iron and ferroboron are melted with Nd(Pr) and a little dysprosium (a heavy rare earth), milled to powder, aligned in a magnetic field, sintered and nickel-plated. Steel scrap stands in for the electrolytic iron here.",
+   "file": "data/recipes/metals.yaml",
+   "evidence": {
+    "electricity": [
+     "wp:Neodymium_magnet"
+    ],
+    "ndfeb-magnet": [
+     "wp:Neodymium_magnet"
+    ],
+    "neodymium": [
+     "wp:Neodymium_magnet"
+    ],
+    "nickel": [
+     "wp:Neodymium_magnet"
+    ]
+   }
+  },
+  {
    "id": "malting",
    "name": "Malting (steeping, germination, kilning)",
    "inputs": [
@@ -13269,6 +16556,54 @@
    }
   },
   {
+   "id": "midsole-moulding",
+   "name": "EVA midsole compression moulding",
+   "inputs": [
+    {
+     "good": "eva",
+     "role": "material"
+    },
+    {
+     "good": "azodicarbonamide",
+     "role": "material"
+    },
+    {
+     "good": "zinc-oxide",
+     "role": "material"
+    },
+    {
+     "good": "calcium-carbonate",
+     "role": "material"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "eva-midsole",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Ethylene-vinyl_acetate",
+    "wp:Azodicarbonamide"
+   ],
+   "notes": "Zinc oxide activates the blowing agent; a peroxide cross-links the foam.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "azodicarbonamide": [
+     "wp:Azodicarbonamide"
+    ],
+    "eva": [
+     "wp:Ethylene-vinyl_acetate",
+     "wp:Azodicarbonamide"
+    ]
+   }
+  },
+  {
    "id": "milk-chocolate-making",
    "name": "Milk chocolate making (mixing, refining, conching, tempering, moulding)",
    "inputs": [
@@ -13408,6 +16743,272 @@
    }
   },
   {
+   "id": "mint-distillation",
+   "name": "Mint oil steam distillation",
+   "inputs": [
+    {
+     "good": "mint",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "mint-oil",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Peppermint",
+    "wp:Menthol"
+   ],
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "mint": [
+     "wp:Peppermint",
+     "wp:Menthol"
+    ],
+    "mint-oil": [
+     "wp:Peppermint",
+     "wp:Menthol"
+    ],
+    "process-heat": [
+     "wp:Menthol"
+    ],
+    "water": [
+     "wp:Peppermint",
+     "wp:Menthol"
+    ]
+   }
+  },
+  {
+   "id": "mint-farming",
+   "name": "Mint growing",
+   "inputs": [
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "sunlight",
+     "role": "material"
+    },
+    {
+     "good": "nitrogen-fertilizer",
+     "role": "material"
+    },
+    {
+     "good": "pesticides",
+     "role": "material"
+    },
+    {
+     "good": "diesel",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "mint",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Peppermint"
+   ],
+   "file": "data/recipes/agriculture.yaml",
+   "evidence": {
+    "mint": [
+     "wp:Peppermint"
+    ],
+    "pesticides": [
+     "wp:Peppermint"
+    ],
+    "water": [
+     "wp:Peppermint"
+    ]
+   }
+  },
+  {
+   "id": "motor-controller-assembly",
+   "name": "Motor controller and display assembly",
+   "inputs": [
+    {
+     "good": "pcba",
+     "role": "material"
+    },
+    {
+     "good": "integrated-circuit",
+     "role": "material"
+    },
+    {
+     "good": "aluminium-extrusion",
+     "role": "material"
+    },
+    {
+     "good": "polycarbonate",
+     "role": "material"
+    },
+    {
+     "good": "copper-wire",
+     "role": "material"
+    },
+    {
+     "good": "pvc",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "motor-controller",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Motor_controller",
+    "wp:Electric_bicycle"
+   ],
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "integrated-circuit": [
+     "wp:Electric_bicycle"
+    ],
+    "motor-controller": [
+     "wp:Motor_controller"
+    ]
+   }
+  },
+  {
+   "id": "mug-making",
+   "name": "Slip casting, glazing and firing",
+   "inputs": [
+    {
+     "good": "ball-clay",
+     "role": "material"
+    },
+    {
+     "good": "kaolin",
+     "role": "material"
+    },
+    {
+     "good": "feldspar",
+     "role": "material"
+    },
+    {
+     "good": "silica-sand",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "ceramic-glaze",
+     "role": "material"
+    },
+    {
+     "good": "sodium-silicate",
+     "role": "material"
+    },
+    {
+     "good": "plaster-of-paris",
+     "role": "consumable"
+    },
+    {
+     "good": "natural-gas",
+     "role": "energy"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "corrugated-box",
+     "role": "packaging"
+    },
+    {
+     "good": "paper",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "ceramic-mug",
+     "role": "primary"
+    },
+    {
+     "good": "ceramic-rejects",
+     "role": "waste"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Mug",
+    "wp:Stoneware",
+    "wp:Slipcasting",
+    "wp:Ceramic_glaze",
+    "usgs:Clays"
+   ],
+   "notes": "Sodium silicate deflocculates the slip so it pours with little water. Pieces are bisque-fired, glazed, then fired again at about 1200 °C. Plaster molds wear out after ~100 casts.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "ball-clay": [
+     "wp:Stoneware",
+     "usgs:Clays"
+    ],
+    "ceramic-glaze": [
+     "wp:Stoneware",
+     "wp:Ceramic_glaze"
+    ],
+    "ceramic-mug": [
+     "wp:Mug"
+    ],
+    "ceramic-rejects": [
+     "wp:Stoneware"
+    ],
+    "electricity": [
+     "wp:Ceramic_glaze"
+    ],
+    "feldspar": [
+     "wp:Stoneware",
+     "wp:Ceramic_glaze"
+    ],
+    "kaolin": [
+     "wp:Stoneware",
+     "wp:Ceramic_glaze",
+     "usgs:Clays"
+    ],
+    "natural-gas": [
+     "wp:Ceramic_glaze"
+    ],
+    "paper": [
+     "wp:Mug",
+     "usgs:Clays"
+    ],
+    "plaster-of-paris": [
+     "wp:Slipcasting"
+    ],
+    "sodium-silicate": [
+     "wp:Slipcasting"
+    ],
+    "water": [
+     "wp:Mug",
+     "wp:Stoneware",
+     "wp:Slipcasting",
+     "wp:Ceramic_glaze"
+    ]
+   }
+  },
+  {
    "id": "natural-gas-processing",
    "name": "Natural gas processing (sweetening and NGL separation)",
    "inputs": [
@@ -13466,6 +17067,60 @@
     ],
     "sulfur": [
      "wp:Natural-gas_processing"
+    ]
+   }
+  },
+  {
+   "id": "neodymium-electrolysis",
+   "name": "Rare earth molten-salt electrolysis",
+   "inputs": [
+    {
+     "good": "rare-earth-oxides",
+     "role": "material"
+    },
+    {
+     "good": "hydrofluoric-acid",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "graphite-electrode",
+     "role": "consumable"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "neodymium",
+     "role": "primary"
+    },
+    {
+     "good": "carbon-dioxide",
+     "role": "byproduct"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Neodymium",
+    "usgs:Rare_Earths"
+   ],
+   "notes": "Neodymium-praseodymium oxide is reduced in a fluoride salt bath; almost all capacity is in China.",
+   "file": "data/recipes/metals.yaml",
+   "evidence": {
+    "carbon-dioxide": [
+     "wp:Neodymium"
+    ],
+    "electricity": [
+     "wp:Neodymium"
+    ],
+    "neodymium": [
+     "wp:Neodymium",
+     "usgs:Rare_Earths"
+    ],
+    "rare-earth-oxides": [
+     "usgs:Rare_Earths"
     ]
    }
   },
@@ -13751,6 +17406,39 @@
    }
   },
   {
+   "id": "nonwoven-spunbonding",
+   "name": "Spunbond / meltblown nonwoven production",
+   "inputs": [
+    {
+     "good": "polypropylene",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "nonwoven-fabric",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Nonwoven_fabric"
+   ],
+   "file": "data/recipes/petrochemicals.yaml",
+   "evidence": {
+    "nonwoven-fabric": [
+     "wp:Nonwoven_fabric"
+    ],
+    "polypropylene": [
+     "wp:Nonwoven_fabric"
+    ]
+   }
+  },
+  {
    "id": "nuclear-fuel-cycle",
    "name": "Uranium milling, conversion and enrichment",
    "inputs": [
@@ -14025,6 +17713,71 @@
     ],
     "water": [
      "wp:Ostwald_process"
+    ]
+   }
+  },
+  {
+   "id": "outsole-moulding",
+   "name": "Outsole compounding and vulcanising",
+   "inputs": [
+    {
+     "good": "natural-rubber",
+     "role": "material"
+    },
+    {
+     "good": "sbr-rubber",
+     "role": "material"
+    },
+    {
+     "good": "carbon-black",
+     "role": "material"
+    },
+    {
+     "good": "precipitated-silica",
+     "role": "material"
+    },
+    {
+     "good": "sulfur",
+     "role": "material"
+    },
+    {
+     "good": "zinc-oxide",
+     "role": "material"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "rubber-outsole",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Sneakers",
+    "wp:Vulcanization"
+   ],
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "natural-rubber": [
+     "wp:Sneakers",
+     "wp:Vulcanization"
+    ],
+    "process-heat": [
+     "wp:Vulcanization"
+    ],
+    "sbr-rubber": [
+     "wp:Sneakers",
+     "wp:Vulcanization"
+    ],
+    "sulfur": [
+     "wp:Vulcanization"
+    ],
+    "zinc-oxide": [
+     "wp:Vulcanization"
     ]
    }
   },
@@ -14853,6 +18606,66 @@
    }
   },
   {
+   "id": "pet-bottle-making",
+   "name": "Preform moulding and stretch blow moulding",
+   "inputs": [
+    {
+     "good": "pet",
+     "role": "material"
+    },
+    {
+     "good": "polyethylene",
+     "role": "material"
+    },
+    {
+     "good": "polypropylene",
+     "role": "material"
+    },
+    {
+     "good": "organic-pigments",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "pet-bottle",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Plastic_bottle",
+    "wp:Polyethylene_terephthalate"
+   ],
+   "notes": "PET bottle, polyethylene cap and polypropylene film label.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "electricity": [
+     "wp:Polyethylene_terephthalate"
+    ],
+    "pet": [
+     "wp:Plastic_bottle",
+     "wp:Polyethylene_terephthalate"
+    ],
+    "pet-bottle": [
+     "wp:Plastic_bottle",
+     "wp:Polyethylene_terephthalate"
+    ],
+    "polyethylene": [
+     "wp:Plastic_bottle",
+     "wp:Polyethylene_terephthalate"
+    ],
+    "polypropylene": [
+     "wp:Plastic_bottle",
+     "wp:Polyethylene_terephthalate"
+    ]
+   }
+  },
+  {
    "id": "pet-polymerisation",
    "name": "PET polycondensation",
    "inputs": [
@@ -15109,6 +18922,44 @@
     ],
     "slag": [
      "wp:Pidgeon_process"
+    ]
+   }
+  },
+  {
+   "id": "plaster-calcining",
+   "name": "Gypsum calcining to plaster",
+   "inputs": [
+    {
+     "good": "gypsum",
+     "role": "material"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "plaster-of-paris",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Plaster",
+    "usgs:Gypsum"
+   ],
+   "file": "data/recipes/minerals.yaml",
+   "evidence": {
+    "gypsum": [
+     "wp:Plaster",
+     "usgs:Gypsum"
+    ],
+    "plaster-of-paris": [
+     "wp:Plaster"
+    ],
+    "process-heat": [
+     "wp:Plaster"
     ]
    }
   },
@@ -16164,6 +20015,48 @@
    }
   },
   {
+   "id": "rennet-fermentation",
+   "name": "Fermentation-produced chymosin",
+   "inputs": [
+    {
+     "good": "molasses",
+     "role": "material"
+    },
+    {
+     "good": "corn",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "rennet",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Rennet"
+   ],
+   "notes": "Most cheese now uses chymosin made by engineered fungi or yeast, replacing calf rennet.",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "rennet": [
+     "wp:Rennet"
+    ],
+    "water": [
+     "wp:Rennet"
+    ]
+   }
+  },
+  {
    "id": "rubber-tapping",
    "name": "Rubber tapping and coagulation",
    "inputs": [
@@ -16203,6 +20096,58 @@
     ],
     "water": [
      "wp:Natural_rubber"
+    ]
+   }
+  },
+  {
+   "id": "saccharin-synthesis",
+   "name": "Saccharin synthesis",
+   "inputs": [
+    {
+     "good": "reformate",
+     "role": "material"
+    },
+    {
+     "good": "sulfuric-acid",
+     "role": "material"
+    },
+    {
+     "good": "chlorine",
+     "role": "material"
+    },
+    {
+     "good": "ammonia",
+     "role": "material"
+    },
+    {
+     "good": "sodium-hydroxide",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "saccharin",
+     "role": "primary"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "wp:Saccharin"
+   ],
+   "notes": "Remsen–Fahlberg route from toluene (a reformate aromatic); the Maumee route starts from phthalic anhydride.",
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "ammonia": [
+     "wp:Saccharin"
+    ],
+    "chlorine": [
+     "wp:Saccharin"
+    ],
+    "reformate": [
+     "wp:Saccharin"
+    ],
+    "saccharin": [
+     "wp:Saccharin"
     ]
    }
   },
@@ -16292,6 +20237,68 @@
     "water": [
      "wp:Salt",
      "usgs:Salt"
+    ]
+   }
+  },
+  {
+   "id": "sap-polymerisation",
+   "name": "Superabsorbent polymer polymerisation",
+   "inputs": [
+    {
+     "good": "acrylic-acid",
+     "role": "material"
+    },
+    {
+     "good": "sodium-hydroxide",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "superabsorbent-polymer",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Superabsorbent_polymer",
+    "wp:Sodium_polyacrylate"
+   ],
+   "file": "data/recipes/chemicals.yaml",
+   "evidence": {
+    "acrylic-acid": [
+     "wp:Superabsorbent_polymer",
+     "wp:Sodium_polyacrylate"
+    ],
+    "electricity": [
+     "wp:Superabsorbent_polymer"
+    ],
+    "process-heat": [
+     "wp:Sodium_polyacrylate"
+    ],
+    "sodium-hydroxide": [
+     "wp:Superabsorbent_polymer",
+     "wp:Sodium_polyacrylate"
+    ],
+    "superabsorbent-polymer": [
+     "wp:Superabsorbent_polymer",
+     "wp:Sodium_polyacrylate"
+    ],
+    "water": [
+     "wp:Superabsorbent_polymer",
+     "wp:Sodium_polyacrylate"
     ]
    }
   },
@@ -16681,6 +20688,135 @@
    }
   },
   {
+   "id": "shoe-lasting",
+   "name": "Lasting, cementing and finishing",
+   "inputs": [
+    {
+     "good": "shoe-upper",
+     "role": "material"
+    },
+    {
+     "good": "eva-midsole",
+     "role": "material"
+    },
+    {
+     "good": "rubber-outsole",
+     "role": "material"
+    },
+    {
+     "good": "polyurethane",
+     "role": "material"
+    },
+    {
+     "good": "solvents",
+     "role": "material"
+    },
+    {
+     "good": "polyester-fiber",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    },
+    {
+     "good": "paperboard",
+     "role": "packaging"
+    },
+    {
+     "good": "paper",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "running-shoe",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Sneakers",
+    "wp:Shoemaking"
+   ],
+   "notes": "The upper is pulled over a last and cemented to the sole with solvent- or water-based polyurethane adhesive. Ships in a cardboard shoebox with tissue paper.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "electricity": [
+     "wp:Shoemaking"
+    ],
+    "polyester-fiber": [
+     "wp:Shoemaking"
+    ],
+    "process-heat": [
+     "wp:Shoemaking"
+    ],
+    "running-shoe": [
+     "wp:Sneakers"
+    ]
+   }
+  },
+  {
+   "id": "shoe-upper-making",
+   "name": "Upper knitting, cutting and stitching",
+   "inputs": [
+    {
+     "good": "polyester-fiber",
+     "role": "material"
+    },
+    {
+     "good": "tpu",
+     "role": "material"
+    },
+    {
+     "good": "polyurethane",
+     "role": "material"
+    },
+    {
+     "good": "organic-pigments",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "shoe-upper",
+     "role": "primary"
+    },
+    {
+     "good": "fabric-scraps",
+     "role": "byproduct"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Sneakers",
+    "wp:Thermoplastic_polyurethane"
+   ],
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "electricity": [
+     "wp:Thermoplastic_polyurethane"
+    ],
+    "polyester-fiber": [
+     "wp:Thermoplastic_polyurethane"
+    ],
+    "polyurethane": [
+     "wp:Thermoplastic_polyurethane"
+    ],
+    "tpu": [
+     "wp:Thermoplastic_polyurethane"
+    ]
+   }
+  },
+  {
    "id": "siemens-process",
    "name": "Siemens process (trichlorosilane route)",
    "inputs": [
@@ -16739,6 +20875,57 @@
     "silicon-tetrachloride": [
      "wp:Polycrystalline_silicon",
      "wp:Trichlorosilane"
+    ]
+   }
+  },
+  {
+   "id": "silica-precipitation",
+   "name": "Silica precipitation",
+   "inputs": [
+    {
+     "good": "sodium-silicate",
+     "role": "material"
+    },
+    {
+     "good": "sulfuric-acid",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "precipitated-silica",
+     "role": "primary"
+    },
+    {
+     "good": "sodium-sulfate",
+     "role": "byproduct"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Precipitated_silica"
+   ],
+   "file": "data/recipes/minerals.yaml",
+   "evidence": {
+    "precipitated-silica": [
+     "wp:Precipitated_silica"
+    ],
+    "sodium-silicate": [
+     "wp:Precipitated_silica"
+    ],
+    "sulfuric-acid": [
+     "wp:Precipitated_silica"
+    ],
+    "water": [
+     "wp:Precipitated_silica"
     ]
    }
   },
@@ -16854,6 +21041,44 @@
    }
   },
   {
+   "id": "silver-paste-production",
+   "name": "Silver paste formulation",
+   "inputs": [
+    {
+     "good": "silver",
+     "role": "material"
+    },
+    {
+     "good": "soda-lime-glass",
+     "role": "material"
+    },
+    {
+     "good": "solvents",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "silver-paste",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Solar_cell"
+   ],
+   "notes": "Solar is now one of the largest uses of silver. The glass frit lets the paste fire through the silicon nitride coating.",
+   "file": "data/recipes/chemicals.yaml",
+   "evidence": {
+    "silver": [
+     "wp:Solar_cell"
+    ],
+    "solvents": [
+     "wp:Solar_cell"
+    ]
+   }
+  },
+  {
    "id": "slat-making",
    "name": "Pencil slat cutting, waxing and staining",
    "inputs": [
@@ -16899,6 +21124,51 @@
     ],
     "paraffin-wax": [
      "wp:Pencil"
+    ]
+   }
+  },
+  {
+   "id": "sls-production",
+   "name": "Lauryl alcohol sulfation",
+   "inputs": [
+    {
+     "good": "fatty-alcohols",
+     "role": "material"
+    },
+    {
+     "good": "sulfur",
+     "role": "material"
+    },
+    {
+     "good": "air",
+     "role": "material"
+    },
+    {
+     "good": "sodium-hydroxide",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "sls",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Sodium_dodecyl_sulfate"
+   ],
+   "notes": "Sulfur is burned to SO3, which sulfates the alcohol before neutralising with caustic soda.",
+   "file": "data/recipes/chemicals.yaml",
+   "evidence": {
+    "fatty-alcohols": [
+     "wp:Sodium_dodecyl_sulfate"
+    ],
+    "sls": [
+     "wp:Sodium_dodecyl_sulfate"
+    ],
+    "sulfur": [
+     "wp:Sodium_dodecyl_sulfate"
     ]
    }
   },
@@ -17081,6 +21351,92 @@
    }
   },
   {
+   "id": "sodium-fluoride-production",
+   "name": "Sodium fluoride production",
+   "inputs": [
+    {
+     "good": "hydrofluoric-acid",
+     "role": "material"
+    },
+    {
+     "good": "sodium-hydroxide",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "sodium-fluoride",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Sodium_fluoride"
+   ],
+   "file": "data/recipes/chemicals.yaml",
+   "evidence": {
+    "hydrofluoric-acid": [
+     "wp:Sodium_fluoride"
+    ],
+    "sodium-fluoride": [
+     "wp:Sodium_fluoride"
+    ],
+    "sodium-hydroxide": [
+     "wp:Sodium_fluoride"
+    ]
+   }
+  },
+  {
+   "id": "sodium-silicate-production",
+   "name": "Sodium silicate furnace process",
+   "inputs": [
+    {
+     "good": "silica-sand",
+     "role": "material"
+    },
+    {
+     "good": "soda-ash",
+     "role": "material"
+    },
+    {
+     "good": "natural-gas",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "sodium-silicate",
+     "role": "primary"
+    },
+    {
+     "good": "carbon-dioxide",
+     "role": "byproduct"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Sodium_silicate"
+   ],
+   "file": "data/recipes/minerals.yaml",
+   "evidence": {
+    "carbon-dioxide": [
+     "wp:Sodium_silicate"
+    ],
+    "natural-gas": [
+     "wp:Sodium_silicate"
+    ],
+    "silica-sand": [
+     "wp:Sodium_silicate"
+    ],
+    "soda-ash": [
+     "wp:Sodium_silicate"
+    ],
+    "sodium-silicate": [
+     "wp:Sodium_silicate"
+    ]
+   }
+  },
+  {
    "id": "sodium-sulfide-production",
    "name": "Sodium sulfide production",
    "inputs": [
@@ -17160,6 +21516,222 @@
     "standing-timber": [
      "wp:Logging",
      "wp:Softwood"
+    ]
+   }
+  },
+  {
+   "id": "solar-cell-processing",
+   "name": "Solar cell processing (texturing, diffusion, coating, metallisation)",
+   "inputs": [
+    {
+     "good": "silicon-wafer",
+     "role": "material"
+    },
+    {
+     "good": "silver-paste",
+     "role": "material"
+    },
+    {
+     "good": "aluminium",
+     "role": "material"
+    },
+    {
+     "good": "phosphorus-pentachloride",
+     "role": "material"
+    },
+    {
+     "good": "ammonia",
+     "role": "material"
+    },
+    {
+     "good": "hydrofluoric-acid",
+     "role": "consumable"
+    },
+    {
+     "good": "nitric-acid",
+     "role": "consumable"
+    },
+    {
+     "good": "sodium-hydroxide",
+     "role": "consumable"
+    },
+    {
+     "good": "nitrogen",
+     "role": "consumable"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "solar-cell",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Solar_cell",
+    "wp:Crystalline_silicon"
+   ],
+   "notes": "Wafers are etched to a light-trapping texture, phosphorus-doped (POCl3), coated with silicon nitride (from silane + ammonia), then screen-printed with silver (front) and aluminium (back) and fired.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "aluminium": [
+     "wp:Solar_cell",
+     "wp:Crystalline_silicon"
+    ],
+    "electricity": [
+     "wp:Solar_cell",
+     "wp:Crystalline_silicon"
+    ],
+    "silicon-wafer": [
+     "wp:Solar_cell",
+     "wp:Crystalline_silicon"
+    ],
+    "sodium-hydroxide": [
+     "wp:Crystalline_silicon"
+    ],
+    "solar-cell": [
+     "wp:Solar_cell",
+     "wp:Crystalline_silicon"
+    ]
+   }
+  },
+  {
+   "id": "solar-glass-making",
+   "name": "Solar glass rolling, coating and tempering",
+   "inputs": [
+    {
+     "good": "silica-sand",
+     "role": "material"
+    },
+    {
+     "good": "soda-ash",
+     "role": "material"
+    },
+    {
+     "good": "limestone",
+     "role": "material"
+    },
+    {
+     "good": "precipitated-silica",
+     "role": "material"
+    },
+    {
+     "good": "natural-gas",
+     "role": "energy"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "solar-glass",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Solar_panel",
+    "wp:Tempered_glass"
+   ],
+   "notes": "Low-iron sand keeps the glass clear; a porous silica anti-reflective coating is applied before tempering.",
+   "file": "data/recipes/minerals.yaml",
+   "evidence": {
+    "electricity": [
+     "wp:Solar_panel"
+    ],
+    "natural-gas": [
+     "wp:Solar_panel"
+    ]
+   }
+  },
+  {
+   "id": "solar-panel-assembly",
+   "name": "Stringing, lamination and framing",
+   "inputs": [
+    {
+     "good": "solar-cell",
+     "role": "material"
+    },
+    {
+     "good": "solar-glass",
+     "role": "material"
+    },
+    {
+     "good": "eva",
+     "role": "material"
+    },
+    {
+     "good": "pv-backsheet",
+     "role": "material"
+    },
+    {
+     "good": "copper-wire",
+     "role": "material"
+    },
+    {
+     "good": "tin",
+     "role": "material"
+    },
+    {
+     "good": "aluminium-extrusion",
+     "role": "material"
+    },
+    {
+     "good": "junction-box",
+     "role": "material"
+    },
+    {
+     "good": "silicone",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "corrugated-box",
+     "role": "packaging"
+    },
+    {
+     "good": "lumber",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "solar-panel",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Solar_panel",
+    "wp:Ethylene-vinyl_acetate"
+   ],
+   "notes": "Cells are soldered into strings with tin-coated copper ribbon, sandwiched glass/EVA/cells/EVA/backsheet and laminated under heat and vacuum, then framed. Panels ship stacked on wooden pallets.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "electricity": [
+     "wp:Solar_panel"
+    ],
+    "eva": [
+     "wp:Ethylene-vinyl_acetate"
+    ],
+    "junction-box": [
+     "wp:Solar_panel"
+    ],
+    "solar-cell": [
+     "wp:Solar_panel",
+     "wp:Ethylene-vinyl_acetate"
+    ],
+    "solar-panel": [
+     "wp:Solar_panel"
     ]
    }
   },
@@ -17303,6 +21875,49 @@
     ],
     "solvents": [
      "wp:Ethyl_acetate"
+    ]
+   }
+  },
+  {
+   "id": "sorbitol-production",
+   "name": "Glucose hydrogenation to sorbitol",
+   "inputs": [
+    {
+     "good": "starch",
+     "role": "material"
+    },
+    {
+     "good": "hydrogen",
+     "role": "material"
+    },
+    {
+     "good": "catalysts",
+     "role": "consumable"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "sorbitol",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Sorbitol"
+   ],
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "catalysts": [
+     "wp:Sorbitol"
+    ],
+    "hydrogen": [
+     "wp:Sorbitol"
+    ],
+    "sorbitol": [
+     "wp:Sorbitol"
+    ],
+    "starch": [
+     "wp:Sorbitol"
     ]
    }
   },
@@ -17624,6 +22239,44 @@
     ],
     "steel-scrap": [
      "wp:Stainless_steel"
+    ]
+   }
+  },
+  {
+   "id": "starter-culture-production",
+   "name": "Starter culture fermentation and freeze-drying",
+   "inputs": [
+    {
+     "good": "raw-milk",
+     "role": "material"
+    },
+    {
+     "good": "lactose",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "starter-cultures",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Starter_culture"
+   ],
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "starter-cultures": [
+     "wp:Starter_culture"
     ]
    }
   },
@@ -18667,7 +23320,7 @@
      "role": "material"
     },
     {
-     "good": "silica-sand",
+     "good": "precipitated-silica",
      "role": "material"
     },
     {
@@ -18702,7 +23355,7 @@
     "wp:Bicycle_tire",
     "wp:Vulcanization"
    ],
-   "notes": "Silica here stands for precipitated silica filler (made from sand and soda ash). Zinc oxide activates sulfur vulcanisation.",
+   "notes": "Precipitated silica reinforces the tread; zinc oxide activates sulfur vulcanisation.",
    "file": "data/recipes/products.yaml",
    "evidence": {
     "bicycle-tire": [
@@ -18726,9 +23379,6 @@
      "wp:Bicycle_tire",
      "wp:Vulcanization"
     ],
-    "silica-sand": [
-     "wp:Bicycle_tire"
-    ],
     "steel-wire": [
      "wp:Bicycle_tire"
     ],
@@ -18739,6 +23389,241 @@
     "zinc-oxide": [
      "wp:Bicycle_tire",
      "wp:Vulcanization"
+    ]
+   }
+  },
+  {
+   "id": "toothpaste-making",
+   "name": "Toothpaste mixing and filling",
+   "inputs": [
+    {
+     "good": "precipitated-silica",
+     "role": "material"
+    },
+    {
+     "good": "sorbitol",
+     "role": "material"
+    },
+    {
+     "good": "glycerin",
+     "role": "material"
+    },
+    {
+     "good": "water",
+     "role": "material"
+    },
+    {
+     "good": "sls",
+     "role": "material"
+    },
+    {
+     "good": "sodium-fluoride",
+     "role": "material"
+    },
+    {
+     "good": "cmc-binder",
+     "role": "material"
+    },
+    {
+     "good": "mint-oil",
+     "role": "material"
+    },
+    {
+     "good": "saccharin",
+     "role": "material"
+    },
+    {
+     "good": "titanium-dioxide",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "toothpaste-tube",
+     "role": "packaging"
+    },
+    {
+     "good": "paperboard",
+     "role": "packaging"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "toothpaste",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Toothpaste",
+    "wp:Sodium_fluoride",
+    "wp:Sorbitol"
+   ],
+   "notes": "Typical recipe — about 20% silica abrasive, 40% humectants (sorbitol, glycerin), water, 1–2% SLS, ~0.24% sodium fluoride (1450 ppm F), a gum thickener and flavour.",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "electricity": [
+     "wp:Toothpaste"
+    ],
+    "glycerin": [
+     "wp:Toothpaste"
+    ],
+    "mint-oil": [
+     "wp:Toothpaste"
+    ],
+    "sls": [
+     "wp:Toothpaste"
+    ],
+    "sodium-fluoride": [
+     "wp:Toothpaste",
+     "wp:Sodium_fluoride"
+    ],
+    "sorbitol": [
+     "wp:Toothpaste",
+     "wp:Sorbitol"
+    ],
+    "toothpaste": [
+     "wp:Toothpaste",
+     "wp:Sodium_fluoride",
+     "wp:Sorbitol"
+    ],
+    "toothpaste-tube": [
+     "wp:Toothpaste"
+    ],
+    "water": [
+     "wp:Toothpaste",
+     "wp:Sodium_fluoride",
+     "wp:Sorbitol"
+    ]
+   }
+  },
+  {
+   "id": "toothpaste-tube-making",
+   "name": "Laminate tube making",
+   "inputs": [
+    {
+     "good": "polyethylene",
+     "role": "material"
+    },
+    {
+     "good": "aluminium-foil",
+     "role": "material"
+    },
+    {
+     "good": "polypropylene",
+     "role": "material"
+    },
+    {
+     "good": "organic-pigments",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "toothpaste-tube",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Collapsible_tube"
+   ],
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "polyethylene": [
+     "wp:Collapsible_tube"
+    ],
+    "toothpaste-tube": [
+     "wp:Collapsible_tube"
+    ]
+   }
+  },
+  {
+   "id": "tpu-production",
+   "name": "TPU polymerisation",
+   "inputs": [
+    {
+     "good": "isocyanates",
+     "role": "material"
+    },
+    {
+     "good": "propylene-oxide",
+     "role": "material"
+    },
+    {
+     "good": "ethylene-glycol",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "tpu",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:Thermoplastic_polyurethane"
+   ],
+   "file": "data/recipes/petrochemicals.yaml",
+   "evidence": {
+    "isocyanates": [
+     "wp:Thermoplastic_polyurethane"
+    ],
+    "tpu": [
+     "wp:Thermoplastic_polyurethane"
+    ]
+   }
+  },
+  {
+   "id": "transformer-winding",
+   "name": "Transformer winding",
+   "inputs": [
+    {
+     "good": "copper-wire",
+     "role": "material"
+    },
+    {
+     "good": "ferrite",
+     "role": "material"
+    },
+    {
+     "good": "pet",
+     "role": "material"
+    },
+    {
+     "good": "nylon",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "transformer",
+     "role": "primary"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Transformer",
+    "wp:Switched-mode_power_supply"
+   ],
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "copper-wire": [
+     "wp:Transformer"
+    ],
+    "ferrite": [
+     "wp:Transformer",
+     "wp:Switched-mode_power_supply"
+    ],
+    "nylon": [
+     "wp:Switched-mode_power_supply"
+    ],
+    "transformer": [
+     "wp:Transformer",
+     "wp:Switched-mode_power_supply"
     ]
    }
   },
@@ -18888,6 +23773,49 @@
     ],
     "urea": [
      "wp:Urea"
+    ]
+   }
+  },
+  {
+   "id": "usb-c-connector-making",
+   "name": "USB-C connector stamping, plating and moulding",
+   "inputs": [
+    {
+     "good": "stainless-steel",
+     "role": "material"
+    },
+    {
+     "good": "brass",
+     "role": "material"
+    },
+    {
+     "good": "gold",
+     "role": "material"
+    },
+    {
+     "good": "nickel",
+     "role": "material"
+    },
+    {
+     "good": "nylon",
+     "role": "material"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "usb-c-connector",
+     "role": "primary"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "wp:USB-C"
+   ],
+   "notes": "Contacts are a copper alloy (here brass) plated with nickel and gold; the insulator is a high-temperature polymer (LCP or nylon).",
+   "file": "data/recipes/products-2.yaml",
+   "evidence": {
+    "usb-c-connector": [
+     "wp:USB-C"
     ]
    }
   },
@@ -19226,6 +24154,65 @@
    }
   },
   {
+   "id": "whey-processing",
+   "name": "Whey ultrafiltration and lactose crystallisation",
+   "inputs": [
+    {
+     "good": "whey",
+     "role": "material"
+    },
+    {
+     "good": "electricity",
+     "role": "energy"
+    },
+    {
+     "good": "process-heat",
+     "role": "energy"
+    }
+   ],
+   "outputs": [
+    {
+     "good": "whey-protein",
+     "role": "primary"
+    },
+    {
+     "good": "lactose",
+     "role": "co-product"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "wp:Whey_protein",
+    "wp:Lactose",
+    "wp:Whey"
+   ],
+   "file": "data/recipes/food.yaml",
+   "evidence": {
+    "electricity": [
+     "wp:Lactose"
+    ],
+    "lactose": [
+     "wp:Whey_protein",
+     "wp:Lactose",
+     "wp:Whey"
+    ],
+    "process-heat": [
+     "wp:Whey_protein",
+     "wp:Lactose",
+     "wp:Whey"
+    ],
+    "whey": [
+     "wp:Whey_protein",
+     "wp:Lactose",
+     "wp:Whey"
+    ],
+    "whey-protein": [
+     "wp:Whey_protein",
+     "wp:Whey"
+    ]
+   }
+  },
+  {
    "id": "wire-drawing-steel",
    "name": "Steel wire drawing",
    "inputs": [
@@ -19473,6 +24460,13 @@
    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf"
   },
   {
+   "id": "usgs:Clays",
+   "title": "Clays — Mineral Commodity Summaries 2025",
+   "publisher": "U.S. Geological Survey",
+   "type": "usgs-mcs",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf"
+  },
+  {
    "id": "usgs:Cobalt",
    "title": "Cobalt — Mineral Commodity Summaries 2025",
    "publisher": "U.S. Geological Survey",
@@ -19482,6 +24476,13 @@
   {
    "id": "usgs:Copper",
    "title": "Copper — Mineral Commodity Summaries 2025",
+   "publisher": "U.S. Geological Survey",
+   "type": "usgs-mcs",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf"
+  },
+  {
+   "id": "usgs:Feldspar_and_Nepheline_Syenite",
+   "title": "Feldspar and Nepheline Syenite — Mineral Commodity Summaries 2025",
    "publisher": "U.S. Geological Survey",
    "type": "usgs-mcs",
    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf"
@@ -19510,6 +24511,13 @@
   {
    "id": "usgs:Graphite",
    "title": "Graphite — Mineral Commodity Summaries 2025",
+   "publisher": "U.S. Geological Survey",
+   "type": "usgs-mcs",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf"
+  },
+  {
+   "id": "usgs:Gypsum",
+   "title": "Gypsum — Mineral Commodity Summaries 2025",
    "publisher": "U.S. Geological Survey",
    "type": "usgs-mcs",
    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf"
@@ -19683,6 +24691,13 @@
    "url": "https://en.wikipedia.org/wiki/Acheson_process"
   },
   {
+   "id": "wp:Acrylic_acid",
+   "title": "Acrylic acid",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Acrylic_acid"
+  },
+  {
    "id": "wp:Activated_carbon",
    "title": "Activated carbon",
    "publisher": "Wikipedia",
@@ -19781,6 +24796,13 @@
    "url": "https://en.wikipedia.org/wiki/Ammonium_sulfate"
   },
   {
+   "id": "wp:Annatto",
+   "title": "Annatto",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Annatto"
+  },
+  {
    "id": "wp:Anode_slime",
    "title": "Anode slime",
    "publisher": "Wikipedia",
@@ -19837,6 +24859,13 @@
    "url": "https://en.wikipedia.org/wiki/Azo_compound"
   },
   {
+   "id": "wp:Azodicarbonamide",
+   "title": "Azodicarbonamide",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Azodicarbonamide"
+  },
+  {
    "id": "wp:BTX_(chemistry)",
    "title": "BTX (chemistry)",
    "publisher": "Wikipedia",
@@ -19863,6 +24892,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Ball_bearing"
+  },
+  {
+   "id": "wp:Ball_clay",
+   "title": "Ball clay",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ball_clay"
   },
   {
    "id": "wp:Barium_titanate",
@@ -19905,6 +24941,20 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking"
+  },
+  {
+   "id": "wp:Battery_charger",
+   "title": "Battery charger",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battery_charger"
+  },
+  {
+   "id": "wp:Battery_pack",
+   "title": "Battery pack",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battery_pack"
   },
   {
    "id": "wp:Battery_recycling",
@@ -20145,6 +25195,13 @@
    "url": "https://en.wikipedia.org/wiki/Bromine"
   },
   {
+   "id": "wp:Brushless_DC_electric_motor",
+   "title": "Brushless DC electric motor",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Brushless_DC_electric_motor"
+  },
+  {
    "id": "wp:Butyl_rubber",
    "title": "Butyl rubber",
    "publisher": "Wikipedia",
@@ -20157,6 +25214,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Cadmium"
+  },
+  {
+   "id": "wp:Caffeine",
+   "title": "Caffeine",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Caffeine"
   },
   {
    "id": "wp:Calcium_carbonate",
@@ -20178,6 +25242,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Calocedrus_decurrens"
+  },
+  {
+   "id": "wp:Caramel_color",
+   "title": "Caramel color",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Caramel_color"
   },
   {
    "id": "wp:Carbon_black",
@@ -20243,6 +25314,27 @@
    "url": "https://en.wikipedia.org/wiki/Ceramic_capacitor"
   },
   {
+   "id": "wp:Ceramic_glaze",
+   "title": "Ceramic glaze",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ceramic_glaze"
+  },
+  {
+   "id": "wp:Cheddar_cheese",
+   "title": "Cheddar cheese",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cheddar_cheese"
+  },
+  {
+   "id": "wp:Cheesemaking",
+   "title": "Cheesemaking",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cheesemaking"
+  },
+  {
    "id": "wp:Chloralkali_process",
    "title": "Chloralkali process",
    "publisher": "Wikipedia",
@@ -20297,6 +25389,20 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Chromium"
+  },
+  {
+   "id": "wp:Citrus",
+   "title": "Citrus",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Citrus"
+  },
+  {
+   "id": "wp:Citrus_pulp",
+   "title": "Citrus pulp",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Citrus_pulp"
   },
   {
    "id": "wp:Coal",
@@ -20362,6 +25468,34 @@
    "url": "https://en.wikipedia.org/wiki/Coconut_oil"
   },
   {
+   "id": "wp:Coffee",
+   "title": "Coffee",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coffee"
+  },
+  {
+   "id": "wp:Coffee_bag",
+   "title": "Coffee bag",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coffee_bag"
+  },
+  {
+   "id": "wp:Coffee_production",
+   "title": "Coffee production",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coffee_production"
+  },
+  {
+   "id": "wp:Coffee_roasting",
+   "title": "Coffee roasting",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coffee_roasting"
+  },
+  {
    "id": "wp:Coffeemaker",
    "title": "Coffeemaker",
    "publisher": "Wikipedia",
@@ -20381,6 +25515,20 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Coke_(fuel)"
+  },
+  {
+   "id": "wp:Cola",
+   "title": "Cola",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cola"
+  },
+  {
+   "id": "wp:Collapsible_tube",
+   "title": "Collapsible tube",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Collapsible_tube"
   },
   {
    "id": "wp:Combing",
@@ -20516,6 +25664,13 @@
    "url": "https://en.wikipedia.org/wiki/Cryolite"
   },
   {
+   "id": "wp:Crystalline_silicon",
+   "title": "Crystalline silicon",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crystalline_silicon"
+  },
+  {
    "id": "wp:Cumene_process",
    "title": "Cumene process",
    "publisher": "Wikipedia",
@@ -20537,11 +25692,25 @@
    "url": "https://en.wikipedia.org/wiki/Dairy_farming"
   },
   {
+   "id": "wp:Decaffeination",
+   "title": "Decaffeination",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Decaffeination"
+  },
+  {
    "id": "wp:Derailleur_gears",
    "title": "Derailleur gears",
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Derailleur_gears"
+  },
+  {
+   "id": "wp:Diaper",
+   "title": "Diaper",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diaper"
   },
   {
    "id": "wp:Die_casting",
@@ -20614,6 +25783,20 @@
    "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace"
   },
   {
+   "id": "wp:Electric_bicycle",
+   "title": "Electric bicycle",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electric_bicycle"
+  },
+  {
+   "id": "wp:Electrical_steel",
+   "title": "Electrical steel",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electrical_steel"
+  },
+  {
    "id": "wp:Electricity_generation",
    "title": "Electricity generation",
    "publisher": "Wikipedia",
@@ -20677,6 +25860,13 @@
    "url": "https://en.wikipedia.org/wiki/Ethylene"
   },
   {
+   "id": "wp:Ethylene-vinyl_acetate",
+   "title": "Ethylene-vinyl acetate",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ethylene-vinyl_acetate"
+  },
+  {
    "id": "wp:Ethylene_carbonate",
    "title": "Ethylene carbonate",
    "publisher": "Wikipedia",
@@ -20733,6 +25923,20 @@
    "url": "https://en.wikipedia.org/wiki/Factice"
   },
   {
+   "id": "wp:Fatty_alcohol",
+   "title": "Fatty alcohol",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fatty_alcohol"
+  },
+  {
+   "id": "wp:Feldspar",
+   "title": "Feldspar",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Feldspar"
+  },
+  {
    "id": "wp:Ferrite_(magnet)",
    "title": "Ferrite (magnet)",
    "publisher": "Wikipedia",
@@ -20780,6 +25984,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Flour_treatment_agent"
+  },
+  {
+   "id": "wp:Fluff_pulp",
+   "title": "Fluff pulp",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fluff_pulp"
   },
   {
    "id": "wp:Fluorite",
@@ -20901,11 +26112,25 @@
    "url": "https://en.wikipedia.org/wiki/Graphite"
   },
   {
+   "id": "wp:Green_coffee",
+   "title": "Green coffee",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Green_coffee"
+  },
+  {
    "id": "wp:Gristmill",
    "title": "Gristmill",
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Gristmill"
+  },
+  {
+   "id": "wp:Grog_(clay)",
+   "title": "Grog (clay)",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grog_(clay)"
   },
   {
    "id": "wp:Gypsum",
@@ -20950,6 +26175,13 @@
    "url": "https://en.wikipedia.org/wiki/Heating_element"
   },
   {
+   "id": "wp:Hessian_fabric",
+   "title": "Hessian fabric",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hessian_fabric"
+  },
+  {
    "id": "wp:Hexane",
    "title": "Hexane",
    "publisher": "Wikipedia",
@@ -20957,11 +26189,25 @@
    "url": "https://en.wikipedia.org/wiki/Hexane"
   },
   {
+   "id": "wp:High-fructose_corn_syrup",
+   "title": "High-fructose corn syrup",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/High-fructose_corn_syrup"
+  },
+  {
    "id": "wp:Hops",
    "title": "Hops",
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Hops"
+  },
+  {
+   "id": "wp:Hot-melt_adhesive",
+   "title": "Hot-melt adhesive",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hot-melt_adhesive"
   },
   {
    "id": "wp:Hydrochloric_acid",
@@ -21076,6 +26322,20 @@
    "url": "https://en.wikipedia.org/wiki/Jersey_(fabric)"
   },
   {
+   "id": "wp:Junction_box",
+   "title": "Junction box",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Junction_box"
+  },
+  {
+   "id": "wp:Jute",
+   "title": "Jute",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jute"
+  },
+  {
    "id": "wp:Kaolinite",
    "title": "Kaolinite",
    "publisher": "Wikipedia",
@@ -21123,6 +26383,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Lacquer"
+  },
+  {
+   "id": "wp:Lactose",
+   "title": "Lactose",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lactose"
   },
   {
    "id": "wp:Lecithin",
@@ -21293,6 +26560,13 @@
    "url": "https://en.wikipedia.org/wiki/Meat_and_bone_meal"
   },
   {
+   "id": "wp:Menthol",
+   "title": "Menthol",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Menthol"
+  },
+  {
    "id": "wp:Metalorganic_vapour-phase_epitaxy",
    "title": "Metalorganic vapour-phase epitaxy",
    "publisher": "Wikipedia",
@@ -21342,6 +26616,20 @@
    "url": "https://en.wikipedia.org/wiki/Molybdenum"
   },
   {
+   "id": "wp:Motor_controller",
+   "title": "Motor controller",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Motor_controller"
+  },
+  {
+   "id": "wp:Mug",
+   "title": "Mug",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mug"
+  },
+  {
    "id": "wp:N-Methyl-2-pyrrolidone",
    "title": "N-Methyl-2-pyrrolidone",
    "publisher": "Wikipedia",
@@ -21375,6 +26663,20 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Natural_rubber"
+  },
+  {
+   "id": "wp:Neodymium",
+   "title": "Neodymium",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Neodymium"
+  },
+  {
+   "id": "wp:Neodymium_magnet",
+   "title": "Neodymium magnet",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Neodymium_magnet"
   },
   {
    "id": "wp:Nichrome",
@@ -21433,6 +26735,13 @@
    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
   },
   {
+   "id": "wp:Nonwoven_fabric",
+   "title": "Nonwoven fabric",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nonwoven_fabric"
+  },
+  {
    "id": "wp:Nuclear_fuel",
    "title": "Nuclear fuel",
    "publisher": "Wikipedia",
@@ -21466,6 +26775,20 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Oil_refinery"
+  },
+  {
+   "id": "wp:Orange_juice",
+   "title": "Orange juice",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Orange_juice"
+  },
+  {
+   "id": "wp:Orange_oil",
+   "title": "Orange oil",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Orange_oil"
   },
   {
    "id": "wp:Ostwald_process",
@@ -21550,6 +26873,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Pencil"
+  },
+  {
+   "id": "wp:Peppermint",
+   "title": "Peppermint",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Peppermint"
   },
   {
    "id": "wp:Perfluorocarbon",
@@ -21669,6 +26999,20 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Pigment"
+  },
+  {
+   "id": "wp:Plaster",
+   "title": "Plaster",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plaster"
+  },
+  {
+   "id": "wp:Plastic_bottle",
+   "title": "Plastic bottle",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plastic_bottle"
   },
   {
    "id": "wp:Plasticizer",
@@ -21811,6 +27155,13 @@
    "url": "https://en.wikipedia.org/wiki/Power_cord"
   },
   {
+   "id": "wp:Precipitated_silica",
+   "title": "Precipitated silica",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Precipitated_silica"
+  },
+  {
    "id": "wp:Printed_circuit_board",
    "title": "Printed circuit board",
    "publisher": "Wikipedia",
@@ -21909,6 +27260,13 @@
    "url": "https://en.wikipedia.org/wiki/Rendering_(animal_products)"
   },
   {
+   "id": "wp:Rennet",
+   "title": "Rennet",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rennet"
+  },
+  {
    "id": "wp:Resistor",
    "title": "Resistor",
    "publisher": "Wikipedia",
@@ -21921,6 +27279,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+  },
+  {
+   "id": "wp:Saccharin",
+   "title": "Saccharin",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saccharin"
   },
   {
    "id": "wp:Salt",
@@ -22007,6 +27372,13 @@
    "url": "https://en.wikipedia.org/wiki/Sheet_metal"
   },
   {
+   "id": "wp:Shoemaking",
+   "title": "Shoemaking",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shoemaking"
+  },
+  {
    "id": "wp:Silica_fume",
    "title": "Silica fume",
    "publisher": "Wikipedia",
@@ -22056,6 +27428,20 @@
    "url": "https://en.wikipedia.org/wiki/Slag"
   },
   {
+   "id": "wp:Slipcasting",
+   "title": "Slipcasting",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Slipcasting"
+  },
+  {
+   "id": "wp:Sneakers",
+   "title": "Sneakers",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sneakers"
+  },
+  {
    "id": "wp:Soap",
    "title": "Soap",
    "publisher": "Wikipedia",
@@ -22077,11 +27463,39 @@
    "url": "https://en.wikipedia.org/wiki/Sodium_carbonate"
   },
   {
+   "id": "wp:Sodium_dodecyl_sulfate",
+   "title": "Sodium dodecyl sulfate",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate"
+  },
+  {
+   "id": "wp:Sodium_fluoride",
+   "title": "Sodium fluoride",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sodium_fluoride"
+  },
+  {
    "id": "wp:Sodium_hydroxide",
    "title": "Sodium hydroxide",
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Sodium_hydroxide"
+  },
+  {
+   "id": "wp:Sodium_polyacrylate",
+   "title": "Sodium polyacrylate",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sodium_polyacrylate"
+  },
+  {
+   "id": "wp:Sodium_silicate",
+   "title": "Sodium silicate",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sodium_silicate"
   },
   {
    "id": "wp:Sodium_sulfate",
@@ -22105,11 +27519,25 @@
    "url": "https://en.wikipedia.org/wiki/Softwood"
   },
   {
+   "id": "wp:Solar_cell",
+   "title": "Solar cell",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solar_cell"
+  },
+  {
    "id": "wp:Solar_energy",
    "title": "Solar energy",
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Solar_energy"
+  },
+  {
+   "id": "wp:Solar_panel",
+   "title": "Solar panel",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solar_panel"
   },
   {
    "id": "wp:Solder",
@@ -22133,6 +27561,13 @@
    "url": "https://en.wikipedia.org/wiki/Solvent"
   },
   {
+   "id": "wp:Sorbitol",
+   "title": "Sorbitol",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sorbitol"
+  },
+  {
    "id": "wp:Soybean",
    "title": "Soybean",
    "publisher": "Wikipedia",
@@ -22152,6 +27587,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Soybean_oil"
+  },
+  {
+   "id": "wp:Spandex",
+   "title": "Spandex",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spandex"
   },
   {
    "id": "wp:Sphalerite",
@@ -22189,6 +27631,13 @@
    "url": "https://en.wikipedia.org/wiki/Starch"
   },
   {
+   "id": "wp:Starter_culture",
+   "title": "Starter culture",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Starter_culture"
+  },
+  {
    "id": "wp:Steam_cracking",
    "title": "Steam cracking",
    "publisher": "Wikipedia",
@@ -22208,6 +27657,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Steel"
+  },
+  {
+   "id": "wp:Stoneware",
+   "title": "Stoneware",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stoneware"
   },
   {
    "id": "wp:Straw",
@@ -22273,6 +27729,13 @@
    "url": "https://en.wikipedia.org/wiki/Sulfuric_acid"
   },
   {
+   "id": "wp:Superabsorbent_polymer",
+   "title": "Superabsorbent polymer",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Superabsorbent_polymer"
+  },
+  {
    "id": "wp:Surface-mount_technology",
    "title": "Surface-mount technology",
    "publisher": "Wikipedia",
@@ -22285,6 +27748,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Switch"
+  },
+  {
+   "id": "wp:Switched-mode_power_supply",
+   "title": "Switched-mode power supply",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Switched-mode_power_supply"
   },
   {
    "id": "wp:T-shirt",
@@ -22313,6 +27783,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Tallow"
+  },
+  {
+   "id": "wp:Tempered_glass",
+   "title": "Tempered glass",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tempered_glass"
   },
   {
    "id": "wp:Terephthalic_acid",
@@ -22350,6 +27827,13 @@
    "url": "https://en.wikipedia.org/wiki/Thermal_cutoff"
   },
   {
+   "id": "wp:Thermoplastic_polyurethane",
+   "title": "Thermoplastic polyurethane",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thermoplastic_polyurethane"
+  },
+  {
    "id": "wp:Thermostat",
    "title": "Thermostat",
    "publisher": "Wikipedia",
@@ -22376,6 +27860,20 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Titanium_dioxide"
+  },
+  {
+   "id": "wp:Toothpaste",
+   "title": "Toothpaste",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toothpaste"
+  },
+  {
+   "id": "wp:Transformer",
+   "title": "Transformer",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transformer"
   },
   {
    "id": "wp:Trichlorosilane",
@@ -22406,6 +27904,13 @@
    "url": "https://en.wikipedia.org/wiki/Turpentine"
   },
   {
+   "id": "wp:USB-C",
+   "title": "USB-C",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USB-C"
+  },
+  {
    "id": "wp:Uranium_ore",
    "title": "Uranium ore",
    "publisher": "Wikipedia",
@@ -22418,6 +27923,13 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Urea"
+  },
+  {
+   "id": "wp:Vacuum_packing",
+   "title": "Vacuum packing",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vacuum_packing"
   },
   {
    "id": "wp:Vanillin",
@@ -22488,6 +28000,27 @@
    "publisher": "Wikipedia",
    "type": "wikipedia",
    "url": "https://en.wikipedia.org/wiki/Wheat_germ_oil"
+  },
+  {
+   "id": "wp:Wheel_hub_motor",
+   "title": "Wheel hub motor",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wheel_hub_motor"
+  },
+  {
+   "id": "wp:Whey",
+   "title": "Whey",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Whey"
+  },
+  {
+   "id": "wp:Whey_protein",
+   "title": "Whey protein",
+   "publisher": "Wikipedia",
+   "type": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Whey_protein"
   },
   {
    "id": "wp:Wind_power",
@@ -22577,6 +28110,11 @@
    "canned-beer"
   ],
   [
+   "lactose",
+   "starter-cultures",
+   "whey"
+  ],
+  [
    "containerboard",
    "corrugated-box",
    "paperboard",
@@ -22625,6 +28163,7 @@
    "cobalt",
    "cobalt-sulfate",
    "coconut-oil",
+   "coffee-cherries",
    "coke",
    "copper",
    "copper-concentrate",
@@ -22655,6 +28194,7 @@
    "food-additives",
    "glycerin",
    "graphite-electrode",
+   "green-coffee",
    "heavy-fuel-oil",
    "hexane",
    "hops",
@@ -22662,6 +28202,8 @@
    "hydrofluoric-acid",
    "hydrogen",
    "hydrogen-peroxide",
+   "jute",
+   "jute-sacks",
    "kraft-pulp",
    "lime",
    "lipf6",
@@ -22712,6 +28254,7 @@
    "pyrolysis-gasoline",
    "rapeseed",
    "rapeseed-oil",
+   "rare-earth-oxides",
    "raw-sugar",
    "refined-palm-oil",
    "reformate",
@@ -22750,9 +28293,9 @@
   ]
  ],
  "evidence_meta": {
-  "checked_at": "2026-12-11T01:28:15+00:00",
-  "edges_mentioned": 1082,
-  "edges_total": 1490,
+  "checked_at": "2026-12-11T03:17:40+00:00",
+  "edges_mentioned": 1349,
+  "edges_total": 1947,
   "method": "Each recipe input/output is searched (name, aliases, spelling variants) in the plain text of each source the recipe cites.",
   "sources": {
    "ifixit-coffee-maker": "not-fetched",
@@ -22762,12 +28305,15 @@
    "usgs:Boron": "fetched",
    "usgs:Bromine": "fetched",
    "usgs:Chromium": "fetched",
+   "usgs:Clays": "fetched",
    "usgs:Cobalt": "fetched",
    "usgs:Copper": "fetched",
+   "usgs:Feldspar_and_Nepheline_Syenite": "fetched",
    "usgs:Fluorspar": "fetched",
    "usgs:Gallium": "fetched",
    "usgs:Gold": "fetched",
    "usgs:Graphite": "fetched",
+   "usgs:Gypsum": "fetched",
    "usgs:Indium": "fetched",
    "usgs:Iron_Ore": "fetched",
    "usgs:Iron_and_Steel": "fetched",
@@ -22790,6 +28336,7 @@
    "wp:18650_battery": "fetched",
    "wp:Acetic_acid": "fetched",
    "wp:Acheson_process": "fetched",
+   "wp:Acrylic_acid": "fetched",
    "wp:Activated_carbon": "fetched",
    "wp:Adipic_acid": "fetched",
    "wp:Air_separation": "fetched",
@@ -22800,12 +28347,14 @@
    "wp:Aluminium_recycling": "fetched",
    "wp:Aluminum_electrolytic_capacitor": "fetched",
    "wp:Ammonia_production": "fetched",
+   "wp:Annatto": "fetched",
    "wp:Anode_slime": "fetched",
    "wp:Anthraquinone_process": "fetched",
    "wp:Argon_oxygen_decarburization": "fetched",
    "wp:Aroma_compound": "fetched",
    "wp:Ascorbic_acid": "fetched",
    "wp:Azo_compound": "fetched",
+   "wp:Azodicarbonamide": "fetched",
    "wp:BTX_(chemistry)": "fetched",
    "wp:Bagasse": "fetched",
    "wp:Baker's_yeast": "fetched",
@@ -22813,6 +28362,8 @@
    "wp:Barium_titanate": "fetched",
    "wp:Barley": "fetched",
    "wp:Basic_oxygen_steelmaking": "fetched",
+   "wp:Battery_charger": "fetched",
+   "wp:Battery_pack": "fetched",
    "wp:Battery_recycling": "fetched",
    "wp:Bayer_process": "fetched",
    "wp:Beer": "fetched",
@@ -22841,20 +28392,27 @@
    "wp:Brewer's_yeast": "fetched",
    "wp:Brewing": "fetched",
    "wp:Bromine": "fetched",
+   "wp:Brushless_DC_electric_motor": "fetched",
    "wp:Butyl_rubber": "fetched",
+   "wp:Caffeine": "fetched",
    "wp:Calcium_carbonate": "fetched",
    "wp:Calocedrus_decurrens": "fetched",
+   "wp:Caramel_color": "fetched",
    "wp:Carbon_black": "fetched",
    "wp:Carboxymethyl_cellulose": "fetched",
    "wp:Catalysis": "fetched",
    "wp:Catalytic_reforming": "fetched",
    "wp:Ceramic_capacitor": "fetched",
+   "wp:Ceramic_glaze": "fetched",
+   "wp:Cheddar_cheese": "fetched",
+   "wp:Cheesemaking": "fetched",
    "wp:Chloralkali_process": "fetched",
    "wp:Chlorine_dioxide": "fetched",
    "wp:Chocolate": "fetched",
    "wp:Chocolate_liquor": "fetched",
    "wp:Chorleywood_bread_process": "fetched",
    "wp:Chromium": "fetched",
+   "wp:Citrus": "fetched",
    "wp:Coal_tar": "fetched",
    "wp:Cobalt(II)_sulfate": "fetched",
    "wp:Cocoa_bean": "fetched",
@@ -22862,8 +28420,14 @@
    "wp:Cocoa_solids": "fetched",
    "wp:Coconut": "fetched",
    "wp:Coconut_oil": "fetched",
+   "wp:Coffee": "fetched",
+   "wp:Coffee_bag": "fetched",
+   "wp:Coffee_production": "fetched",
+   "wp:Coffee_roasting": "fetched",
    "wp:Coffeemaker": "fetched",
    "wp:Coke_(fuel)": "fetched",
+   "wp:Cola": "fetched",
+   "wp:Collapsible_tube": "fetched",
    "wp:Combing": "fetched",
    "wp:Conche": "fetched",
    "wp:Contact_process": "fetched",
@@ -22878,10 +28442,13 @@
    "wp:Cotton_gin": "fetched",
    "wp:Cotton_linters": "fetched",
    "wp:Cottonseed": "fetched",
+   "wp:Crystalline_silicon": "fetched",
    "wp:Cumene_process": "fetched",
    "wp:Czochralski_method": "fetched",
    "wp:Dairy_farming": "fetched",
+   "wp:Decaffeination": "fetched",
    "wp:Derailleur_gears": "fetched",
+   "wp:Diaper": "fetched",
    "wp:Die_casting": "fetched",
    "wp:Dimethyl_carbonate": "fetched",
    "wp:Direct_process": "fetched",
@@ -22889,12 +28456,15 @@
    "wp:Edison_screw": "fetched",
    "wp:Elaeis_guineensis": "fetched",
    "wp:Electric_arc_furnace": "fetched",
+   "wp:Electric_bicycle": "fetched",
+   "wp:Electrical_steel": "fetched",
    "wp:Electricity_generation": "fetched",
    "wp:Epichlorohydrin": "fetched",
    "wp:Epoxy": "fetched",
    "wp:Eraser": "fetched",
    "wp:Ethanol_fermentation": "fetched",
    "wp:Ethyl_acetate": "fetched",
+   "wp:Ethylene-vinyl_acetate": "fetched",
    "wp:Ethylene_carbonate": "fetched",
    "wp:Ethylene_glycol": "fetched",
    "wp:Ethylene_oxide": "fetched",
@@ -22903,12 +28473,14 @@
    "wp:FR-4": "fetched",
    "wp:Fabric_softener": "fetched",
    "wp:Factice": "fetched",
+   "wp:Fatty_alcohol": "fetched",
    "wp:Ferrite_(magnet)": "fetched",
    "wp:Ferrochrome": "fetched",
    "wp:Ferromanganese": "fetched",
    "wp:Ferrosilicon": "fetched",
    "wp:Flour": "fetched",
    "wp:Flour_treatment_agent": "fetched",
+   "wp:Fluff_pulp": "fetched",
    "wp:Fodder": "fetched",
    "wp:Formic_acid": "fetched",
    "wp:Froth_flotation": "fetched",
@@ -22920,13 +28492,17 @@
    "wp:Glycerol": "fetched",
    "wp:Gold_mining": "fetched",
    "wp:Graphite": "fetched",
+   "wp:Green_coffee": "fetched",
    "wp:Gristmill": "fetched",
    "wp:Haber_process": "fetched",
    "wp:Hall–Héroult_process": "fetched",
    "wp:Heat_sink": "fetched",
    "wp:Heating_element": "fetched",
+   "wp:Hessian_fabric": "fetched",
    "wp:Hexane": "fetched",
+   "wp:High-fructose_corn_syrup": "fetched",
    "wp:Hops": "fetched",
+   "wp:Hot-melt_adhesive": "fetched",
    "wp:Hydrochloric_acid": "fetched",
    "wp:Hydrogen_fluoride": "fetched",
    "wp:Inductor": "fetched",
@@ -22934,11 +28510,14 @@
    "wp:Integrated_circuit_packaging": "fetched",
    "wp:Iron_oxide": "fetched",
    "wp:Jersey_(fabric)": "fetched",
+   "wp:Junction_box": "fetched",
+   "wp:Jute": "fetched",
    "wp:Knitting": "fetched",
    "wp:Kraft_process": "fetched",
    "wp:Kyropoulos_method": "fetched",
    "wp:LED_lamp": "fetched",
    "wp:Lacquer": "fetched",
+   "wp:Lactose": "fetched",
    "wp:Lecithin": "fetched",
    "wp:Light-emitting_diode": "fetched",
    "wp:Lime_(material)": "fetched",
@@ -22955,21 +28534,29 @@
    "wp:Malt": "fetched",
    "wp:Malting": "fetched",
    "wp:Manganese(II)_sulfate": "fetched",
+   "wp:Menthol": "fetched",
    "wp:Metalorganic_vapour-phase_epitaxy": "fetched",
    "wp:Methanol": "fetched",
    "wp:Methylene_diphenyl_diisocyanate": "fetched",
    "wp:Milk_chocolate": "fetched",
+   "wp:Motor_controller": "fetched",
+   "wp:Mug": "fetched",
    "wp:N-Methyl-2-pyrrolidone": "fetched",
    "wp:Natural-gas_processing": "fetched",
    "wp:Natural_rubber": "fetched",
+   "wp:Neodymium": "fetched",
+   "wp:Neodymium_magnet": "fetched",
    "wp:Nichrome": "fetched",
    "wp:Nickel": "fetched",
    "wp:Nickel(II)_sulfate": "fetched",
    "wp:Nitrocellulose": "fetched",
    "wp:Nitrogen_fertilizer": "fetched",
+   "wp:Nonwoven_fabric": "fetched",
    "wp:Nuclear_fuel_cycle": "fetched",
    "wp:Nylon_66": "fetched",
    "wp:Oil_refinery": "fetched",
+   "wp:Orange_juice": "fetched",
+   "wp:Orange_oil": "fetched",
    "wp:Ostwald_process": "fetched",
    "wp:P-Xylene": "fetched",
    "wp:Palm_kernel_oil": "fetched",
@@ -22980,6 +28567,7 @@
    "wp:Papermaking": "fetched",
    "wp:Paraffin_wax": "fetched",
    "wp:Pencil": "fetched",
+   "wp:Peppermint": "fetched",
    "wp:Pesticide": "fetched",
    "wp:Phosgene": "fetched",
    "wp:Phosphate_fertilizer": "fetched",
@@ -22991,6 +28579,8 @@
    "wp:Photoresist": "fetched",
    "wp:Pidgeon_process": "fetched",
    "wp:Pigment": "fetched",
+   "wp:Plaster": "fetched",
+   "wp:Plastic_bottle": "fetched",
    "wp:Plasticizer": "fetched",
    "wp:Plastisol": "fetched",
    "wp:Platinum_group": "fetched",
@@ -23010,6 +28600,7 @@
    "wp:Powder_coating": "fetched",
    "wp:Powdered_milk": "fetched",
    "wp:Power_cord": "fetched",
+   "wp:Precipitated_silica": "fetched",
    "wp:Printed_circuit_board": "fetched",
    "wp:Process_heat": "fetched",
    "wp:Propylene_oxide": "fetched",
@@ -23020,8 +28611,10 @@
    "wp:Recovery_boiler": "fetched",
    "wp:Red_mud": "fetched",
    "wp:Rendering_(animal_products)": "fetched",
+   "wp:Rennet": "fetched",
    "wp:Resistor": "fetched",
    "wp:Rolling_(metalworking)": "fetched",
+   "wp:Saccharin": "fetched",
    "wp:Salt": "fetched",
    "wp:Saponification": "fetched",
    "wp:Sapphire": "fetched",
@@ -23031,45 +28624,66 @@
    "wp:Seed": "fetched",
    "wp:Semiconductor_device_fabrication": "fetched",
    "wp:Separator_(electricity)": "fetched",
+   "wp:Shoemaking": "fetched",
    "wp:Silicon": "fetched",
    "wp:Silicone": "fetched",
+   "wp:Slipcasting": "fetched",
+   "wp:Sneakers": "fetched",
    "wp:Soap": "fetched",
    "wp:Soda–lime_glass": "fetched",
+   "wp:Sodium_dodecyl_sulfate": "fetched",
+   "wp:Sodium_fluoride": "fetched",
+   "wp:Sodium_polyacrylate": "fetched",
+   "wp:Sodium_silicate": "fetched",
    "wp:Sodium_sulfide": "fetched",
    "wp:Softwood": "fetched",
+   "wp:Solar_cell": "fetched",
+   "wp:Solar_panel": "fetched",
    "wp:Solder": "fetched",
    "wp:Solvay_process": "fetched",
+   "wp:Sorbitol": "fetched",
    "wp:Soybean": "fetched",
    "wp:Soybean_meal": "fetched",
    "wp:Soybean_oil": "fetched",
+   "wp:Spandex": "fetched",
    "wp:Spinning_(textiles)": "fetched",
    "wp:Spodumene": "fetched",
    "wp:Stainless_steel": "fetched",
    "wp:Starch": "fetched",
+   "wp:Starter_culture": "fetched",
    "wp:Steam_cracking": "fetched",
    "wp:Steam_reforming": "fetched",
+   "wp:Stoneware": "fetched",
    "wp:Styrene": "fetched",
    "wp:Styrene-butadiene": "fetched",
    "wp:Sugar": "fetched",
    "wp:Sugar_beet": "fetched",
    "wp:Sugar_refinery": "fetched",
    "wp:Sugarcane": "fetched",
+   "wp:Superabsorbent_polymer": "fetched",
    "wp:Surface-mount_technology": "fetched",
    "wp:Switch": "fetched",
+   "wp:Switched-mode_power_supply": "fetched",
    "wp:T-shirt": "fetched",
    "wp:Tall_oil": "fetched",
    "wp:Tallow": "fetched",
+   "wp:Tempered_glass": "fetched",
    "wp:Terephthalic_acid": "fetched",
    "wp:Tetrabromobisphenol_A": "fetched",
    "wp:Textile_industry": "fetched",
    "wp:Thermal_cutoff": "fetched",
+   "wp:Thermoplastic_polyurethane": "fetched",
    "wp:Thermostat": "fetched",
    "wp:Tin": "fetched",
    "wp:Titanium_dioxide": "fetched",
+   "wp:Toothpaste": "fetched",
+   "wp:Transformer": "fetched",
    "wp:Trichlorosilane": "fetched",
    "wp:Trona": "fetched",
    "wp:Turpentine": "fetched",
+   "wp:USB-C": "fetched",
    "wp:Urea": "fetched",
+   "wp:Vacuum_packing": "fetched",
    "wp:Vanillin": "fetched",
    "wp:Vegetable_oil_refining": "fetched",
    "wp:Vinyl_acetate": "fetched",
@@ -23077,6 +28691,9 @@
    "wp:Vulcanization": "fetched",
    "wp:Wafer_(electronics)": "fetched",
    "wp:Wheat": "fetched",
+   "wp:Wheel_hub_motor": "fetched",
+   "wp:Whey": "fetched",
+   "wp:Whey_protein": "fetched",
    "wp:Wire_drawing": "fetched",
    "wp:Wort": "fetched",
    "wp:Yttrium_aluminium_garnet": "fetched",

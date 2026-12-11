@@ -157,3 +157,53 @@
     primary: [cullet]
   confidence: high
   sources: [wp:Glass_recycling]
+# --- added with products 11–20
+- id: plaster-calcining
+  name: Gypsum calcining to plaster
+  inputs:
+    material: [gypsum]
+    energy: [process-heat]
+  outputs:
+    primary: [plaster-of-paris]
+  confidence: high
+  sources: [wp:Plaster, usgs:Gypsum]
+- id: glaze-preparation
+  name: Glaze batching and ball milling
+  inputs:
+    material: [feldspar, silica-sand, kaolin, calcium-carbonate, zinc-oxide, boric-acid, iron-oxide-pigment, water]
+    energy: [electricity]
+  outputs:
+    primary: [ceramic-glaze]
+  confidence: high
+  sources: [wp:Ceramic_glaze, usgs:Feldspar_and_Nepheline_Syenite]
+  notes: Boron is usually added as a pre-melted frit; colour comes from metal oxides such as iron, cobalt or titanium.
+- id: sodium-silicate-production
+  name: Sodium silicate furnace process
+  inputs:
+    material: [silica-sand, soda-ash]
+    energy: [natural-gas]
+  outputs:
+    primary: [sodium-silicate]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Sodium_silicate]
+- id: silica-precipitation
+  name: Silica precipitation
+  inputs:
+    material: [sodium-silicate, sulfuric-acid, water]
+    energy: [process-heat]
+  outputs:
+    primary: [precipitated-silica]
+    byproduct: [sodium-sulfate]
+  confidence: high
+  sources: [wp:Precipitated_silica]
+- id: solar-glass-making
+  name: Solar glass rolling, coating and tempering
+  inputs:
+    material: [silica-sand, soda-ash, limestone, precipitated-silica]
+    energy: [natural-gas, electricity]
+  outputs:
+    primary: [solar-glass]
+  confidence: medium
+  sources: [wp:Solar_panel, wp:Tempered_glass]
+  notes: Low-iron sand keeps the glass clear; a porous silica anti-reflective coating is applied before tempering.

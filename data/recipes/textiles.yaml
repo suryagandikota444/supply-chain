@@ -62,3 +62,23 @@
     primary: [plastisol-ink]
   confidence: high
   sources: [wp:Plastisol]
+# --- added with products 11–20
+- id: jute-growing-retting
+  name: Jute growing and retting
+  inputs:
+    material: [water, sunlight, nitrogen-fertilizer]
+  outputs:
+    primary: [jute]
+  confidence: high
+  sources: [wp:Jute]
+  notes: Stalks are soaked in water for weeks (retting) so the fibre can be stripped.
+- id: jute-weaving
+  name: Jute spinning and weaving into sacks
+  inputs:
+    material: [jute, vegetable-oil]
+    energy: [electricity]
+  outputs:
+    primary: [jute-sacks]
+  confidence: high
+  sources: [wp:Jute, wp:Hessian_fabric]
+  notes: Jute batching oil (traditionally mineral oil, now often vegetable oil) softens the fibre for spinning.
