@@ -1,0 +1,174 @@
+# Farming. Every crop recipe uses sunlight, water, fertiliser, pesticides and diesel.
+- id: wheat-farming
+  name: Wheat farming
+  inputs:
+    material: [wheat, water, sunlight, nitrogen-fertilizer, phosphate-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [wheat]
+    co-product: [straw]
+    byproduct: [nitrous-oxide]
+  confidence: high
+  sources: [wp:Wheat]
+  notes: Wheat is an input of its own recipe — part of every harvest is saved as seed. A small, honest cycle.
+- id: barley-farming
+  name: Barley farming
+  inputs:
+    material: [barley, water, sunlight, nitrogen-fertilizer, phosphate-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [barley]
+    co-product: [straw]
+  confidence: high
+  sources: [wp:Barley]
+- id: corn-farming
+  name: Maize farming
+  inputs:
+    material: [crop-seeds, water, sunlight, nitrogen-fertilizer, phosphate-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [corn]
+  confidence: high
+  sources: [wp:Maize]
+- id: soybean-farming
+  name: Soybean farming
+  inputs:
+    material: [crop-seeds, water, sunlight, phosphate-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [soybeans]
+  confidence: high
+  sources: [wp:Soybean]
+  notes: Soybeans fix their own nitrogen through root bacteria, so they need little nitrogen fertiliser.
+- id: rapeseed-farming
+  name: Rapeseed farming
+  inputs:
+    material: [crop-seeds, water, sunlight, nitrogen-fertilizer, phosphate-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [rapeseed]
+    co-product: [straw]
+  confidence: high
+  sources: [wp:Rapeseed]
+- id: hop-farming
+  name: Hop growing, drying and pelleting
+  inputs:
+    material: [water, sunlight, nitrogen-fertilizer, pesticides, steel-wire]
+    energy: [diesel, natural-gas]
+  outputs:
+    primary: [hops]
+  confidence: high
+  sources: [wp:Hops]
+  notes: Hop bines climb trellises of wire and are kiln-dried with gas heat before pelleting.
+- id: cocoa-farming
+  name: Cocoa farming, fermentation and drying
+  inputs:
+    material: [water, sunlight, nitrogen-fertilizer, pesticides]
+  outputs:
+    primary: [cocoa-beans]
+    waste: [cocoa-pod-husks]
+  confidence: high
+  sources: [wp:Cocoa_bean]
+  notes: Mostly smallholder farms with little mechanisation; beans ferment in heaps under banana leaves, then sun-dry.
+- id: sugarcane-farming
+  name: Sugarcane farming
+  inputs:
+    material: [water, sunlight, nitrogen-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [sugarcane]
+  confidence: high
+  sources: [wp:Sugarcane]
+- id: sugar-beet-farming
+  name: Sugar beet farming
+  inputs:
+    material: [crop-seeds, water, sunlight, nitrogen-fertilizer, phosphate-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [sugar-beet]
+  confidence: high
+  sources: [wp:Sugar_beet]
+- id: cattle-feed-production
+  name: Cattle feed production
+  inputs:
+    material: [corn, soybean-meal, straw, distillers-grains, spent-grain, wheat-bran]
+  outputs:
+    primary: [cattle-feed]
+  confidence: high
+  sources: [wp:Fodder, wp:Brewer's_spent_grain]
+  notes: This is where many food co-products end up — brewers' grain, wheat bran, soybean meal and distillers grains are all cattle feed.
+- id: dairy-farming
+  name: Dairy farming
+  inputs:
+    material: [cattle-feed, water]
+    energy: [electricity, diesel]
+  outputs:
+    primary: [raw-milk]
+    co-product: [cattle]
+    byproduct: [manure]
+  confidence: high
+  sources: [wp:Dairy_farming]
+- id: beef-slaughter
+  name: Cattle slaughter and butchering
+  inputs:
+    material: [cattle]
+    energy: [electricity]
+  outputs:
+    primary: [beef]
+    co-product: [animal-byproducts]
+  confidence: medium
+  sources: [wp:Rendering_(animal_products)]
+- id: rendering
+  name: Rendering
+  inputs:
+    material: [animal-byproducts]
+    energy: [process-heat]
+  outputs:
+    primary: [tallow]
+    co-product: [meat-and-bone-meal]
+  confidence: high
+  sources: [wp:Rendering_(animal_products), wp:Tallow]
+- id: oil-palm-farming
+  name: Oil palm plantation
+  inputs:
+    material: [water, sunlight, nitrogen-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [oil-palm-fruit]
+  confidence: high
+  sources: [wp:Elaeis_guineensis, wp:Palm_oil]
+- id: coconut-farming
+  name: Coconut farming
+  inputs:
+    material: [water, sunlight]
+  outputs:
+    primary: [coconuts]
+  confidence: high
+  sources: [wp:Coconut]
+- id: cotton-farming
+  name: Cotton farming
+  inputs:
+    material: [crop-seeds, water, sunlight, nitrogen-fertilizer, phosphate-fertilizer, potash-fertilizer, pesticides]
+    energy: [diesel]
+  outputs:
+    primary: [cotton-seed-cotton]
+  confidence: high
+  sources: [wp:Cotton]
+  notes: Cotton is one of the thirstiest and most pesticide-intensive crops; much of it is irrigated.
+- id: rubber-tapping
+  name: Rubber tapping and coagulation
+  inputs:
+    material: [sunlight, water, formic-acid]
+  outputs:
+    primary: [natural-rubber]
+  confidence: high
+  sources: [wp:Natural_rubber]
+- id: seed-production
+  name: Seed production
+  inputs:
+    material: [corn, soybeans, cotton-seed-cotton, pesticides]
+  outputs:
+    primary: [crop-seeds]
+  confidence: medium
+  sources: [wp:Seed]
+  notes: Simplified — seed crops are grown, cleaned and treated. Creates cycles back into farming.

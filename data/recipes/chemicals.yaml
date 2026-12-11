@@ -1,0 +1,317 @@
+# Basic inorganic chemistry, gases and fertilisers.
+- id: air-separation
+  name: Cryogenic air separation
+  inputs:
+    material: [air]
+    energy: [electricity]
+  outputs:
+    primary: [oxygen]
+    co-product: [nitrogen, argon]
+  confidence: high
+  sources: [wp:Air_separation]
+- id: salt-production
+  name: Salt mining, solution mining and evaporation
+  inputs:
+    material: [rock-salt, water]
+    energy: [process-heat]
+  outputs:
+    primary: [salt]
+  confidence: high
+  sources: [wp:Salt, usgs:Salt]
+- id: chlor-alkali
+  name: Chlor-alkali electrolysis
+  inputs:
+    material: [salt, water]
+    energy: [electricity]
+  outputs:
+    primary: [chlorine]
+    co-product: [sodium-hydroxide, hydrogen]
+  confidence: high
+  sources: [wp:Chloralkali_process]
+  notes: Fixed co-production — about 1.1 t of caustic soda and 28 kg of hydrogen per tonne of chlorine.
+- id: hcl-synthesis
+  name: Hydrochloric acid synthesis
+  inputs:
+    material: [hydrogen, chlorine, water]
+  outputs:
+    primary: [hydrochloric-acid]
+  confidence: high
+  sources: [wp:Hydrochloric_acid]
+- id: contact-process
+  name: Contact process
+  inputs:
+    material: [sulfur, air, water]
+    consumable: [catalysts]
+  outputs:
+    primary: [sulfuric-acid]
+    byproduct: [process-heat]
+  confidence: high
+  sources: [wp:Contact_process]
+  notes: Burning sulfur releases so much heat that acid plants export steam and electricity.
+- id: haber-bosch
+  name: Haber–Bosch ammonia synthesis
+  inputs:
+    material: [natural-gas, air, water]
+    energy: [process-heat]
+    consumable: [catalysts]
+  outputs:
+    primary: [ammonia]
+    co-product: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Haber_process, wp:Ammonia_production]
+  notes: High-purity CO2 from ammonia plants is a main source of food-grade CO2 for beverages.
+- id: ostwald-process
+  name: Ostwald process
+  inputs:
+    material: [ammonia, air, water]
+    consumable: [catalysts]
+  outputs:
+    primary: [nitric-acid]
+    byproduct: [nitrous-oxide]
+  confidence: high
+  sources: [wp:Ostwald_process]
+- id: urea-synthesis
+  name: Urea synthesis
+  inputs:
+    material: [ammonia, carbon-dioxide]
+  outputs:
+    primary: [urea]
+  confidence: high
+  sources: [wp:Urea]
+- id: nitrogen-fertilizer-blending
+  name: Nitrogen fertiliser production
+  inputs:
+    material: [urea, ammonia, nitric-acid, ammonium-sulfate]
+  outputs:
+    primary: [nitrogen-fertilizer]
+  confidence: high
+  sources: [wp:Nitrogen_fertilizer]
+- id: wet-process-phosphoric-acid
+  name: Wet-process phosphoric acid
+  inputs:
+    material: [phosphate-rock, sulfuric-acid, water]
+  outputs:
+    primary: [phosphoric-acid]
+    waste: [phosphogypsum]
+  confidence: high
+  sources: [wp:Phosphoric_acid, wp:Phosphogypsum, usgs:Phosphate_Rock]
+- id: phosphate-fertilizer-production
+  name: Ammonium phosphate production
+  inputs:
+    material: [phosphoric-acid, ammonia]
+  outputs:
+    primary: [phosphate-fertilizer]
+  confidence: high
+  sources: [wp:Phosphate_fertilizer]
+- id: potash-refining
+  name: Potash mining and flotation
+  inputs:
+    material: [potash-ore, water]
+    energy: [electricity]
+  outputs:
+    primary: [potash-fertilizer]
+    waste: [salt]
+  confidence: high
+  sources: [wp:Potash, usgs:Potash]
+- id: pesticide-synthesis
+  name: Pesticide synthesis
+  inputs:
+    material: [benzene, chlorine, ammonia, phosphoric-acid]
+  outputs:
+    primary: [pesticides]
+  confidence: low
+  sources: [wp:Pesticide]
+  notes: Highly simplified — hundreds of active ingredients exist. Glyphosate, for example, uses phosphorus chemistry and ammonia derivatives.
+- id: trona-refining
+  name: Trona mining and calcining
+  inputs:
+    material: [trona, water]
+    energy: [process-heat]
+  outputs:
+    primary: [soda-ash]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Trona, usgs:Soda_Ash]
+- id: solvay-process
+  name: Solvay process
+  inputs:
+    material: [salt, limestone, ammonia]
+    energy: [process-heat]
+  outputs:
+    primary: [soda-ash]
+    waste: [calcium-chloride]
+  confidence: high
+  sources: [wp:Solvay_process]
+  notes: Alternative to trona; dominant outside the United States.
+- id: lime-calcining
+  name: Lime calcining
+  inputs:
+    material: [limestone]
+    energy: [process-heat]
+  outputs:
+    primary: [lime]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Lime_(material), usgs:Lime]
+- id: limestone-grinding
+  name: Limestone grinding
+  inputs:
+    material: [limestone]
+    energy: [electricity]
+  outputs:
+    primary: [calcium-carbonate]
+  confidence: high
+  sources: [wp:Calcium_carbonate]
+- id: hf-production
+  name: Hydrofluoric acid production
+  inputs:
+    material: [fluorspar, sulfuric-acid]
+    energy: [process-heat]
+  outputs:
+    primary: [hydrofluoric-acid]
+    byproduct: [gypsum]
+  confidence: high
+  sources: [wp:Hydrogen_fluoride, usgs:Fluorspar]
+- id: anthraquinone-process
+  name: Anthraquinone process
+  inputs:
+    material: [hydrogen, air]
+    consumable: [solvents]
+  outputs:
+    primary: [hydrogen-peroxide]
+  confidence: high
+  sources: [wp:Anthraquinone_process]
+- id: chlorine-dioxide-generation
+  name: Chlorine dioxide generation from sodium chlorate
+  inputs:
+    material: [salt, sulfuric-acid, methanol]
+    energy: [electricity]
+  outputs:
+    primary: [chlorine-dioxide]
+  confidence: medium
+  sources: [wp:Chlorine_dioxide]
+  notes: Sodium chlorate is made by electrolysing salt brine, then reduced on site with methanol in sulfuric acid.
+- id: sodium-sulfide-production
+  name: Sodium sulfide production
+  inputs:
+    material: [soda-ash, coal, sulfuric-acid]
+  outputs:
+    primary: [sodium-sulfide]
+  confidence: low
+  sources: [wp:Sodium_sulfide]
+  notes: In practice kraft mills regenerate most of their sodium sulfide in the recovery boiler.
+- id: ethanol-fermentation
+  name: Ethanol fermentation
+  inputs:
+    material: [molasses, corn, water]
+    energy: [process-heat]
+  outputs:
+    primary: [ethanol]
+    co-product: [distillers-grains, carbon-dioxide]
+  confidence: high
+  sources: [wp:Ethanol_fermentation]
+- id: nitrocellulose-production
+  name: Cellulose nitration
+  inputs:
+    material: [cotton-linters, nitric-acid, sulfuric-acid]
+  outputs:
+    primary: [nitrocellulose]
+  confidence: high
+  sources: [wp:Nitrocellulose]
+  notes: Wood pulp is the alternative cellulose source.
+- id: tio2-chloride-process
+  name: Titanium dioxide production (chloride and sulfate processes)
+  inputs:
+    material: [ilmenite, chlorine, coke, sulfuric-acid]
+    energy: [process-heat]
+  outputs:
+    primary: [titanium-dioxide]
+    byproduct: [iron-sulfate]
+  confidence: medium
+  sources: [wp:Titanium_dioxide, usgs:Titanium_Mineral_Concentrates]
+  notes: Two competing routes merged into one recipe. The sulfate route's ferrous sulfate is reused in water treatment.
+- id: iron-oxide-pigment-production
+  name: Iron oxide pigment production
+  inputs:
+    material: [iron-sulfate, sodium-hydroxide, air]
+  outputs:
+    primary: [iron-oxide-pigment]
+  confidence: medium
+  sources: [wp:Iron_oxide_pigment]
+- id: organic-pigment-synthesis
+  name: Azo and phthalocyanine pigment synthesis
+  inputs:
+    material: [benzene, nitric-acid, hydrochloric-acid, copper]
+  outputs:
+    primary: [organic-pigments]
+  confidence: low
+  sources: [wp:Pigment, wp:Azo_compound]
+- id: reactive-dye-synthesis
+  name: Reactive dye synthesis
+  inputs:
+    material: [benzene, coal-tar, sulfuric-acid, nitric-acid, salt]
+  outputs:
+    primary: [reactive-dyes]
+  confidence: low
+  sources: [wp:Reactive_dye]
+  notes: Aromatic amines (from benzene and naphthalene) are sulfonated, diazotised and coupled, then a reactive group (e.g. from cyanuric chloride) is attached.
+- id: fragrance-production
+  name: Fragrance compound production
+  inputs:
+    material: [turpentine, benzene, ethanol]
+  outputs:
+    primary: [fragrance]
+  confidence: low
+  sources: [wp:Aroma_compound, wp:Turpentine]
+  notes: Pine-derived turpentine (a kraft pulping co-product) is a major source of terpene aroma chemicals.
+- id: vanillin-synthesis
+  name: Vanillin synthesis
+  inputs:
+    material: [benzene, black-liquor]
+  outputs:
+    primary: [vanillin]
+  confidence: medium
+  sources: [wp:Vanillin]
+  notes: About 85% is made from petrochemical guaiacol (benzene route); a smaller share is oxidised from paper-mill lignin.
+- id: textile-auxiliary-production
+  name: Surfactant and softener production
+  inputs:
+    material: [ethylene-oxide, palm-kernel-oil, silicone]
+  outputs:
+    primary: [textile-auxiliaries]
+  confidence: low
+  sources: [wp:Fabric_softener]
+- id: edta-production
+  name: EDTA production
+  inputs:
+    material: [ammonia, methanol, sodium-hydroxide]
+  outputs:
+    primary: [chelating-agents]
+  confidence: low
+  sources: [wp:Ethylenediaminetetraacetic_acid]
+  notes: Made from ethylenediamine, formaldehyde (from methanol) and sodium cyanide.
+- id: food-additive-fermentation
+  name: Enzyme and ascorbic acid fermentation
+  inputs:
+    material: [corn, water]
+    energy: [electricity]
+  outputs:
+    primary: [food-additives]
+  confidence: medium
+  sources: [wp:Flour_treatment_agent, wp:Ascorbic_acid]
+- id: catalyst-manufacture
+  name: Catalyst manufacturing
+  inputs:
+    material: [nickel, platinum-group-metals, alumina]
+  outputs:
+    primary: [catalysts]
+  confidence: low
+  sources: [wp:Catalysis]
+- id: formic-acid-production
+  name: Formic acid production (methyl formate route)
+  inputs:
+    material: [methanol, carbon-monoxide, water]
+  outputs:
+    primary: [formic-acid]
+  confidence: high
+  sources: [wp:Formic_acid]

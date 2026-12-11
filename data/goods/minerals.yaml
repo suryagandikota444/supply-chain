@@ -1,0 +1,134 @@
+# Industrial minerals, silicon, graphite and glass.
+- id: silica-sand
+  name: Silica sand
+  aliases: [quartz sand, industrial sand]
+  category: raw
+  description: High-purity quartz sand; the main ingredient of glass.
+  wikipedia: Silicon_dioxide
+- id: quartz
+  name: Quartz
+  aliases: [quartzite, lump quartz]
+  category: raw
+  description: High-purity lump quartz or quartzite rock, smelted into silicon metal.
+  wikipedia: Quartz
+- id: silicon-metal
+  name: Silicon metal
+  aliases: [metallurgical-grade silicon]
+  category: commodity
+  description: 98–99% silicon smelted from quartz; used in aluminium alloys, silicones and refined into polysilicon.
+  wikipedia: Silicon
+- id: ferrosilicon
+  name: Ferrosilicon
+  category: commodity
+  description: Iron-silicon alloy; deoxidiser in steelmaking and reducing agent in the Pidgeon magnesium process.
+  wikipedia: Ferrosilicon
+- id: polysilicon
+  name: Polysilicon
+  aliases: [electronic-grade silicon]
+  category: commodity
+  description: Silicon purified to 9–11 nines through trichlorosilane; feedstock for chips and solar cells.
+  wikipedia: Polycrystalline_silicon
+- id: silicon-wafer
+  name: Silicon wafer
+  category: intermediate
+  description: Thin disc sliced from a single-crystal ingot grown from polysilicon; the base of every chip.
+  wikipedia: Wafer_(electronics)
+- id: kaolin
+  name: Kaolin clay
+  aliases: [china clay, kaolinite]
+  category: raw
+  description: White clay; binds pencil "lead", coats paper and is used in ceramics and glass fibre.
+  wikipedia: Kaolinite
+- id: natural-graphite-ore
+  name: Natural graphite ore
+  category: raw
+  description: Crystalline carbon mined mostly in China, Mozambique and Madagascar.
+  wikipedia: Graphite
+- id: flake-graphite
+  name: Flake graphite
+  aliases: [natural graphite]
+  category: commodity
+  description: Graphite concentrate floated from ore; used for pencil cores, refractories and battery anodes.
+  wikipedia: Graphite
+- id: battery-graphite
+  name: Battery-grade anode graphite
+  aliases: [spherical graphite, synthetic graphite]
+  category: commodity
+  description: Spheronised, purified and coated natural graphite or synthetic graphite for lithium-ion anodes.
+  wikipedia: Graphite
+- id: graphite-electrode
+  name: Graphite electrodes
+  category: intermediate
+  description: Large synthetic graphite rods (from needle coke) that carry current in electric arc furnaces.
+  wikipedia: Graphite_electrode
+- id: borate-ore
+  name: Borate ore
+  aliases: [borax, kernite, colemanite]
+  category: raw
+  description: Boron minerals mined mainly in Turkey and California.
+  wikipedia: Borax
+- id: boric-acid
+  name: Boric acid and borax
+  category: commodity
+  description: Refined boron compounds; ingredient of borosilicate glass and glass fibre.
+  wikipedia: Boric_acid
+- id: soda-lime-glass
+  name: Soda-lime glass
+  category: commodity
+  description: Ordinary glass from sand, soda ash and limestone; bottles, windows and the insulator in lamp bases.
+  wikipedia: Soda–lime_glass
+- id: borosilicate-glass
+  name: Borosilicate glass
+  aliases: [Pyrex-type glass]
+  category: commodity
+  description: Glass with boron oxide that resists thermal shock; coffee carafes and lab glass.
+  wikipedia: Borosilicate_glass
+- id: glass-fiber
+  name: Glass fibre
+  aliases: [E-glass, fiberglass]
+  category: commodity
+  description: Glass drawn into fine filaments and woven into cloth; the reinforcement in FR-4 circuit boards.
+  wikipedia: Glass_fiber
+- id: pumice
+  name: Pumice
+  category: raw
+  description: Volcanic glass foam, ground into a mild abrasive (e.g. in ink erasers and pencil erasers).
+  wikipedia: Pumice
+- id: sapphire-substrate
+  name: Sapphire substrate
+  aliases: [sapphire wafer]
+  category: intermediate
+  description: Wafers of synthetic single-crystal alumina on which gallium nitride LED layers are grown.
+  wikipedia: Sapphire
+- id: fly-ash
+  name: Fly ash
+  aliases: [coal ash]
+  category: intermediate
+  description: Fine ash from coal power plants; partly reused in cement and concrete.
+  wikipedia: Fly_ash
+- id: calcium-chloride
+  name: Calcium chloride
+  category: commodity
+  description: Byproduct of the Solvay process; used for road de-icing and dust control.
+  wikipedia: Calcium_chloride
+- id: cadmium
+  name: Cadmium
+  domains: [metals]
+  category: commodity
+  description: Toxic metal recovered from zinc refining; used in NiCd batteries and pigments.
+  wikipedia: Cadmium
+- id: barium-titanate
+  name: Barium titanate
+  category: commodity
+  description: Ceramic with very high permittivity; the dielectric in multilayer ceramic capacitors.
+  wikipedia: Barium_titanate
+- id: barite
+  name: Barite
+  category: raw
+  description: Barium sulfate mineral; drilling mud weight and the source of barium chemicals.
+  wikipedia: Baryte
+- id: ferrite
+  name: Ferrite
+  category: intermediate
+  description: Magnetic ceramic of iron oxide with manganese and zinc oxides; the core of inductors and transformers.
+  wikipedia: Ferrite_(magnet)

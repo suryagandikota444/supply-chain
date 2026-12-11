@@ -1,0 +1,14 @@
+# Named sources. Wikipedia (wp:<Title>) and USGS Mineral Commodity Summaries
+# (usgs:<Commodity>) sources are written inline in recipes and expanded by the build.
+- id: ifixit-coffee-maker
+  title: Drip coffee maker teardowns and repair guides
+  publisher: iFixit
+  type: teardown
+  url: https://www.ifixit.com/Device/Coffee_Maker
+  note: Cited from general knowledge; not fetched by the verification script.
+- id: read-i-pencil
+  title: "I, Pencil: My Family Tree as told to Leonard E. Read (1958)"
+  publisher: Foundation for Economic Education
+  type: essay
+  url: https://fee.org/resources/i-pencil/
+  note: The classic essay on the pencil's supply chain. Cited, not fetched.

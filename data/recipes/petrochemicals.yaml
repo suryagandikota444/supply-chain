@@ -1,0 +1,312 @@
+# Cracking, monomers and polymerisation.
+- id: steam-cracking
+  name: Steam cracking
+  inputs:
+    material: [naphtha, ethane, lpg]
+    energy: [process-heat]
+  outputs:
+    primary: [ethylene]
+    co-product: [propylene, butadiene, isobutylene, pyrolysis-gasoline, hydrogen]
+  confidence: high
+  sources: [wp:Steam_cracking]
+  notes: Ethane gives mostly ethylene; naphtha gives a wider slate including propylene, C4s and pyrolysis gasoline.
+- id: aromatics-extraction
+  name: Aromatics extraction (BTX)
+  inputs:
+    material: [reformate, pyrolysis-gasoline]
+    energy: [process-heat]
+  outputs:
+    primary: [benzene]
+    co-product: [p-xylene]
+  confidence: high
+  sources: [wp:BTX_(chemistry), wp:P-Xylene]
+- id: ethylbenzene-styrene
+  name: Ethylbenzene dehydrogenation to styrene
+  inputs:
+    material: [benzene, ethylene]
+    energy: [process-heat]
+  outputs:
+    primary: [styrene]
+    byproduct: [hydrogen]
+  confidence: high
+  sources: [wp:Styrene]
+- id: cumene-process
+  name: Cumene process
+  inputs:
+    material: [benzene, propylene, oxygen]
+  outputs:
+    primary: [phenol]
+    co-product: [acetone]
+  confidence: high
+  sources: [wp:Cumene_process]
+  notes: A classic co-product process — every tonne of phenol comes with about 0.6 t of acetone.
+- id: bpa-synthesis
+  name: Bisphenol A synthesis
+  inputs:
+    material: [phenol, acetone]
+    consumable: [hydrochloric-acid]
+  outputs:
+    primary: [bisphenol-a]
+  confidence: high
+  sources: [wp:Bisphenol_A]
+- id: ethylene-oxidation
+  name: Ethylene oxidation
+  inputs:
+    material: [ethylene, oxygen]
+  outputs:
+    primary: [ethylene-oxide]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Ethylene_oxide]
+- id: ethylene-oxide-hydrolysis
+  name: Ethylene oxide hydrolysis
+  inputs:
+    material: [ethylene-oxide, water]
+  outputs:
+    primary: [ethylene-glycol]
+  confidence: high
+  sources: [wp:Ethylene_glycol]
+- id: px-oxidation
+  name: Para-xylene oxidation (Amoco process)
+  inputs:
+    material: [p-xylene, oxygen, acetic-acid]
+  outputs:
+    primary: [terephthalic-acid]
+  confidence: high
+  sources: [wp:Terephthalic_acid]
+- id: pet-polymerisation
+  name: PET polycondensation
+  inputs:
+    material: [terephthalic-acid, ethylene-glycol]
+    energy: [process-heat]
+  outputs:
+    primary: [pet]
+  confidence: high
+  sources: [wp:Polyethylene_terephthalate]
+- id: polyester-spinning
+  name: Polyester melt spinning
+  inputs:
+    material: [pet]
+    energy: [electricity]
+  outputs:
+    primary: [polyester-fiber]
+  confidence: high
+  sources: [wp:Polyester]
+- id: vcm-production
+  name: Vinyl chloride production (via ethylene dichloride)
+  inputs:
+    material: [ethylene, chlorine]
+    energy: [process-heat]
+  outputs:
+    primary: [vinyl-chloride]
+    byproduct: [hydrochloric-acid]
+  confidence: high
+  sources: [wp:Vinyl_chloride]
+- id: pvc-polymerisation
+  name: PVC suspension polymerisation
+  inputs:
+    material: [vinyl-chloride, water]
+  outputs:
+    primary: [pvc]
+  confidence: high
+  sources: [wp:Polyvinyl_chloride]
+- id: acetic-acid-carbonylation
+  name: Methanol carbonylation (Cativa/Monsanto)
+  inputs:
+    material: [methanol, carbon-monoxide]
+  outputs:
+    primary: [acetic-acid]
+  confidence: high
+  sources: [wp:Acetic_acid]
+- id: vam-production
+  name: Vinyl acetate production
+  inputs:
+    material: [ethylene, acetic-acid, oxygen]
+  outputs:
+    primary: [vinyl-acetate]
+  confidence: high
+  sources: [wp:Vinyl_acetate]
+- id: pva-emulsion
+  name: PVA emulsion polymerisation
+  inputs:
+    material: [vinyl-acetate, water]
+  outputs:
+    primary: [pva-glue]
+  confidence: high
+  sources: [wp:Polyvinyl_acetate]
+- id: phosgene-production
+  name: Phosgene production
+  inputs:
+    material: [carbon-monoxide, chlorine]
+  outputs:
+    primary: [phosgene]
+  confidence: high
+  sources: [wp:Phosgene]
+- id: epichlorohydrin-production
+  name: Epichlorohydrin from glycerin
+  inputs:
+    material: [glycerin, hydrochloric-acid, sodium-hydroxide]
+  outputs:
+    primary: [epichlorohydrin]
+  confidence: medium
+  sources: [wp:Epichlorohydrin]
+  notes: The older route uses propylene and chlorine; the glycerin route ("Epicerol") reuses glycerin from soap and biodiesel making.
+- id: polyethylene-polymerisation
+  name: Polyethylene polymerisation
+  inputs:
+    material: [ethylene]
+    energy: [electricity]
+  outputs:
+    primary: [polyethylene]
+  confidence: high
+  sources: [wp:Polyethylene]
+- id: polypropylene-polymerisation
+  name: Polypropylene polymerisation
+  inputs:
+    material: [propylene]
+    energy: [electricity]
+  outputs:
+    primary: [polypropylene]
+  confidence: high
+  sources: [wp:Polypropylene]
+- id: polystyrene-polymerisation
+  name: Polystyrene polymerisation and foaming
+  inputs:
+    material: [styrene, lpg]
+  outputs:
+    primary: [polystyrene]
+  confidence: high
+  sources: [wp:Polystyrene]
+  notes: Pentane/butane is the blowing agent for expanded polystyrene foam.
+- id: polycarbonate-production
+  name: Polycarbonate production (interfacial phosgene process)
+  inputs:
+    material: [bisphenol-a, phosgene, sodium-hydroxide]
+  outputs:
+    primary: [polycarbonate]
+    byproduct: [salt]
+  confidence: high
+  sources: [wp:Polycarbonate]
+- id: epoxy-production
+  name: Epoxy resin production
+  inputs:
+    material: [bisphenol-a, epichlorohydrin, sodium-hydroxide]
+  outputs:
+    primary: [epoxy-resin]
+    byproduct: [salt]
+  confidence: high
+  sources: [wp:Epoxy]
+- id: sbr-polymerisation
+  name: Emulsion SBR polymerisation
+  inputs:
+    material: [styrene, butadiene, water]
+  outputs:
+    primary: [sbr-rubber]
+  confidence: high
+  sources: [wp:Styrene-butadiene]
+- id: butyl-rubber-polymerisation
+  name: Butyl rubber polymerisation
+  inputs:
+    material: [isobutylene]
+  outputs:
+    primary: [butyl-rubber]
+  confidence: high
+  sources: [wp:Butyl_rubber]
+- id: nylon-production
+  name: Nylon 6,6 polymerisation
+  inputs:
+    material: [benzene, butadiene, ammonia, hydrogen]
+  outputs:
+    primary: [nylon]
+    byproduct: [nitrous-oxide]
+  confidence: medium
+  sources: [wp:Nylon_66, wp:Adipic_acid]
+  notes: Adipic acid comes from benzene (via cyclohexane); hexamethylenediamine from butadiene and ammonia. Adipic acid production emits nitrous oxide.
+- id: propylene-oxide-production
+  name: Propylene oxide production (HPPO / chlorohydrin)
+  inputs:
+    material: [propylene, hydrogen-peroxide]
+  outputs:
+    primary: [propylene-oxide]
+  confidence: medium
+  sources: [wp:Propylene_oxide]
+- id: isocyanate-production
+  name: Isocyanate (MDI/TDI) production
+  inputs:
+    material: [benzene, nitric-acid, hydrogen, phosgene]
+  outputs:
+    primary: [isocyanates]
+    byproduct: [hydrochloric-acid]
+  confidence: medium
+  sources: [wp:Methylene_diphenyl_diisocyanate]
+- id: polyurethane-production
+  name: Polyurethane foaming
+  inputs:
+    material: [isocyanates, propylene-oxide, water]
+  outputs:
+    primary: [polyurethane]
+  confidence: medium
+  sources: [wp:Polyurethane]
+  notes: Propylene oxide stands for the polyether polyol made from it.
+- id: silicone-production
+  name: Silicone production (Müller–Rochow direct process)
+  inputs:
+    material: [silicon-metal, methanol, hydrochloric-acid]
+    consumable: [copper]
+  outputs:
+    primary: [silicone]
+  confidence: medium
+  sources: [wp:Silicone, wp:Direct_process]
+  notes: Methyl chloride is made from methanol and HCl, then reacted with silicon over a copper catalyst.
+- id: carbon-black-furnace
+  name: Carbon black furnace process
+  inputs:
+    material: [heavy-fuel-oil, coal-tar, natural-gas]
+  outputs:
+    primary: [carbon-black]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Carbon_black]
+- id: ptfe-production
+  name: PTFE production
+  inputs:
+    material: [fluorspar, sulfuric-acid, methanol, chlorine]
+  outputs:
+    primary: [ptfe]
+    byproduct: [hydrochloric-acid]
+  confidence: medium
+  sources: [wp:Polytetrafluoroethylene]
+  notes: Chloroform (from methanol and chlorine) reacts with HF (from fluorspar) to make the TFE monomer.
+- id: pvdf-production
+  name: PVDF production
+  inputs:
+    material: [hydrofluoric-acid, natural-gas, chlorine]
+  outputs:
+    primary: [pvdf]
+  confidence: low
+  sources: [wp:Polyvinylidene_fluoride]
+- id: plasticizer-production
+  name: Phthalate plasticiser esterification
+  inputs:
+    material: [p-xylene, propylene]
+  outputs:
+    primary: [plasticizers]
+  confidence: low
+  sources: [wp:Plasticizer]
+  notes: Simplified. Phthalic anhydride comes from ortho-xylene (sibling of p-xylene); the alcohols come from propylene/butenes.
+- id: solvent-production
+  name: Solvent production (esters and alcohols)
+  inputs:
+    material: [acetic-acid, ethanol, reformate]
+  outputs:
+    primary: [solvents]
+  confidence: low
+  sources: [wp:Ethyl_acetate]
+- id: hexane-separation
+  name: Hexane separation from light naphtha
+  inputs:
+    material: [naphtha]
+  outputs:
+    primary: [hexane]
+  confidence: high
+  sources: [wp:Hexane]

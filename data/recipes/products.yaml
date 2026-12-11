@@ -1,0 +1,371 @@
+# Final assembly of the 10 products and their specific components.
+# ---------------------------------------------------------------- bread
+- id: industrial-baking
+  name: Industrial bread baking and packing
+  inputs:
+    material: [flour, water, bakers-yeast, salt, sugar, vegetable-oil, food-additives]
+    energy: [natural-gas, electricity]
+    packaging: [polyethylene, polystyrene]
+  outputs:
+    primary: [bread-loaf]
+    waste: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Bread, wp:Chorleywood_bread_process, wp:Baker's_yeast]
+  notes: Packaging is a polyethylene bag closed with a polystyrene clip. Yeast fermentation releases CO2 (and a little ethanol) that raises the dough.
+# ---------------------------------------------------------------- beer
+- id: can-making
+  name: Can making (drawing, ironing, lining, printing)
+  inputs:
+    material: [aluminium-sheet, epoxy-resin, organic-pigments, lubricating-base-oil]
+    energy: [electricity, natural-gas]
+  outputs:
+    primary: [aluminium-can]
+    byproduct: [aluminium-scrap]
+  confidence: high
+  sources: [wp:Beverage_can, wp:Aluminium_alloy]
+  notes: Inside lining is traditionally a BPA-epoxy lacquer; many brands are moving to acrylic or polyester linings.
+- id: beer-packaging
+  name: Canning, pasteurising and multipacking
+  inputs:
+    material: [beer-bulk, carbon-dioxide]
+    energy: [process-heat, electricity]
+    packaging: [aluminium-can, paperboard]
+  outputs:
+    primary: [canned-beer]
+  confidence: high
+  sources: [wp:Beer, wp:Beverage_can]
+- id: can-recycling
+  name: Used beverage can recycling
+  inputs:
+    material: [canned-beer]
+    energy: [natural-gas]
+  outputs:
+    primary: [aluminium-scrap]
+  confidence: high
+  sources: [wp:Aluminium_recycling]
+  notes: An empty can is back on the shelf as a new can in as little as 60 days — a closed material loop.
+# ---------------------------------------------------------------- chocolate
+- id: chocolate-wrapper-converting
+  name: Wrapper laminating and printing
+  inputs:
+    material: [aluminium-foil, paper, organic-pigments]
+  outputs:
+    primary: [chocolate-wrapper]
+  confidence: high
+  sources: [wp:Aluminium_foil]
+- id: milk-chocolate-making
+  name: Milk chocolate making (mixing, refining, conching, tempering, moulding)
+  inputs:
+    material: [sugar, cocoa-butter, milk-powder, cocoa-liquor, soy-lecithin, vanillin]
+    energy: [electricity, process-heat]
+    packaging: [chocolate-wrapper, corrugated-box]
+  outputs:
+    primary: [milk-chocolate-bar]
+  confidence: high
+  sources: [wp:Milk_chocolate, wp:Chocolate, wp:Conche]
+  notes: Typical milk chocolate is about 45–50% sugar, 20% cocoa butter, 20% milk powder and 10% cocoa liquor. Extra cocoa butter is added beyond what is in the liquor.
+# ---------------------------------------------------------------- coffee maker
+- id: carafe-manufacturing
+  name: Carafe glass forming and assembly
+  inputs:
+    material: [borosilicate-glass, polypropylene, stainless-steel]
+  outputs:
+    primary: [glass-carafe]
+  confidence: high
+  sources: [wp:Borosilicate_glass, wp:Coffeemaker]
+- id: warming-plate-manufacturing
+  name: Warming plate stamping and coating
+  inputs:
+    material: [steel, ptfe]
+    energy: [electricity]
+  outputs:
+    primary: [warming-plate]
+  confidence: medium
+  sources: [wp:Coffeemaker]
+- id: coffee-maker-assembly
+  name: Coffee maker moulding and assembly
+  inputs:
+    material: [polypropylene, glass-carafe, heating-element, warming-plate, thermostat, thermal-fuse, silicone, pcba, led-package, rocker-switch, power-cord, fasteners]
+    energy: [electricity]
+    packaging: [corrugated-box, polystyrene, paper]
+  outputs:
+    primary: [coffee-maker]
+  confidence: high
+  sources: [wp:Coffeemaker, ifixit-coffee-maker]
+  notes: Silicone tubing carries water from the reservoir through the heater (which pumps it by boiling). The PCBA runs the clock/programme; a small LED shows power.
+# ---------------------------------------------------------------- LED bulb
+- id: heat-sink-casting
+  name: Heat sink die casting
+  inputs:
+    material: [aluminium-extrusion, polycarbonate]
+  outputs:
+    primary: [led-heat-sink]
+  confidence: medium
+  sources: [wp:Heat_sink, wp:LED_lamp]
+  notes: Many cheap bulbs use a plastic-clad aluminium heat sink.
+- id: lamp-base-manufacturing
+  name: Screw base stamping
+  inputs:
+    material: [aluminium-sheet, brass, soda-lime-glass, solder]
+  outputs:
+    primary: [lamp-base]
+  confidence: high
+  sources: [wp:Edison_screw]
+- id: led-bulb-assembly
+  name: LED bulb assembly
+  inputs:
+    material: [led-package, bare-pcb, pcba, inductor, led-heat-sink, polycarbonate, lamp-base, silicone, solder]
+    energy: [electricity]
+    packaging: [paperboard]
+  outputs:
+    primary: [led-bulb]
+  confidence: high
+  sources: [wp:LED_lamp]
+  notes: LEDs sit on an aluminium-core or FR-4 board; a separate driver PCBA with inductor converts mains AC to a constant DC current.
+# ---------------------------------------------------------------- 18650 cell
+- id: cell-assembly
+  name: Cylindrical cell winding, filling and formation
+  inputs:
+    material: [cathode-electrode, anode-electrode, separator, electrolyte, cell-can, nickel]
+    energy: [electricity]
+  outputs:
+    primary: [li-ion-cell]
+    waste: [electrode-scrap]
+  confidence: high
+  sources: [wp:Lithium-ion_battery, wp:18650_battery]
+  notes: Electrodes and separator are wound into a "jelly roll", welded to nickel tabs, filled with electrolyte in a dry room, sealed, then charged slowly for the first time (formation), which uses a lot of electricity.
+# ---------------------------------------------------------------- pencil
+- id: slat-making
+  name: Pencil slat cutting, waxing and staining
+  inputs:
+    material: [cedar-logs, paraffin-wax, organic-pigments]
+    energy: [electricity]
+  outputs:
+    primary: [cedar-slats]
+    co-product: [sawdust]
+  confidence: high
+  sources: [wp:Pencil, wp:Calocedrus_decurrens]
+- id: pencil-core-making
+  name: Pencil core extrusion and firing
+  inputs:
+    material: [flake-graphite, kaolin, water, paraffin-wax]
+    energy: [natural-gas]
+  outputs:
+    primary: [pencil-core]
+  confidence: high
+  sources: [wp:Pencil, usgs:Graphite]
+  notes: More clay gives a harder grade (H); more graphite a softer, darker one (B). Fired at about 1000 °C, then impregnated with wax.
+- id: pencil-lacquer-making
+  name: Lacquer formulation
+  inputs:
+    material: [nitrocellulose, solvents, plasticizers, organic-pigments, titanium-dioxide]
+  outputs:
+    primary: [pencil-lacquer]
+  confidence: high
+  sources: [wp:Lacquer, wp:Nitrocellulose]
+- id: ferrule-making
+  name: Ferrule stamping
+  inputs:
+    material: [brass]
+  outputs:
+    primary: [ferrule]
+  confidence: high
+  sources: [wp:Pencil]
+- id: factice-making
+  name: Factice production
+  inputs:
+    material: [rapeseed-oil, sulfur]
+  outputs:
+    primary: [factice]
+  confidence: high
+  sources: [wp:Factice]
+- id: eraser-making
+  name: Eraser compounding and extrusion
+  inputs:
+    material: [sbr-rubber, natural-rubber, factice, pumice, calcium-carbonate, sulfur, organic-pigments]
+  outputs:
+    primary: [eraser]
+  confidence: high
+  sources: [wp:Eraser, wp:Factice]
+- id: pencil-assembly
+  name: Pencil assembly
+  inputs:
+    material: [cedar-slats, pencil-core, pva-glue, pencil-lacquer, ferrule, eraser]
+    energy: [electricity]
+    packaging: [paperboard]
+  outputs:
+    primary: [pencil]
+    co-product: [sawdust]
+  confidence: high
+  sources: [wp:Pencil, read-i-pencil]
+  notes: Cores are laid in grooved slats, a second slat glued on top, the "sandwich" shaped and cut into pencils, then lacquered, ferruled and erasered.
+# ---------------------------------------------------------------- bicycle
+- id: powder-coating-making
+  name: Powder coating manufacture
+  inputs:
+    material: [pet, epoxy-resin, titanium-dioxide, organic-pigments, calcium-carbonate]
+  outputs:
+    primary: [powder-coating]
+  confidence: medium
+  sources: [wp:Powder_coating]
+  notes: PET here stands for the polyester resin (made from the same acids and glycols).
+- id: aluminium-frame-building
+  name: Aluminium frame building
+  inputs:
+    material: [aluminium-extrusion, alloy-steel, powder-coating, argon]
+    energy: [electricity, natural-gas]
+  outputs:
+    primary: [bicycle-frame]
+    byproduct: [aluminium-scrap]
+  confidence: high
+  sources: [wp:Bicycle_frame]
+  notes: 6061 tubes are TIG-welded in argon, heat-treated and powder coated. The fork here is chromoly steel.
+- id: steel-frame-building
+  name: Steel frame building
+  inputs:
+    material: [alloy-steel, brass, powder-coating]
+    energy: [electricity, natural-gas]
+  outputs:
+    primary: [bicycle-frame]
+    byproduct: [steel-scrap]
+  confidence: high
+  sources: [wp:Bicycle_frame]
+  notes: Alternative route. Chromoly tubes are brazed with brass or TIG welded.
+- id: lithium-grease-making
+  name: Lithium grease manufacture
+  inputs:
+    material: [lubricating-base-oil, lithium-hydroxide, vegetable-oil]
+    energy: [process-heat]
+  outputs:
+    primary: [lithium-grease]
+  confidence: high
+  sources: [wp:Lithium_soap]
+  notes: Lithium hydroxide saponifies 12-hydroxystearic acid (from hydrogenated castor oil) into a soap that thickens the oil.
+- id: bearing-manufacturing
+  name: Bearing manufacturing
+  inputs:
+    material: [alloy-steel, lithium-grease]
+    energy: [electricity]
+  outputs:
+    primary: [bearings]
+  confidence: high
+  sources: [wp:Ball_bearing]
+- id: wheel-building
+  name: Wheel building
+  inputs:
+    material: [aluminium-extrusion, stainless-steel, bearings, brass]
+  outputs:
+    primary: [wheelset]
+  confidence: high
+  sources: [wp:Bicycle_wheel]
+  notes: Rims are extruded and rolled aluminium; spokes are stainless steel wire; nipples are brass.
+- id: tire-manufacturing
+  name: Tyre compounding, building and curing
+  inputs:
+    material: [natural-rubber, sbr-rubber, carbon-black, silica-sand, sulfur, zinc-oxide, steel-wire, nylon]
+    energy: [process-heat]
+  outputs:
+    primary: [bicycle-tire]
+  confidence: high
+  sources: [wp:Bicycle_tire, wp:Vulcanization]
+  notes: Silica here stands for precipitated silica filler (made from sand and soda ash). Zinc oxide activates sulfur vulcanisation.
+- id: inner-tube-manufacturing
+  name: Inner tube extrusion and curing
+  inputs:
+    material: [butyl-rubber, carbon-black, sulfur, zinc-oxide, brass]
+    energy: [process-heat]
+  outputs:
+    primary: [inner-tube]
+  confidence: high
+  sources: [wp:Inner_tube, wp:Butyl_rubber]
+- id: chain-manufacturing
+  name: Chain stamping, heat treating and plating
+  inputs:
+    material: [alloy-steel, nickel, lithium-grease]
+    energy: [electricity]
+  outputs:
+    primary: [bicycle-chain]
+  confidence: high
+  sources: [wp:Bicycle_chain]
+- id: drivetrain-manufacturing
+  name: Drivetrain manufacturing
+  inputs:
+    material: [aluminium-alloy, alloy-steel, steel-wire, bearings, nylon]
+    energy: [electricity]
+  outputs:
+    primary: [drivetrain]
+  confidence: medium
+  sources: [wp:Bicycle_drivetrain_systems, wp:Derailleur_gears]
+- id: brakes-manufacturing
+  name: Brake and cable manufacturing
+  inputs:
+    material: [aluminium-alloy, stainless-steel, sbr-rubber, ptfe, polyethylene, steel-wire]
+  outputs:
+    primary: [brakes-and-cables]
+  confidence: medium
+  sources: [wp:Bicycle_brake, wp:Bowden_cable]
+  notes: Cable housing is a steel coil in a plastic jacket with a PTFE liner.
+- id: saddle-manufacturing
+  name: Saddle manufacturing
+  inputs:
+    material: [polypropylene, polyurethane, pvc, plasticizers, steel-wire]
+  outputs:
+    primary: [saddle]
+  confidence: medium
+  sources: [wp:Bicycle_saddle]
+- id: bicycle-assembly
+  name: Bicycle assembly
+  inputs:
+    material: [bicycle-frame, wheelset, bicycle-tire, inner-tube, bicycle-chain, drivetrain, brakes-and-cables, saddle, bearings, sbr-rubber, fasteners, lithium-grease]
+    packaging: [corrugated-box, polyethylene]
+  outputs:
+    primary: [bicycle]
+  confidence: high
+  sources: [wp:Bicycle]
+  notes: Grips are rubber; most bikes ship 85% assembled in a box with plastic protection.
+# ---------------------------------------------------------------- T-shirt
+- id: tshirt-cut-and-sew
+  name: Cutting, sewing and screen printing
+  inputs:
+    material: [dyed-fabric, polyester-fiber, plastisol-ink]
+    energy: [electricity]
+    packaging: [polyethylene, corrugated-box]
+  outputs:
+    primary: [cotton-tshirt]
+    byproduct: [fabric-scraps]
+  confidence: high
+  sources: [wp:T-shirt, wp:Screen_printing]
+  notes: Polyester is used for the sewing thread and care label. Each shirt ships in a polyethylene polybag.
+# ---------------------------------------------------------------- soap
+- id: saponification
+  name: Saponification of palm and coconut oils
+  inputs:
+    material: [refined-palm-oil, palm-kernel-oil, coconut-oil, sodium-hydroxide, salt, water]
+    energy: [process-heat]
+  outputs:
+    primary: [soap-noodles]
+    co-product: [glycerin]
+  confidence: high
+  sources: [wp:Saponification, wp:Soap, wp:Glycerol]
+  notes: Typical toilet soap is ~80% palm oil and ~20% lauric oil (coconut or palm kernel). Salt is used to separate the soap from the glycerin-rich lye.
+- id: tallow-saponification
+  name: Saponification of tallow
+  inputs:
+    material: [tallow, coconut-oil, sodium-hydroxide, salt, water]
+    energy: [process-heat]
+  outputs:
+    primary: [soap-noodles]
+    co-product: [glycerin]
+  confidence: high
+  sources: [wp:Tallow, wp:Soap]
+  notes: Alternative, traditional route still used by some brands ("sodium tallowate" on the label).
+- id: soap-finishing
+  name: Soap milling, plodding, stamping and boxing
+  inputs:
+    material: [soap-noodles, fragrance, titanium-dioxide, chelating-agents, water]
+    energy: [electricity]
+    packaging: [paperboard]
+  outputs:
+    primary: [soap-bar]
+  confidence: high
+  sources: [wp:Soap]

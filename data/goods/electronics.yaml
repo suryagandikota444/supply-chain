@@ -1,0 +1,200 @@
+# Electronic and electrical parts, LED and lithium-ion battery materials.
+- id: fr4-laminate
+  name: FR-4 copper-clad laminate
+  aliases: [CCL, FR4]
+  category: intermediate
+  description: Woven glass fibre soaked in flame-retardant epoxy, with copper foil bonded on; the raw board of a PCB.
+  wikipedia: FR-4
+- id: brominated-flame-retardant
+  name: Brominated flame retardant
+  aliases: [TBBPA]
+  category: commodity
+  description: Bromine compounds (e.g. TBBPA) built into FR-4 epoxy so boards self-extinguish.
+  wikipedia: Tetrabromobisphenol_A
+- id: bromine
+  name: Bromine
+  category: commodity
+  description: Extracted from Dead Sea and Arkansas brines; mostly used for flame retardants.
+  wikipedia: Bromine
+- id: bromine-brine
+  name: Bromine-rich brine
+  category: raw
+  description: Natural brines (Dead Sea, Arkansas) with high bromide content.
+  wikipedia: Bromine
+- id: bare-pcb
+  name: Bare printed circuit board
+  aliases: [PCB]
+  category: component
+  description: Laminate etched into copper traces, drilled, plated and coated with green solder mask.
+  wikipedia: Printed_circuit_board
+- id: solder
+  name: Lead-free solder
+  aliases: [SAC305, solder paste]
+  category: intermediate
+  description: Tin with about 3% silver and 0.5% copper; joins components to boards.
+  wikipedia: Solder
+- id: integrated-circuit
+  name: Integrated circuit
+  aliases: [IC, chip, microcontroller, driver IC]
+  category: component
+  description: Silicon die patterned with transistors, bonded to a copper leadframe and sealed in epoxy.
+  wikipedia: Integrated_circuit
+- id: semiconductor-process-chemicals
+  name: Semiconductor process chemicals
+  aliases: [photoresist, wet chemicals, specialty gases]
+  category: commodity
+  description: Ultra-pure acids, photoresists and specialty gases consumed in chip fabrication.
+  wikipedia: Semiconductor_device_fabrication
+- id: passive-components
+  name: Passive components
+  aliases: [resistors, capacitors, MLCC]
+  category: component
+  description: Resistors and capacitors (ceramic and electrolytic) that shape voltages and currents on a board.
+  wikipedia: Passivity_(engineering)
+- id: inductor
+  name: Inductor
+  aliases: [choke, coil, transformer]
+  category: component
+  description: Copper wire wound on a ferrite core; stores energy in switch-mode power supplies like LED drivers.
+  wikipedia: Inductor
+- id: pcba
+  name: Printed circuit board assembly
+  aliases: [PCBA, control board, driver board]
+  category: component
+  description: A PCB with its chips, passives and other parts soldered on.
+  wikipedia: Printed_circuit_board
+- id: gallium-nitride-epiwafer
+  name: GaN-on-sapphire LED epiwafer
+  aliases: [InGaN epiwafer]
+  category: intermediate
+  description: Indium gallium nitride layers grown on sapphire by MOCVD; emits blue light.
+  wikipedia: Gallium_nitride
+- id: led-chip
+  name: Blue LED die
+  aliases: [LED chip]
+  category: component
+  description: Diced epiwafer with gold contacts; a tiny blue light source.
+  wikipedia: Light-emitting_diode
+- id: yag-phosphor
+  name: YAG:Ce phosphor
+  aliases: [yellow phosphor]
+  category: intermediate
+  description: Yttrium aluminium garnet doped with cerium; turns part of the blue LED light yellow so it looks white.
+  wikipedia: Phosphor
+- id: led-package
+  name: White LED package
+  aliases: [SMD LED]
+  category: component
+  description: Blue LED die on a leadframe, gold-wire bonded and covered with phosphor in silicone.
+  wikipedia: Light-emitting_diode
+- id: heating-element
+  name: Tubular heating element
+  aliases: [heater, calrod]
+  category: component
+  description: Nichrome coil packed in magnesium oxide inside a metal tube; in a coffee maker it is cast into an aluminium body with the water tube.
+  wikipedia: Heating_element
+- id: thermostat
+  name: Bimetal thermostat
+  aliases: [thermal cutoff, KSD301]
+  category: component
+  description: Snap-action disc of two bonded metals that opens a circuit at a set temperature.
+  wikipedia: Bimetallic_strip
+- id: thermal-fuse
+  name: Thermal fuse
+  aliases: [TCO]
+  category: component
+  description: One-shot safety fuse that cuts power permanently if the heater overheats.
+  wikipedia: Thermal_cutoff
+- id: power-cord
+  name: Power cord
+  aliases: [mains cable, plug]
+  category: component
+  description: Copper conductors in PVC insulation with a moulded plug and brass pins.
+  wikipedia: Power_cord
+- id: rocker-switch
+  name: Rocker switch
+  aliases: [power switch]
+  category: component
+  description: Plastic-bodied switch with copper/brass terminals and silver contacts.
+  wikipedia: Switch
+- id: fasteners
+  name: Steel fasteners
+  aliases: [screws, bolts, nuts]
+  category: component
+  description: Cold-headed, zinc-plated steel screws and nuts.
+  wikipedia: Screw
+# --- lithium-ion cell materials
+- id: nmc-precursor
+  name: NMC precursor (pCAM)
+  aliases: [nickel manganese cobalt hydroxide]
+  category: intermediate
+  description: Mixed nickel-manganese-cobalt hydroxide co-precipitated from sulfate solutions.
+  wikipedia: Lithium_nickel_manganese_cobalt_oxides
+- id: sodium-sulfate
+  name: Sodium sulfate
+  category: commodity
+  description: Salt left over from cathode precursor precipitation; sold for detergents and glass.
+  wikipedia: Sodium_sulfate
+- id: nmc-cathode-material
+  name: NMC cathode active material
+  aliases: [CAM, NMC811, lithium nickel manganese cobalt oxide]
+  category: commodity
+  description: Lithium nickel manganese cobalt oxide powder made by calcining precursor with lithium hydroxide.
+  wikipedia: Lithium_nickel_manganese_cobalt_oxides
+- id: nmp-solvent
+  name: NMP solvent
+  aliases: [N-methyl-2-pyrrolidone]
+  category: commodity
+  description: Solvent for the cathode slurry; recovered from dryer exhaust and recycled.
+  wikipedia: N-Methyl-2-pyrrolidone
+- id: cmc-binder
+  name: Carboxymethyl cellulose
+  aliases: [CMC]
+  category: commodity
+  description: Water-soluble cellulose derivative used with SBR as the anode binder (also a food thickener).
+  wikipedia: Carboxymethyl_cellulose
+- id: cathode-electrode
+  name: Cathode electrode
+  category: intermediate
+  description: Aluminium foil coated with NMC, carbon black and PVDF, then dried and calendered.
+  wikipedia: Lithium-ion_battery
+- id: anode-electrode
+  name: Anode electrode
+  category: intermediate
+  description: Copper foil coated with graphite, CMC and SBR, then dried and calendered.
+  wikipedia: Lithium-ion_battery
+- id: lipf6
+  name: Lithium hexafluorophosphate
+  aliases: [LiPF6]
+  category: commodity
+  description: The lithium salt dissolved in nearly all lithium-ion electrolytes.
+  wikipedia: Lithium_hexafluorophosphate
+- id: phosphorus-pentachloride
+  name: Phosphorus chlorides
+  aliases: [PCl5, phosphorus pentachloride]
+  category: intermediate
+  description: Made from elemental phosphorus and chlorine; reacted with HF to make PF5 for LiPF6.
+  wikipedia: Phosphorus_pentachloride
+- id: carbonate-solvents
+  name: Battery carbonate solvents
+  aliases: [EC, DMC, EMC, ethylene carbonate]
+  category: commodity
+  description: Ethylene carbonate and linear carbonates made from ethylene oxide, CO2 and methanol.
+  wikipedia: Ethylene_carbonate
+- id: electrolyte
+  name: Lithium-ion electrolyte
+  category: intermediate
+  description: LiPF6 dissolved in a carbonate solvent blend, plus small additives.
+  wikipedia: Lithium-ion_battery
+- id: separator
+  name: Battery separator
+  aliases: [PE separator, ceramic-coated separator]
+  category: intermediate
+  description: Porous polyethylene film about 10–20 µm thick, often coated with alumina, that keeps the electrodes apart.
+  wikipedia: Battery_separator
+- id: cell-can
+  name: Cell can and cap assembly
+  aliases: [18650 can, header, CID, PTC]
+  category: component
+  description: Nickel-plated steel can, aluminium cap with safety vent, PTC device and polypropylene gasket.
+  wikipedia: 18650_battery

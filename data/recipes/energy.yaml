@@ -1,0 +1,97 @@
+# Fuels, power and refinery processes.
+- id: crude-oil-refining
+  name: Crude oil refining (distillation, cracking, reforming, coking)
+  inputs:
+    material: [crude-oil, hydrogen]
+    energy: [process-heat, electricity]
+  outputs:
+    primary: [gasoline]
+    co-product: [diesel, kerosene, naphtha, lpg, heavy-fuel-oil, bitumen, petroleum-coke, lubricating-base-oil, reformate]
+    byproduct: [sulfur]
+  confidence: high
+  sources: [wp:Oil_refinery, wp:Catalytic_reforming]
+  notes: One refinery run yields a whole slate of products at once. Reformate comes from catalytic reforming of naphtha inside the refinery; sulfur is removed from fuels by hydrotreating.
+- id: lube-dewaxing
+  name: Lubricating oil dewaxing
+  inputs:
+    material: [lubricating-base-oil]
+    energy: [process-heat]
+  outputs:
+    primary: [paraffin-wax]
+    co-product: [lubricating-base-oil]
+  confidence: high
+  sources: [wp:Paraffin_wax]
+- id: natural-gas-processing
+  name: Natural gas processing (sweetening and NGL separation)
+  inputs:
+    material: [raw-natural-gas]
+    energy: [electricity]
+  outputs:
+    primary: [natural-gas]
+    co-product: [ethane, lpg]
+    byproduct: [sulfur, carbon-dioxide]
+  confidence: high
+  sources: [wp:Natural-gas_processing]
+  notes: Raw "wet" gas is cleaned to pipeline methane; ethane, propane and butane are separated out and hydrogen sulfide is converted to elemental sulfur (Claus process).
+- id: electricity-generation
+  name: Electricity generation (grid mix)
+  inputs:
+    material: [natural-gas, coal, nuclear-fuel, wind, sunlight, water]
+  outputs:
+    primary: [electricity]
+    byproduct: [carbon-dioxide]
+    waste: [fly-ash]
+  confidence: high
+  sources: [wp:Electricity_generation]
+  notes: Modelled as one blended grid. Water stands for hydropower and for cooling of thermal plants.
+- id: industrial-heat-generation
+  name: Industrial heat and steam generation
+  inputs:
+    material: [natural-gas, water]
+  outputs:
+    primary: [process-heat]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Process_heat]
+- id: nuclear-fuel-cycle
+  name: Uranium milling, conversion and enrichment
+  inputs:
+    material: [uranium-ore, sulfuric-acid, hydrofluoric-acid]
+    energy: [electricity]
+  outputs:
+    primary: [nuclear-fuel]
+    waste: [mine-tailings]
+  confidence: medium
+  sources: [wp:Nuclear_fuel_cycle]
+- id: coke-making
+  name: Coke making (coking ovens)
+  inputs:
+    material: [coal]
+    energy: [process-heat]
+  outputs:
+    primary: [coke]
+    co-product: [coal-tar]
+    byproduct: [ammonium-sulfate]
+  confidence: high
+  sources: [wp:Coke_(fuel), wp:Coal_tar]
+  notes: Coke oven gas is burned on site; ammonia in the gas is scrubbed out as ammonium sulfate fertiliser.
+- id: steam-methane-reforming
+  name: Steam methane reforming
+  inputs:
+    material: [natural-gas, water]
+    energy: [process-heat]
+  outputs:
+    primary: [hydrogen]
+    co-product: [carbon-monoxide]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Steam_reforming]
+- id: methanol-synthesis
+  name: Methanol synthesis from syngas
+  inputs:
+    material: [natural-gas, water]
+    energy: [process-heat]
+  outputs:
+    primary: [methanol]
+  confidence: high
+  sources: [wp:Methanol]

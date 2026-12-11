@@ -1,0 +1,163 @@
+# Energy carriers, fossil fuels and refinery products.
+- id: crude-oil
+  name: Crude oil
+  aliases: [petroleum]
+  category: raw
+  description: Liquid hydrocarbon mixture extracted from underground reservoirs; the feedstock for fuels and most plastics.
+  wikipedia: Petroleum
+- id: raw-natural-gas
+  name: Raw natural gas
+  aliases: [wet gas, wellhead gas]
+  category: raw
+  description: Gas as it comes out of the well — methane mixed with ethane, propane, CO2, hydrogen sulfide and water.
+  wikipedia: Natural_gas
+- id: natural-gas
+  name: Natural gas
+  aliases: [methane, fossil gas, pipeline gas]
+  category: commodity
+  description: Processed, pipeline-quality gas (mostly methane); a fuel and the main feedstock for ammonia, hydrogen and methanol.
+  wikipedia: Natural_gas
+- id: coal
+  name: Coal
+  aliases: [metallurgical coal, coking coal, thermal coal]
+  category: raw
+  description: Combustible sedimentary rock; burned for power and baked into coke for steelmaking.
+  wikipedia: Coal
+- id: uranium-ore
+  name: Uranium ore
+  category: raw
+  description: Ore mined for uranium, which is enriched into nuclear fuel.
+  wikipedia: Uranium_ore
+- id: nuclear-fuel
+  name: Nuclear fuel
+  aliases: [enriched uranium]
+  category: intermediate
+  description: Enriched uranium oxide pellets in fuel assemblies, used in nuclear power reactors.
+  wikipedia: Nuclear_fuel
+- id: wind
+  name: Wind
+  category: raw
+  description: Kinetic energy of moving air, harvested by wind turbines.
+  wikipedia: Wind_power
+- id: sunlight
+  name: Sunlight
+  aliases: [solar energy]
+  category: raw
+  description: Solar radiation; drives photosynthesis in every crop and is harvested by solar panels.
+  wikipedia: Solar_energy
+- id: electricity
+  name: Electricity
+  aliases: [grid electricity, power]
+  category: commodity
+  description: Grid electricity generated from a mix of fossil, nuclear and renewable sources. A major hub — nearly every process uses it.
+  wikipedia: Electricity_generation
+- id: process-heat
+  name: Process heat
+  aliases: [steam, heat]
+  category: commodity
+  description: Heat (usually steam or direct firing) supplied to industrial processes, mostly by burning natural gas.
+  wikipedia: Process_heat
+- id: diesel
+  name: Diesel fuel
+  aliases: [diesel, gasoil]
+  category: commodity
+  description: Middle-distillate fuel from crude oil refining; powers tractors, trucks, ships and mining equipment.
+  wikipedia: Diesel_fuel
+- id: gasoline
+  name: Gasoline
+  aliases: [petrol]
+  category: commodity
+  description: Light fuel from crude oil refining, used in cars.
+  wikipedia: Gasoline
+- id: kerosene
+  name: Kerosene
+  aliases: [jet fuel]
+  category: commodity
+  description: Middle distillate used as jet fuel and heating fuel.
+  wikipedia: Kerosene
+- id: heavy-fuel-oil
+  name: Heavy fuel oil
+  aliases: [residual fuel oil, bunker fuel]
+  category: commodity
+  description: Dense residue of refining, burned by ships and industry; also a feedstock for carbon black.
+  wikipedia: Fuel_oil
+- id: naphtha
+  name: Naphtha
+  category: commodity
+  description: Light refinery liquid used as the main feedstock for steam crackers (plastics) and for reforming into gasoline and aromatics.
+  wikipedia: Naphtha
+- id: lpg
+  name: Liquefied petroleum gas
+  aliases: [LPG, propane, butane]
+  category: commodity
+  description: Propane and butane, from both gas processing and refining; a fuel and a cracker feedstock.
+  wikipedia: Liquefied_petroleum_gas
+- id: ethane
+  name: Ethane
+  category: commodity
+  description: Natural gas liquid separated from wet gas; cracked to make ethylene.
+  wikipedia: Ethane
+- id: bitumen
+  name: Bitumen
+  aliases: [asphalt]
+  category: commodity
+  description: Heaviest refinery residue, used for road asphalt and roofing.
+  wikipedia: Bitumen
+- id: petroleum-coke
+  name: Petroleum coke
+  aliases: [petcoke, calcined petroleum coke, needle coke]
+  category: commodity
+  description: Solid carbon left by refinery cokers; calcined into anodes for aluminium smelting and synthetic graphite.
+  wikipedia: Petroleum_coke
+- id: lubricating-base-oil
+  name: Lubricating base oil
+  aliases: [mineral oil, lube oil]
+  category: commodity
+  description: Refined heavy distillate used to make lubricants and greases.
+  wikipedia: Base_oil
+- id: paraffin-wax
+  name: Paraffin wax
+  aliases: [wax]
+  category: commodity
+  description: Solid hydrocarbon wax removed from lubricating oil during dewaxing; used in candles, coatings and pencils.
+  wikipedia: Paraffin_wax
+- id: reformate
+  name: Reformate
+  aliases: [BTX, aromatics]
+  category: intermediate
+  description: High-octane, aromatics-rich stream from catalytic reforming of naphtha; the source of benzene, toluene and xylenes.
+  wikipedia: Catalytic_reforming
+- id: coke
+  name: Coke
+  aliases: [metallurgical coke]
+  category: commodity
+  description: Porous carbon made by baking coal without air; the fuel and reducing agent in blast furnaces.
+  wikipedia: Coke_(fuel)
+- id: coal-tar
+  name: Coal tar
+  aliases: [coal tar pitch]
+  category: commodity
+  description: Byproduct of coke making; distilled into pitch (anode binder), naphthalene and other aromatics.
+  wikipedia: Coal_tar
+- id: hydrogen
+  name: Hydrogen
+  category: commodity
+  description: Industrial gas made mostly from natural gas; used for ammonia, refining and hydrogenation of oils.
+  wikipedia: Hydrogen_production
+- id: carbon-dioxide
+  name: Carbon dioxide
+  aliases: [CO2]
+  category: commodity
+  description: Emitted by combustion and many chemical processes; captured food-grade CO2 (often from ammonia plants) carbonates drinks.
+  wikipedia: Carbon_dioxide
+- id: methanol
+  name: Methanol
+  category: commodity
+  description: Simplest alcohol, made from natural gas via syngas; feedstock for formaldehyde, acetic acid and solvents.
+  wikipedia: Methanol
+- id: carbon-monoxide
+  name: Carbon monoxide
+  aliases: [syngas]
+  category: intermediate
+  description: Made with hydrogen from natural gas or coal (as syngas); used to make phosgene, acetic acid and methanol.
+  wikipedia: Carbon_monoxide

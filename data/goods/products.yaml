@@ -1,0 +1,240 @@
+# The 10 final products (final: true) and their product-specific components.
+# ---------------------------------------------------------------- food
+- id: bread-loaf
+  name: Loaf of white bread
+  aliases: [bread, sandwich loaf]
+  final: true
+  domains: [food]
+  category: product
+  description: Packaged, sliced white sandwich bread from an industrial bakery.
+  wikipedia: Bread
+- id: canned-beer
+  name: Can of beer
+  aliases: [beer, lager]
+  final: true
+  domains: [food]
+  category: product
+  description: A 355 ml (12 oz) aluminium can of pale lager, sold in a cardboard multipack.
+  wikipedia: Beer
+- id: milk-chocolate-bar
+  name: Milk chocolate bar
+  aliases: [chocolate, chocolate bar]
+  final: true
+  domains: [food]
+  category: product
+  description: A wrapped bar of milk chocolate — cocoa, sugar, milk powder and lecithin.
+  wikipedia: Milk_chocolate
+# ---------------------------------------------------------------- technology
+- id: coffee-maker
+  name: Drip coffee maker
+  aliases: [coffee machine, filter coffee maker]
+  final: true
+  domains: [technology]
+  category: product
+  description: A 12-cup programmable drip coffee maker with a glass carafe and warming plate.
+  wikipedia: Coffeemaker
+- id: led-bulb
+  name: LED light bulb
+  aliases: [LED lamp, A19 LED]
+  final: true
+  domains: [technology]
+  category: product
+  description: A screw-in A19 LED bulb (60 W equivalent) with an aluminium heat sink and plastic dome.
+  wikipedia: LED_lamp
+- id: li-ion-cell
+  name: 18650 lithium-ion cell
+  aliases: [18650, lithium-ion battery, Li-ion cell]
+  final: true
+  domains: [technology]
+  category: product
+  description: A cylindrical 18 × 65 mm NMC lithium-ion cell — the building block of laptop packs, power tools and e-bike batteries.
+  wikipedia: 18650_battery
+# ---------------------------------------------------------------- everyday goods
+- id: pencil
+  name: Wooden pencil
+  aliases: [graphite pencil, HB pencil, No. 2 pencil]
+  final: true
+  domains: [everyday]
+  category: product
+  description: A lacquered cedar pencil with a graphite-clay core, brass ferrule and rubber eraser.
+  wikipedia: Pencil
+- id: bicycle
+  name: Bicycle
+  aliases: [bike, city bike]
+  final: true
+  domains: [everyday]
+  category: product
+  description: An aluminium-frame commuter bicycle with steel drivetrain and rim brakes.
+  wikipedia: Bicycle
+- id: cotton-tshirt
+  name: Cotton T-shirt
+  aliases: [t-shirt, tee]
+  final: true
+  domains: [everyday]
+  category: product
+  description: A dyed 100% cotton jersey T-shirt with a screen-printed graphic.
+  wikipedia: T-shirt
+- id: soap-bar
+  name: Bar of soap
+  aliases: [soap, toilet soap]
+  final: true
+  domains: [everyday]
+  category: product
+  description: A boxed bar of toilet soap made from palm and coconut oils.
+  wikipedia: Soap
+# ---------------------------------------------------------------- components
+- id: aluminium-can
+  name: Aluminium beverage can
+  aliases: [beer can, can end]
+  domains: [components]
+  category: component
+  description: Drawn-and-ironed can body (alloy 3004) with a stamped lid (5182), epoxy-type inner lining and printed outside.
+  wikipedia: Beverage_can
+- id: chocolate-wrapper
+  name: Chocolate wrapper
+  aliases: [foil wrapper]
+  domains: [components]
+  category: component
+  description: Aluminium foil inner wrap with a printed paper outer sleeve.
+  wikipedia: Aluminium_foil
+- id: glass-carafe
+  name: Glass carafe
+  domains: [components]
+  category: component
+  description: Borosilicate glass jug with a polypropylene handle and lid and a stainless steel band.
+  wikipedia: Borosilicate_glass
+- id: warming-plate
+  name: Warming plate
+  domains: [components]
+  category: component
+  description: Coated steel hot plate that keeps the carafe warm, heated by the same element as the water.
+  wikipedia: Coffeemaker
+- id: led-heat-sink
+  name: LED heat sink
+  domains: [components]
+  category: component
+  description: Die-cast aluminium body that pulls heat away from the LEDs and driver.
+  wikipedia: Heat_sink
+- id: lamp-base
+  name: E26 screw base
+  aliases: [Edison screw, E27]
+  domains: [components]
+  category: component
+  description: Threaded aluminium or brass shell with a black glass insulator and solder contact.
+  wikipedia: Edison_screw
+- id: cedar-slats
+  name: Pencil slats
+  domains: [components]
+  category: component
+  description: Thin grooved blocks of incense cedar, waxed and stained, that sandwich the pencil core.
+  wikipedia: Pencil
+- id: pencil-core
+  name: Pencil core
+  aliases: [pencil lead, graphite lead]
+  domains: [components]
+  category: component
+  description: Extruded mix of graphite and clay, kiln-fired and soaked in wax. Contains no lead.
+  wikipedia: Pencil
+- id: pencil-lacquer
+  name: Pencil lacquer
+  aliases: [yellow paint]
+  domains: [components]
+  category: component
+  description: Nitrocellulose lacquer, usually yellow, applied in several coats.
+  wikipedia: Lacquer
+- id: ferrule
+  name: Pencil ferrule
+  domains: [components]
+  category: component
+  description: Crimped brass (or aluminium) band holding the eraser.
+  wikipedia: Ferrule
+- id: factice
+  name: Factice
+  aliases: [vulcanised vegetable oil]
+  domains: [chemicals]
+  category: commodity
+  description: Rubbery material made by vulcanising rapeseed or soybean oil with sulfur; makes erasers soft and crumbly.
+  wikipedia: Factice
+- id: eraser
+  name: Pencil eraser
+  aliases: [rubber, eraser plug]
+  domains: [components]
+  category: component
+  description: Plug of synthetic rubber, factice and pumice abrasive.
+  wikipedia: Eraser
+- id: bicycle-frame
+  name: Bicycle frame
+  domains: [components]
+  category: component
+  description: Welded tube frame (aluminium 6061 or chromoly steel) with a steel or aluminium fork.
+  wikipedia: Bicycle_frame
+- id: powder-coating
+  name: Powder coating
+  domains: [components]
+  category: intermediate
+  description: Dry polyester-epoxy paint powder, sprayed electrostatically and baked onto frames.
+  wikipedia: Powder_coating
+- id: wheelset
+  name: Wheelset
+  aliases: [wheels, rims, spokes, hubs]
+  domains: [components]
+  category: component
+  description: Two aluminium rims laced with stainless steel spokes to hubs with steel bearings.
+  wikipedia: Bicycle_wheel
+- id: bicycle-tire
+  name: Bicycle tyre
+  aliases: [tire, clincher]
+  domains: [components]
+  category: component
+  description: Rubber tread compound on a nylon casing with steel bead wires.
+  wikipedia: Bicycle_tire
+- id: inner-tube
+  name: Inner tube
+  domains: [components]
+  category: component
+  description: Airtight butyl rubber tube with a brass Schrader or Presta valve.
+  wikipedia: Inner_tube
+- id: bicycle-chain
+  name: Bicycle chain
+  domains: [components]
+  category: component
+  description: Roller chain of hardened alloy steel plates, pins and rollers, often nickel plated.
+  wikipedia: Bicycle_chain
+- id: drivetrain
+  name: Drivetrain
+  aliases: [crankset, cassette, derailleur, pedals]
+  domains: [components]
+  category: component
+  description: Aluminium crankset, steel cassette, derailleurs, shifters and pedals.
+  wikipedia: Bicycle_drivetrain_systems
+- id: brakes-and-cables
+  name: Brakes and cables
+  domains: [components]
+  category: component
+  description: Aluminium rim-brake calipers and levers, rubber pads, and stainless cables in lined housings.
+  wikipedia: Bicycle_brake
+- id: saddle
+  name: Bicycle saddle
+  domains: [components]
+  category: component
+  description: Polypropylene shell, polyurethane foam padding, vinyl cover and steel rails.
+  wikipedia: Bicycle_saddle
+- id: bearings
+  name: Ball bearings
+  domains: [components]
+  category: component
+  description: Hardened chrome-steel (52100) balls and races, greased; in hubs, headset and bottom bracket.
+  wikipedia: Ball_bearing
+- id: lithium-grease
+  name: Lithium grease
+  domains: [chemicals]
+  category: commodity
+  description: Mineral oil thickened with lithium soap — the most common bearing grease.
+  wikipedia: Lithium_soap
+- id: soap-noodles
+  name: Soap noodles
+  aliases: [soap base]
+  domains: [chemicals]
+  category: commodity
+  description: Pellets of neutralised fatty acid salts — the base that soap factories mill, scent and stamp.
+  wikipedia: Soap

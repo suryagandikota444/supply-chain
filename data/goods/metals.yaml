@@ -1,0 +1,348 @@
+# Ores, refined metals, alloys and semi-finished metal forms.
+- id: iron-ore
+  name: Iron ore
+  aliases: [hematite, magnetite]
+  category: raw
+  description: Mined iron oxide rock, concentrated into fines and pellets for blast furnaces.
+  wikipedia: Iron_ore
+- id: pig-iron
+  name: Pig iron
+  aliases: [hot metal]
+  category: intermediate
+  description: High-carbon iron tapped from a blast furnace, then refined into steel.
+  wikipedia: Pig_iron
+- id: steel-scrap
+  name: Steel scrap
+  aliases: [ferrous scrap]
+  category: commodity
+  description: Recycled steel from old products and factory offcuts; the main feed of electric arc furnaces.
+  wikipedia: Scrap
+- id: slag
+  name: Slag
+  aliases: [blast furnace slag, steel slag]
+  category: commodity
+  description: Glassy byproduct of iron- and steelmaking; ground into cement and used as aggregate.
+  wikipedia: Slag
+- id: steel
+  name: Steel
+  aliases: [carbon steel]
+  category: commodity
+  description: Iron with a little carbon, the most-used metal; sheet, wire, tube and bar.
+  wikipedia: Steel
+- id: alloy-steel
+  name: Alloy steel
+  aliases: [chromoly, 4130, bearing steel, 52100]
+  category: commodity
+  description: Steel with chromium, molybdenum and other additions for strength — bicycle tubes, bearings and chains.
+  wikipedia: Alloy_steel
+- id: stainless-steel
+  name: Stainless steel
+  category: commodity
+  description: Steel with at least 10.5% chromium (often plus nickel) that resists rust; spokes, cables, hot plates.
+  wikipedia: Stainless_steel
+- id: steel-wire
+  name: Steel wire
+  aliases: [bead wire, spring wire]
+  category: intermediate
+  description: Drawn steel wire for tyre beads, springs, cables and screws.
+  wikipedia: Wire
+- id: chromite
+  name: Chromite ore
+  category: raw
+  description: The only commercial chromium ore; mostly from South Africa and Kazakhstan.
+  wikipedia: Chromite
+- id: ferrochrome
+  name: Ferrochrome
+  category: commodity
+  description: Iron-chromium alloy smelted from chromite; the chromium source for stainless steel.
+  wikipedia: Ferrochrome
+- id: chromium
+  name: Chromium metal
+  category: commodity
+  description: Pure chromium for superalloys and nichrome heating wire.
+  wikipedia: Chromium
+- id: manganese-ore
+  name: Manganese ore
+  category: raw
+  description: Mined manganese oxides; used in nearly all steel and in battery cathodes.
+  wikipedia: Manganese
+- id: manganese
+  name: Manganese
+  aliases: [ferromanganese, electrolytic manganese]
+  category: commodity
+  description: Alloying element for steel and aluminium can stock.
+  wikipedia: Manganese
+- id: molybdenum
+  name: Molybdenum
+  category: commodity
+  description: Alloying metal for high-strength steels; mostly a byproduct of copper mining.
+  wikipedia: Molybdenum
+- id: bauxite
+  name: Bauxite
+  category: raw
+  description: Aluminium-rich tropical weathered rock; the ore of aluminium (and of gallium).
+  wikipedia: Bauxite
+- id: alumina
+  name: Alumina
+  aliases: [aluminium oxide, aluminum oxide, Al2O3]
+  category: commodity
+  description: White powder refined from bauxite; smelted into aluminium, also used for ceramics, sapphire and catalysts.
+  wikipedia: Aluminium_oxide
+- id: red-mud
+  name: Red mud
+  aliases: [bauxite residue]
+  category: intermediate
+  description: Caustic iron-rich residue of alumina refining, stored in large ponds.
+  wikipedia: Red_mud
+- id: aluminium-fluoride
+  name: Aluminium fluoride and cryolite
+  aliases: [cryolite, AlF3]
+  category: commodity
+  description: Fluoride salts that form the molten bath in aluminium smelting cells.
+  wikipedia: Cryolite
+- id: carbon-anode
+  name: Carbon anode
+  aliases: [prebaked anode]
+  category: intermediate
+  description: Baked block of petroleum coke and coal tar pitch, burned away in aluminium smelting.
+  wikipedia: Hall–Héroult_process
+- id: perfluorocarbons
+  name: Perfluorocarbons
+  aliases: [PFCs, CF4]
+  category: intermediate
+  description: Very potent greenhouse gases released by aluminium smelters during anode effects.
+  wikipedia: Perfluorocarbon
+- id: aluminium
+  name: Aluminium
+  aliases: [aluminum, Al]
+  category: commodity
+  description: Light, corrosion-resistant metal smelted from alumina with large amounts of electricity.
+  wikipedia: Aluminium
+- id: aluminium-alloy
+  name: Aluminium alloy
+  aliases: [6061, 3004, 5182, aluminum alloy]
+  category: commodity
+  description: Aluminium with magnesium, silicon, manganese or copper; bike frames (6061), can bodies (3004) and lids (5182).
+  wikipedia: Aluminium_alloy
+- id: aluminium-scrap
+  name: Aluminium scrap
+  aliases: [used beverage cans, UBC]
+  category: commodity
+  description: Recycled aluminium; remelting needs about 5% of the energy of primary smelting.
+  wikipedia: Aluminium_recycling
+- id: aluminium-sheet
+  name: Aluminium sheet
+  aliases: [can stock]
+  category: intermediate
+  description: Rolled aluminium alloy coil; drawn into cans and stamped into parts.
+  wikipedia: Sheet_metal
+- id: aluminium-foil
+  name: Aluminium foil
+  category: intermediate
+  description: Aluminium rolled thinner than 0.2 mm; wrappers and battery cathode current collectors.
+  wikipedia: Aluminium_foil
+- id: aluminium-extrusion
+  name: Aluminium extrusions and castings
+  aliases: [die-cast aluminium, aluminium tubing]
+  category: intermediate
+  description: Aluminium pushed through a die or cast into shape; frames, rims, heat sinks and heater bodies.
+  wikipedia: Extrusion
+- id: magnesium
+  name: Magnesium
+  category: commodity
+  description: Light metal mostly made in China by the Pidgeon process; alloyed into aluminium.
+  wikipedia: Magnesium
+- id: dolomite
+  name: Dolomite
+  category: raw
+  description: Calcium-magnesium carbonate rock; the ore of the Pidgeon magnesium process.
+  wikipedia: Dolomite_(rock)
+- id: magnesite
+  name: Magnesite
+  category: raw
+  description: Magnesium carbonate ore; calcined into magnesium oxide.
+  wikipedia: Magnesite
+- id: magnesium-oxide
+  name: Magnesium oxide
+  aliases: [magnesia, MgO]
+  category: commodity
+  description: Heat-conducting electrical insulator packed around wires in sheathed heating elements.
+  wikipedia: Magnesium_oxide
+- id: copper-ore
+  name: Copper ore
+  aliases: [chalcopyrite, porphyry copper ore]
+  category: raw
+  description: Low-grade sulfide or oxide ore, often under 1% copper; also yields molybdenum, cobalt, gold and silver.
+  wikipedia: Copper_extraction
+- id: copper-concentrate
+  name: Copper concentrate
+  category: intermediate
+  description: About 25–30% copper, made by grinding and floating ore.
+  wikipedia: Froth_flotation
+- id: mine-tailings
+  name: Mine tailings
+  category: intermediate
+  description: Finely ground rock left after minerals are extracted, stored behind tailings dams.
+  wikipedia: Tailings
+- id: copper
+  name: Copper
+  aliases: [copper cathode, Cu]
+  category: commodity
+  description: Electrorefined 99.99% copper cathode; wire, foil, pipes and alloys.
+  wikipedia: Copper
+- id: copper-wire
+  name: Copper wire
+  aliases: [magnet wire, copper rod]
+  category: intermediate
+  description: Copper drawn into wire, bare or enamelled; power cords, coils and windings.
+  wikipedia: Copper_wire_and_cable
+- id: copper-foil
+  name: Copper foil
+  category: intermediate
+  description: Thin electrodeposited copper; PCB conductor layers and lithium-ion anode current collectors.
+  wikipedia: Copper_foil
+- id: anode-slimes
+  name: Anode slimes
+  category: intermediate
+  description: Residue of copper electrorefining, rich in gold, silver, selenium and tellurium.
+  wikipedia: Anode_slime
+- id: gold
+  name: Gold
+  category: commodity
+  description: Precious metal; fine bonding wires in LED and chip packages.
+  wikipedia: Gold
+- id: gold-ore
+  name: Gold ore
+  category: raw
+  description: Ore mined mainly for gold; most gold comes from dedicated mines, some from copper byproducts.
+  wikipedia: Gold_mining
+- id: silver
+  name: Silver
+  category: commodity
+  description: Precious metal, mostly a byproduct of lead, zinc and copper mining; used in solder and electronics.
+  wikipedia: Silver
+- id: zinc-ore
+  name: Zinc ore
+  aliases: [sphalerite]
+  category: raw
+  description: Zinc sulfide ore, often mined with lead.
+  wikipedia: Sphalerite
+- id: zinc
+  name: Zinc
+  category: commodity
+  description: Metal for galvanising steel, brass and zinc oxide.
+  wikipedia: Zinc
+- id: zinc-oxide
+  name: Zinc oxide
+  category: commodity
+  description: White powder that activates rubber vulcanisation; also used in ferrites.
+  wikipedia: Zinc_oxide
+- id: indium
+  name: Indium
+  category: commodity
+  description: Rare metal recovered from zinc refining; alloyed into gallium nitride to make blue LEDs.
+  wikipedia: Indium
+- id: brass
+  name: Brass
+  category: commodity
+  description: Copper-zinc alloy; pencil ferrules, plug pins and lamp bases.
+  wikipedia: Brass
+- id: tin-ore
+  name: Tin ore
+  aliases: [cassiterite]
+  category: raw
+  description: Tin oxide ore, mined in Indonesia, Myanmar, China and Peru.
+  wikipedia: Cassiterite
+- id: tin
+  name: Tin
+  category: commodity
+  description: Soft metal; most of it goes into electronics solder.
+  wikipedia: Tin
+- id: nickel-ore
+  name: Nickel ore
+  aliases: [laterite, pentlandite]
+  category: raw
+  description: Laterite (tropical) or sulfide ore; Indonesia dominates supply.
+  wikipedia: Nickel
+- id: nickel
+  name: Nickel
+  aliases: [class 1 nickel]
+  category: commodity
+  description: Metal for stainless steel, plating, nichrome and battery cathodes.
+  wikipedia: Nickel
+- id: nickel-sulfate
+  name: Nickel sulfate
+  category: commodity
+  description: Battery-grade nickel salt used to make NMC cathode precursor.
+  wikipedia: Nickel(II)_sulfate
+- id: cobalt
+  name: Cobalt
+  category: commodity
+  description: Mostly a byproduct of copper (DRC) and nickel mining; used in battery cathodes and superalloys.
+  wikipedia: Cobalt
+- id: cobalt-sulfate
+  name: Cobalt sulfate
+  category: commodity
+  description: Battery-grade cobalt salt for NMC cathode precursor.
+  wikipedia: Cobalt(II)_sulfate
+- id: manganese-sulfate
+  name: Manganese sulfate
+  category: commodity
+  description: Battery-grade manganese salt for NMC cathode precursor.
+  wikipedia: Manganese(II)_sulfate
+- id: lithium-brine
+  name: Lithium brine
+  category: raw
+  description: Salty groundwater under salt flats in Chile, Argentina and Bolivia that contains lithium.
+  wikipedia: Lithium
+- id: spodumene
+  name: Spodumene
+  aliases: [hard-rock lithium]
+  category: raw
+  description: Lithium-bearing hard-rock mineral, mined mostly in Australia.
+  wikipedia: Spodumene
+- id: lithium-carbonate
+  name: Lithium carbonate
+  category: commodity
+  description: Lithium chemical made mainly from brine; for LFP cathodes and LiPF6.
+  wikipedia: Lithium_carbonate
+- id: lithium-hydroxide
+  name: Lithium hydroxide
+  category: commodity
+  description: Lithium chemical preferred for high-nickel cathodes; also used for lithium grease.
+  wikipedia: Lithium_hydroxide
+- id: nichrome
+  name: Nichrome
+  aliases: [nickel-chromium alloy, resistance wire]
+  category: intermediate
+  description: About 80% nickel, 20% chromium; the resistance wire inside most heating elements.
+  wikipedia: Nichrome
+- id: gallium
+  name: Gallium
+  category: commodity
+  description: Byproduct of alumina refining (from bauxite); base metal of the LED chip.
+  wikipedia: Gallium
+- id: rare-earth-ore
+  name: Rare earth ore
+  aliases: [bastnäsite, monazite, ionic clays]
+  category: raw
+  description: Ores containing the 17 rare earth elements; China dominates mining and separation.
+  wikipedia: Rare-earth_element
+- id: rare-earth-oxides
+  name: Separated rare earth oxides
+  aliases: [yttrium oxide, cerium oxide]
+  category: commodity
+  description: Individual rare earth oxides (yttrium, cerium, neodymium …) after solvent extraction.
+  wikipedia: Rare-earth_element
+- id: platinum-group-metals
+  name: Platinum group metals
+  aliases: [platinum, palladium, PGMs]
+  category: commodity
+  description: Platinum, palladium and relatives; catalysts. Mined mainly in South Africa and Russia, often with nickel.
+  wikipedia: Platinum_group
+- id: iron-sulfate
+  name: Ferrous sulfate
+  aliases: [copperas]
+  category: intermediate
+  description: Byproduct of titanium dioxide and steel pickling; used for water treatment and iron oxide pigments.
+  wikipedia: Iron(II)_sulfate

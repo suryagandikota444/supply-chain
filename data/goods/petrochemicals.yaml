@@ -1,0 +1,235 @@
+# Base petrochemicals, monomers and polymers.
+- id: ethylene
+  name: Ethylene
+  aliases: [ethene]
+  category: commodity
+  description: The highest-volume organic chemical; building block of polyethylene, PVC, PET and polystyrene.
+  wikipedia: Ethylene
+- id: propylene
+  name: Propylene
+  aliases: [propene]
+  category: commodity
+  description: Cracker and refinery co-product; building block of polypropylene, acetone and phenol.
+  wikipedia: Propylene
+- id: butadiene
+  name: Butadiene
+  aliases: [1,3-butadiene]
+  category: commodity
+  description: C4 co-product of steam cracking; the main monomer of synthetic rubber.
+  wikipedia: 1,3-Butadiene
+- id: benzene
+  name: Benzene
+  category: commodity
+  description: Aromatic hydrocarbon from reformate and pyrolysis gasoline; feedstock for styrene, phenol and nylon.
+  wikipedia: Benzene
+- id: p-xylene
+  name: Para-xylene
+  aliases: [p-xylene, PX]
+  category: commodity
+  description: Aromatic separated from reformate; oxidised to terephthalic acid for polyester.
+  wikipedia: P-Xylene
+- id: isobutylene
+  name: Isobutylene
+  aliases: [isobutene]
+  category: commodity
+  description: C4 hydrocarbon from cracking; monomer of butyl rubber.
+  wikipedia: Isobutylene
+- id: pyrolysis-gasoline
+  name: Pyrolysis gasoline
+  aliases: [pygas]
+  category: intermediate
+  description: Aromatics-rich liquid co-product of steam cracking; a source of benzene.
+  wikipedia: Pyrolysis_gasoline
+- id: styrene
+  name: Styrene
+  category: commodity
+  description: Monomer made from benzene and ethylene; used for polystyrene and SBR rubber.
+  wikipedia: Styrene
+- id: phenol
+  name: Phenol
+  category: commodity
+  description: Made with acetone in the cumene process; used for bisphenol A and resins.
+  wikipedia: Phenol
+- id: acetone
+  name: Acetone
+  category: commodity
+  description: Solvent and co-product of phenol production; feedstock for bisphenol A.
+  wikipedia: Acetone
+- id: bisphenol-a
+  name: Bisphenol A
+  aliases: [BPA]
+  category: commodity
+  description: Made from phenol and acetone; monomer of polycarbonate and epoxy resins.
+  wikipedia: Bisphenol_A
+- id: ethylene-oxide
+  name: Ethylene oxide
+  category: intermediate
+  description: Oxidised ethylene; precursor of ethylene glycol, surfactants and battery carbonate solvents.
+  wikipedia: Ethylene_oxide
+- id: ethylene-glycol
+  name: Monoethylene glycol
+  aliases: [MEG, ethylene glycol]
+  category: commodity
+  description: Made from ethylene oxide; half of the recipe for PET polyester.
+  wikipedia: Ethylene_glycol
+- id: terephthalic-acid
+  name: Purified terephthalic acid
+  aliases: [PTA]
+  category: commodity
+  description: Made by oxidising para-xylene; the other half of PET polyester.
+  wikipedia: Terephthalic_acid
+- id: vinyl-chloride
+  name: Vinyl chloride monomer
+  aliases: [VCM]
+  category: intermediate
+  description: Made from ethylene and chlorine; polymerised into PVC.
+  wikipedia: Vinyl_chloride
+- id: vinyl-acetate
+  name: Vinyl acetate monomer
+  aliases: [VAM]
+  category: commodity
+  description: Made from ethylene and acetic acid; polymerised into PVA wood glue and paints.
+  wikipedia: Vinyl_acetate
+- id: acetic-acid
+  name: Acetic acid
+  category: commodity
+  description: Made mostly by carbonylating methanol with carbon monoxide; used for vinyl acetate and PTA.
+  wikipedia: Acetic_acid
+- id: phosgene
+  name: Phosgene
+  category: intermediate
+  description: Highly toxic intermediate made from carbon monoxide and chlorine; used on-site for polycarbonate and polyurethane.
+  wikipedia: Phosgene
+- id: epichlorohydrin
+  name: Epichlorohydrin
+  category: intermediate
+  description: Chlorinated intermediate (increasingly made from glycerin); combined with bisphenol A for epoxy resins.
+  wikipedia: Epichlorohydrin
+- id: polyethylene
+  name: Polyethylene
+  aliases: [PE, HDPE, LDPE, LLDPE]
+  category: commodity
+  description: The world's most common plastic; bags, films, bottles and battery separators.
+  wikipedia: Polyethylene
+- id: polypropylene
+  name: Polypropylene
+  aliases: [PP]
+  category: commodity
+  description: Tough, heat-resistant plastic for appliance housings, packaging film and containers.
+  wikipedia: Polypropylene
+- id: pvc
+  name: Polyvinyl chloride
+  aliases: [PVC, vinyl]
+  category: commodity
+  description: Plastic made from vinyl chloride; cable insulation, pipes and, with plasticisers, flexible vinyl.
+  wikipedia: Polyvinyl_chloride
+- id: polystyrene
+  name: Polystyrene
+  aliases: [PS, EPS, styrofoam]
+  category: commodity
+  description: Rigid or foamed (EPS) plastic used for protective packaging.
+  wikipedia: Polystyrene
+- id: polycarbonate
+  name: Polycarbonate
+  aliases: [PC]
+  category: commodity
+  description: Clear, impact-resistant plastic made from bisphenol A; used for LED bulb diffusers.
+  wikipedia: Polycarbonate
+- id: pet
+  name: Polyethylene terephthalate
+  aliases: [PET, polyester resin]
+  category: commodity
+  description: Polyester polymer for fibres, bottles and films.
+  wikipedia: Polyethylene_terephthalate
+- id: polyester-fiber
+  name: Polyester fibre
+  aliases: [polyester]
+  category: commodity
+  description: PET melt-spun into fibre; used for sewing thread, labels and fabrics.
+  wikipedia: Polyester
+- id: epoxy-resin
+  name: Epoxy resin
+  category: commodity
+  description: Thermoset made from bisphenol A and epichlorohydrin; the binder in circuit boards, chip packages and can linings.
+  wikipedia: Epoxy
+- id: pva-glue
+  name: PVA wood glue
+  aliases: [polyvinyl acetate, white glue]
+  category: intermediate
+  description: Polyvinyl acetate emulsion adhesive used to glue pencil slats together.
+  wikipedia: Polyvinyl_acetate
+- id: sbr-rubber
+  name: Styrene-butadiene rubber
+  aliases: [SBR, synthetic rubber]
+  category: commodity
+  description: The most common synthetic rubber; tyres, erasers and the anode binder in lithium-ion cells.
+  wikipedia: Styrene-butadiene
+- id: butyl-rubber
+  name: Butyl rubber
+  aliases: [IIR]
+  category: commodity
+  description: Airtight synthetic rubber made from isobutylene and a little isoprene; used for inner tubes.
+  wikipedia: Butyl_rubber
+- id: nylon
+  name: Nylon
+  aliases: [polyamide, PA66, PA6]
+  category: commodity
+  description: Polyamide made from benzene- and butadiene-derived monomers; tyre casing fabric and tough plastic parts.
+  wikipedia: Nylon
+- id: polyurethane
+  name: Polyurethane
+  aliases: [PU, PU foam]
+  category: commodity
+  description: Foam and elastomer made from isocyanates and polyols; bicycle saddles and coatings.
+  wikipedia: Polyurethane
+- id: propylene-oxide
+  name: Propylene oxide
+  category: intermediate
+  description: Oxidised propylene; made into polyether polyols for polyurethane.
+  wikipedia: Propylene_oxide
+- id: isocyanates
+  name: Isocyanates (MDI/TDI)
+  aliases: [MDI, TDI]
+  category: intermediate
+  description: Reactive monomers made from aromatics (via nitration and phosgene); half of every polyurethane.
+  wikipedia: Methylene_diphenyl_diisocyanate
+- id: silicone
+  name: Silicone
+  aliases: [polysiloxane, silicone rubber]
+  category: commodity
+  description: Heat-resistant polymer made from silicon metal and methyl chloride; coffee-maker tubing, gaskets and LED encapsulant.
+  wikipedia: Silicone
+- id: carbon-black
+  name: Carbon black
+  category: commodity
+  description: Fine carbon powder made by partially burning heavy oil; reinforces tyres and makes batteries conductive.
+  wikipedia: Carbon_black
+- id: ptfe
+  name: PTFE
+  aliases: [Teflon, polytetrafluoroethylene]
+  category: commodity
+  description: Fluoropolymer made from fluorspar-derived chemicals; non-stick coatings and low-friction cable liners.
+  wikipedia: Polytetrafluoroethylene
+- id: pvdf
+  name: PVDF
+  aliases: [polyvinylidene fluoride]
+  category: commodity
+  description: Fluoropolymer used as the cathode binder in lithium-ion cells.
+  wikipedia: Polyvinylidene_fluoride
+- id: plasticizers
+  name: Plasticisers
+  aliases: [phthalates, DINP]
+  category: commodity
+  description: Oily esters mixed into PVC to make it flexible (cords, plastisol ink, synthetic leather).
+  wikipedia: Plasticizer
+- id: solvents
+  name: Industrial solvents
+  aliases: [butyl acetate, ethyl acetate, toluene]
+  category: commodity
+  description: Volatile organic liquids (esters, alcohols, aromatics) that carry lacquers, inks and coatings.
+  wikipedia: Solvent
+- id: hexane
+  name: Hexane
+  category: commodity
+  description: Light petroleum solvent used to extract oil from soybeans and other oilseeds.
+  wikipedia: Hexane

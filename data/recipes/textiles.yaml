@@ -1,0 +1,64 @@
+# Ginning, spinning, knitting and wet processing.
+- id: cotton-ginning
+  name: Cotton ginning
+  inputs:
+    material: [cotton-seed-cotton]
+    energy: [electricity]
+    packaging: [steel-wire]
+  outputs:
+    primary: [cotton-lint]
+    co-product: [cottonseed]
+    waste: [gin-trash]
+  confidence: high
+  sources: [wp:Cotton_gin, wp:Cotton]
+  notes: Bales are strapped with steel wire. Roughly 35% lint and 55% seed by weight.
+- id: cottonseed-crushing
+  name: Cottonseed delinting and crushing
+  inputs:
+    material: [cottonseed]
+    consumable: [hexane]
+    energy: [electricity]
+  outputs:
+    primary: [cottonseed-oil]
+    co-product: [cottonseed-meal, cotton-linters]
+  confidence: high
+  sources: [wp:Cottonseed, wp:Cotton_linters]
+- id: cotton-spinning
+  name: Cotton spinning (carding, combing, ring spinning)
+  inputs:
+    material: [cotton-lint]
+    energy: [electricity]
+  outputs:
+    primary: [cotton-yarn]
+    co-product: [comber-noil]
+  confidence: high
+  sources: [wp:Spinning_(textiles), wp:Combing]
+- id: knitting
+  name: Circular knitting
+  inputs:
+    material: [cotton-yarn]
+    energy: [electricity]
+    consumable: [lubricating-base-oil]
+  outputs:
+    primary: [greige-fabric]
+  confidence: high
+  sources: [wp:Jersey_(fabric), wp:Knitting]
+- id: textile-wet-processing
+  name: Scouring, bleaching, reactive dyeing and finishing
+  inputs:
+    material: [greige-fabric, water, sodium-hydroxide, hydrogen-peroxide, reactive-dyes, salt, soda-ash, textile-auxiliaries]
+    energy: [process-heat]
+  outputs:
+    primary: [dyed-fabric]
+    waste: [textile-effluent]
+  confidence: high
+  sources: [wp:Reactive_dye, wp:Dyeing, wp:Textile_industry]
+  notes: Reactive dyeing uses large amounts of salt (to push dye onto fibre) and soda ash (to fix it).
+- id: plastisol-ink-making
+  name: Plastisol ink compounding
+  inputs:
+    material: [pvc, plasticizers, titanium-dioxide, organic-pigments]
+  outputs:
+    primary: [plastisol-ink]
+  confidence: high
+  sources: [wp:Plastisol]

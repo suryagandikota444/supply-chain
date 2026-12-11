@@ -1,0 +1,71 @@
+# Byproducts and wastes that don't belong to one domain.
+- id: filter-cake
+  name: Sugar mill filter cake
+  aliases: [press mud]
+  domains: [food]
+  category: intermediate
+  description: Mud of lime and impurities filtered from cane juice; returned to cane fields as fertiliser.
+  wikipedia: Sugarcane
+- id: soybean-hulls
+  name: Soybean hulls
+  domains: [food]
+  category: commodity
+  description: Seed coats removed before crushing; a fibrous cattle feed.
+  wikipedia: Soybean_meal
+- id: soapstock
+  name: Soapstock
+  domains: [food]
+  category: intermediate
+  description: Free fatty acids neutralised with caustic soda during oil refining; sold for feed fat and biodiesel.
+  wikipedia: Vegetable_oil_refining
+- id: formic-acid
+  name: Formic acid
+  domains: [chemicals]
+  category: commodity
+  description: Simple acid made from methanol and carbon monoxide; coagulates rubber latex.
+  wikipedia: Formic_acid
+- id: silica-fume
+  name: Silica fume
+  aliases: [microsilica]
+  domains: [minerals]
+  category: commodity
+  description: Ultrafine silica dust collected from silicon furnaces; makes high-strength concrete.
+  wikipedia: Silica_fume
+- id: silicon-tetrachloride
+  name: Silicon tetrachloride
+  domains: [minerals]
+  category: intermediate
+  description: Byproduct of polysilicon production; recycled into trichlorosilane or used for fumed silica.
+  wikipedia: Silicon_tetrachloride
+- id: silicon-kerf
+  name: Silicon kerf loss
+  domains: [minerals]
+  category: intermediate
+  description: Silicon sawdust lost when slicing ingots into wafers — up to a third of the crystal.
+  wikipedia: Wafer_(electronics)
+- id: graphite-fines
+  name: Graphite fines
+  domains: [minerals]
+  category: commodity
+  description: Small graphite particles rejected during spheronisation; sold for refractories and lubricants.
+  wikipedia: Graphite
+- id: cullet
+  name: Cullet
+  aliases: [recycled glass]
+  domains: [minerals]
+  category: commodity
+  description: Crushed recycled glass; every tonne added saves raw materials and melting energy.
+  wikipedia: Glass_recycling
+- id: copper-etchant-waste
+  name: Spent copper etchant
+  domains: [electronics]
+  category: intermediate
+  description: Copper-laden etching solution from PCB plants, regenerated or sold for copper recovery.
+  wikipedia: Printed_circuit_board
+- id: electrode-scrap
+  name: Electrode and cell scrap
+  aliases: [black mass]
+  domains: [electronics]
+  category: commodity
+  description: Off-cut electrodes and rejected cells, shredded into "black mass" to recover nickel, cobalt and lithium.
+  wikipedia: Battery_recycling

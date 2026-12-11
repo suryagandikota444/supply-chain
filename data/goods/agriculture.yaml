@@ -1,0 +1,142 @@
+# Crops, livestock products and farm co-products.
+- id: wheat
+  name: Wheat
+  category: commodity
+  description: The most widely grown food grain; milled into flour. Part of each harvest is kept as next year's seed.
+  wikipedia: Wheat
+- id: straw
+  name: Straw
+  aliases: [wheat straw, barley straw]
+  category: commodity
+  description: Dry stalks left after grain harvest; animal bedding, feed and biomass.
+  wikipedia: Straw
+- id: barley
+  name: Barley
+  aliases: [malting barley]
+  category: commodity
+  description: Cereal grain; the best malting barley goes to brewing, the rest to animal feed.
+  wikipedia: Barley
+- id: hops
+  name: Hops
+  aliases: [hop cones, hop pellets]
+  category: commodity
+  description: Flowers of the hop vine, dried and pelleted; add bitterness and aroma to beer.
+  wikipedia: Hops
+- id: corn
+  name: Maize
+  aliases: [corn]
+  category: commodity
+  description: The highest-volume grain; animal feed, ethanol, starch and sweeteners.
+  wikipedia: Maize
+- id: distillers-grains
+  name: Distillers grains
+  aliases: [DDGS]
+  category: commodity
+  description: Protein-rich residue of grain ethanol plants, sold as cattle feed.
+  wikipedia: Distillers_grains
+- id: soybeans
+  name: Soybeans
+  category: commodity
+  description: Oilseed crushed into meal (feed) and oil (food); lecithin is a by-product of refining.
+  wikipedia: Soybean
+- id: rapeseed
+  name: Rapeseed
+  aliases: [canola]
+  category: commodity
+  description: Oilseed crushed for cooking oil and meal; its oil is also vulcanised into factice for erasers.
+  wikipedia: Rapeseed
+- id: cocoa-beans
+  name: Cocoa beans
+  aliases: [cacao beans]
+  category: commodity
+  description: Seeds of the cacao tree, fermented and sun-dried on farms mainly in Côte d'Ivoire and Ghana.
+  wikipedia: Cocoa_bean
+- id: cocoa-pod-husks
+  name: Cocoa pod husks
+  category: intermediate
+  description: The fleshy pods discarded on cocoa farms; left to rot as mulch or used for potash and feed.
+  wikipedia: Cocoa_bean
+- id: sugarcane
+  name: Sugarcane
+  category: commodity
+  description: Tropical grass whose stalks are crushed for juice; source of about 80% of the world's sugar.
+  wikipedia: Sugarcane
+- id: sugar-beet
+  name: Sugar beet
+  category: commodity
+  description: Temperate root crop; source of about 20% of the world's sugar.
+  wikipedia: Sugar_beet
+- id: raw-milk
+  name: Raw milk
+  aliases: [cow's milk, milk]
+  category: commodity
+  description: Milk collected from dairy cows before processing.
+  wikipedia: Milk
+- id: cattle-feed
+  name: Cattle feed
+  aliases: [silage, compound feed, forage]
+  category: intermediate
+  description: Mix of forage (grass, hay, silage) and concentrates (grain, oilseed meals, brewing and milling co-products).
+  wikipedia: Fodder
+- id: manure
+  name: Manure
+  category: intermediate
+  description: Animal dung, spread back on fields as fertiliser or digested for biogas.
+  wikipedia: Manure
+- id: cattle
+  name: Cattle
+  aliases: [cull cows, calves, livestock]
+  category: commodity
+  description: Live animals; dairy herds supply beef cattle from culled cows and surplus calves.
+  wikipedia: Cattle
+- id: beef
+  name: Beef
+  category: commodity
+  description: Meat from slaughtered cattle.
+  wikipedia: Beef
+- id: animal-byproducts
+  name: Animal by-products
+  aliases: [offal, trimmings]
+  category: intermediate
+  description: Fat, bone and trimmings left after butchering; rendered into tallow and meal.
+  wikipedia: Rendering_(animal_products)
+- id: tallow
+  name: Tallow
+  aliases: [beef fat]
+  category: commodity
+  description: Rendered beef fat; a traditional soap base and biodiesel feedstock.
+  wikipedia: Tallow
+- id: meat-and-bone-meal
+  name: Meat and bone meal
+  category: commodity
+  description: Protein powder from rendering; pet food and fertiliser.
+  wikipedia: Meat_and_bone_meal
+- id: oil-palm-fruit
+  name: Oil palm fresh fruit bunches
+  aliases: [FFB, palm fruit]
+  category: commodity
+  description: Clusters of oil palm fruit, which must be milled within a day of harvest.
+  wikipedia: Elaeis_guineensis
+- id: coconuts
+  name: Coconuts
+  category: commodity
+  description: Fruit of the coconut palm; the dried meat (copra) is pressed for oil.
+  wikipedia: Coconut
+- id: cotton-seed-cotton
+  name: Seed cotton
+  aliases: [raw cotton]
+  category: commodity
+  description: Cotton as picked — fibre still attached to the seed.
+  wikipedia: Cotton
+- id: natural-rubber
+  name: Natural rubber
+  aliases: [latex, NR]
+  category: commodity
+  description: Latex tapped from Hevea trees (mainly in Thailand, Indonesia, Vietnam), coagulated into sheets or blocks.
+  wikipedia: Natural_rubber
+- id: crop-seeds
+  name: Crop seeds
+  aliases: [seed]
+  category: commodity
+  description: Commercial seed for planting; for grains, it is part of the previous harvest.
+  wikipedia: Seed

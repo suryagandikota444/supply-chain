@@ -1,0 +1,236 @@
+# Food processing: milling, malting, sugar, cocoa, dairy and oilseeds.
+- id: flour-milling
+  name: Wheat flour milling
+  inputs:
+    material: [wheat, water]
+    energy: [electricity]
+  outputs:
+    primary: [flour]
+    co-product: [wheat-bran, wheat-germ]
+  confidence: high
+  sources: [wp:Flour, wp:Bran, wp:Gristmill]
+  notes: Roughly 72–78% of the grain becomes white flour; the rest is bran, germ and middlings.
+- id: malting
+  name: Malting (steeping, germination, kilning)
+  inputs:
+    material: [barley, water]
+    energy: [natural-gas, electricity]
+  outputs:
+    primary: [malt]
+    co-product: [malt-sprouts]
+  confidence: high
+  sources: [wp:Malting, wp:Malt]
+- id: yeast-propagation
+  name: Baker's yeast propagation
+  inputs:
+    material: [molasses, ammonia, phosphoric-acid, water]
+    energy: [electricity]
+  outputs:
+    primary: [bakers-yeast]
+  confidence: high
+  sources: [wp:Baker's_yeast]
+  notes: Yeast factories feed molasses (a sugar-refining co-product) plus ammonia and phosphate to aerated fermenters.
+- id: brewers-yeast-propagation
+  name: Brewery yeast propagation
+  inputs:
+    material: [wort, oxygen]
+  outputs:
+    primary: [brewers-yeast]
+  confidence: medium
+  sources: [wp:Brewer's_yeast]
+- id: mashing-and-boiling
+  name: Mashing, lautering and wort boiling
+  inputs:
+    material: [malt, water, hops]
+    energy: [process-heat]
+  outputs:
+    primary: [wort]
+    co-product: [spent-grain]
+    waste: [trub]
+  confidence: high
+  sources: [wp:Brewing, wp:Wort, wp:Brewer's_spent_grain]
+- id: fermentation-and-conditioning
+  name: Fermentation, conditioning and filtration
+  inputs:
+    material: [wort, brewers-yeast, carbon-dioxide]
+    energy: [electricity]
+  outputs:
+    primary: [beer-bulk]
+    co-product: [spent-yeast]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Brewing, wp:Beer]
+  notes: Fermentation releases CO2; many breweries buy CO2 (often from ammonia plants) to carbonate and purge, and large ones recover their own.
+- id: sugarcane-milling
+  name: Sugarcane milling and raw sugar production
+  inputs:
+    material: [sugarcane, lime, water]
+    energy: [bagasse]
+  outputs:
+    primary: [raw-sugar]
+    co-product: [bagasse, molasses, electricity]
+    waste: [filter-cake]
+  confidence: high
+  sources: [wp:Sugarcane, wp:Bagasse, wp:Sugar]
+  notes: A loop — the mill burns its own bagasse for steam and power and often sells surplus electricity to the grid.
+- id: sugar-refining
+  name: Cane sugar refining
+  inputs:
+    material: [raw-sugar, lime, water]
+    energy: [process-heat]
+    consumable: [activated-carbon]
+  outputs:
+    primary: [sugar]
+    co-product: [molasses]
+  confidence: high
+  sources: [wp:Sugar, wp:Sugar_refinery]
+- id: beet-sugar-production
+  name: Beet sugar production
+  inputs:
+    material: [sugar-beet, lime, water]
+    energy: [process-heat]
+  outputs:
+    primary: [sugar]
+    co-product: [beet-pulp, molasses]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Sugar_beet, wp:Beet_pulp]
+  notes: Alternative route to refined sugar. Beet factories burn their own limestone to make the lime and CO2 they need for juice purification.
+- id: cocoa-roasting-winnowing
+  name: Cocoa roasting and winnowing
+  inputs:
+    material: [cocoa-beans]
+    energy: [process-heat]
+  outputs:
+    primary: [cocoa-nibs]
+    co-product: [cocoa-shells]
+  confidence: high
+  sources: [wp:Cocoa_bean, wp:Chocolate]
+- id: cocoa-grinding
+  name: Cocoa nib grinding
+  inputs:
+    material: [cocoa-nibs]
+    energy: [electricity]
+  outputs:
+    primary: [cocoa-liquor]
+  confidence: high
+  sources: [wp:Chocolate_liquor]
+- id: cocoa-pressing
+  name: Cocoa liquor pressing
+  inputs:
+    material: [cocoa-liquor]
+    energy: [electricity]
+  outputs:
+    primary: [cocoa-butter]
+    co-product: [cocoa-powder]
+  confidence: high
+  sources: [wp:Cocoa_butter, wp:Cocoa_solids]
+  notes: The textbook co-product split — pressing liquor always yields both butter and press cake (cocoa powder).
+- id: milk-drying
+  name: Milk evaporation and spray drying
+  inputs:
+    material: [raw-milk]
+    energy: [process-heat, electricity]
+  outputs:
+    primary: [milk-powder]
+  confidence: high
+  sources: [wp:Powdered_milk]
+- id: soybean-crushing
+  name: Soybean crushing and solvent extraction
+  inputs:
+    material: [soybeans]
+    consumable: [hexane]
+    energy: [process-heat]
+  outputs:
+    primary: [soybean-meal]
+    co-product: [crude-soybean-oil]
+    byproduct: [soybean-hulls]
+  confidence: high
+  sources: [wp:Soybean_meal, wp:Soybean_oil]
+  notes: About 80% meal and 18% oil by weight — meal drives the economics.
+- id: soybean-oil-degumming-refining
+  name: Soybean oil degumming and refining
+  inputs:
+    material: [crude-soybean-oil, water, phosphoric-acid, sodium-hydroxide]
+    consumable: [bentonite]
+    energy: [process-heat]
+  outputs:
+    primary: [vegetable-oil]
+    co-product: [soy-lecithin]
+    byproduct: [soapstock]
+  confidence: high
+  sources: [wp:Lecithin, wp:Vegetable_oil_refining]
+- id: rapeseed-crushing
+  name: Rapeseed crushing
+  inputs:
+    material: [rapeseed]
+    consumable: [hexane]
+    energy: [process-heat]
+  outputs:
+    primary: [rapeseed-oil]
+    co-product: [rapeseed-meal]
+  confidence: high
+  sources: [wp:Rapeseed_oil]
+- id: rapeseed-oil-refining
+  name: Rapeseed oil refining
+  inputs:
+    material: [rapeseed-oil, phosphoric-acid, sodium-hydroxide]
+    consumable: [bentonite]
+  outputs:
+    primary: [vegetable-oil]
+    byproduct: [soapstock]
+  confidence: high
+  sources: [wp:Rapeseed_oil, wp:Vegetable_oil_refining]
+- id: palm-oil-milling
+  name: Palm oil milling
+  inputs:
+    material: [oil-palm-fruit, water]
+    energy: [process-heat]
+  outputs:
+    primary: [crude-palm-oil]
+    co-product: [palm-kernels, empty-fruit-bunches]
+    waste: [palm-oil-mill-effluent]
+  confidence: high
+  sources: [wp:Palm_oil, wp:Palm_oil_mill_effluent]
+  notes: Mills burn fruit fibre and shells in their own boilers.
+- id: palm-kernel-crushing
+  name: Palm kernel crushing
+  inputs:
+    material: [palm-kernels]
+    energy: [electricity]
+  outputs:
+    primary: [palm-kernel-oil]
+    co-product: [palm-kernel-meal]
+  confidence: high
+  sources: [wp:Palm_kernel_oil]
+- id: palm-oil-refining
+  name: Palm oil physical refining
+  inputs:
+    material: [crude-palm-oil, phosphoric-acid]
+    consumable: [bentonite]
+    energy: [process-heat]
+  outputs:
+    primary: [refined-palm-oil]
+    co-product: [palm-fatty-acid-distillate]
+  confidence: high
+  sources: [wp:Palm_oil, wp:Palm_fatty_acid_distillate]
+- id: copra-drying
+  name: Copra drying
+  inputs:
+    material: [coconuts]
+    energy: [sunlight]
+  outputs:
+    primary: [copra]
+    co-product: [coconut-husks]
+  confidence: high
+  sources: [wp:Copra]
+- id: copra-pressing
+  name: Coconut oil expelling
+  inputs:
+    material: [copra]
+    energy: [electricity]
+  outputs:
+    primary: [coconut-oil]
+    co-product: [copra-meal]
+  confidence: high
+  sources: [wp:Coconut_oil]

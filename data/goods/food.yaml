@@ -1,0 +1,232 @@
+# Food ingredients and food-processing co-products.
+- id: flour
+  name: Wheat flour
+  aliases: [flour]
+  category: commodity
+  description: Endosperm of wheat ground fine; about 75% of the grain by weight.
+  wikipedia: Flour
+- id: wheat-bran
+  name: Wheat bran
+  aliases: [bran, wheat middlings]
+  category: commodity
+  description: Outer layers of the wheat kernel removed in milling; mostly sold as animal feed.
+  wikipedia: Bran
+- id: wheat-germ
+  name: Wheat germ
+  category: commodity
+  description: The embryo of the wheat kernel, separated in milling; sold as food and for oil.
+  wikipedia: Wheat_germ_oil
+- id: malt
+  name: Malt
+  aliases: [malted barley]
+  category: commodity
+  description: Barley steeped, sprouted and kilned so its enzymes can turn starch into sugar.
+  wikipedia: Malt
+- id: malt-sprouts
+  name: Malt sprouts
+  aliases: [malt rootlets, malt culms]
+  category: commodity
+  description: Dried rootlets removed after kilning; sold as animal feed.
+  wikipedia: Malting
+- id: brewers-yeast
+  name: Brewer's yeast
+  aliases: [Saccharomyces cerevisiae]
+  category: intermediate
+  description: Yeast culture propagated by the brewery and re-pitched across batches.
+  wikipedia: Brewer's_yeast
+- id: bakers-yeast
+  name: Baker's yeast
+  aliases: [yeast]
+  category: commodity
+  description: Yeast grown industrially on sugar-beet or cane molasses with added nitrogen and phosphate.
+  wikipedia: Baker's_yeast
+- id: wort
+  name: Wort
+  category: intermediate
+  description: Sugary liquid made by mashing malt in hot water and boiling it with hops.
+  wikipedia: Wort
+- id: spent-grain
+  name: Brewer's spent grain
+  aliases: [BSG, draff]
+  category: commodity
+  description: Wet husks and protein left after mashing; about 85% of brewing by-products, sold as cattle feed.
+  wikipedia: Brewer's_spent_grain
+- id: spent-yeast
+  name: Spent brewer's yeast
+  category: commodity
+  description: Surplus yeast removed after fermentation; made into yeast extract spreads and feed.
+  wikipedia: Yeast_extract
+- id: trub
+  name: Trub
+  aliases: [hot break, hop residue]
+  category: intermediate
+  description: Sludge of proteins and hop solids left after boiling wort.
+  wikipedia: Trub_(brewing)
+- id: raw-sugar
+  name: Raw sugar
+  aliases: [raw cane sugar]
+  category: commodity
+  description: Brown crystalline sugar produced at cane mills and traded to refineries.
+  wikipedia: Sugar
+- id: sugar
+  name: Refined sugar
+  aliases: [sugar, sucrose, white sugar]
+  category: commodity
+  description: Pure white sucrose from cane or beet.
+  wikipedia: Sugar
+- id: bagasse
+  name: Bagasse
+  category: commodity
+  description: Fibrous residue of crushed cane; burned to power the sugar mill, with surplus electricity often exported.
+  wikipedia: Bagasse
+- id: molasses
+  name: Molasses
+  category: commodity
+  description: Dark syrup left after sugar crystallisation; feeds yeast factories, ethanol distilleries and cattle.
+  wikipedia: Molasses
+- id: beet-pulp
+  name: Beet pulp
+  category: commodity
+  description: Fibre left after sugar is extracted from beet slices; dried into animal feed.
+  wikipedia: Beet_pulp
+- id: cocoa-nibs
+  name: Cocoa nibs
+  category: intermediate
+  description: Roasted, shelled cocoa bean pieces.
+  wikipedia: Cocoa_bean
+- id: cocoa-shells
+  name: Cocoa shells
+  aliases: [cocoa husks]
+  category: commodity
+  description: Shells removed during winnowing; used as garden mulch, fuel and fibre.
+  wikipedia: Cocoa_bean
+- id: cocoa-liquor
+  name: Cocoa liquor
+  aliases: [cocoa mass, chocolate liquor]
+  category: commodity
+  description: Nibs ground into a paste; the base of all chocolate.
+  wikipedia: Chocolate_liquor
+- id: cocoa-butter
+  name: Cocoa butter
+  category: commodity
+  description: Fat pressed out of cocoa liquor; gives chocolate its melt.
+  wikipedia: Cocoa_butter
+- id: cocoa-powder
+  name: Cocoa powder
+  aliases: [cocoa press cake]
+  category: commodity
+  description: Solids left after pressing out cocoa butter, milled into powder.
+  wikipedia: Cocoa_solids
+- id: milk-powder
+  name: Whole milk powder
+  aliases: [dried milk]
+  category: commodity
+  description: Milk evaporated and spray-dried; stores well and is used in milk chocolate.
+  wikipedia: Powdered_milk
+- id: soybean-meal
+  name: Soybean meal
+  category: commodity
+  description: High-protein flakes left after oil extraction; the world's main animal-feed protein.
+  wikipedia: Soybean_meal
+- id: crude-soybean-oil
+  name: Crude soybean oil
+  category: intermediate
+  description: Oil extracted from soybean flakes with hexane, before refining.
+  wikipedia: Soybean_oil
+- id: soy-lecithin
+  name: Soy lecithin
+  aliases: [lecithin, E322]
+  category: commodity
+  description: Gums removed when crude soybean oil is degummed; emulsifier that makes chocolate flow.
+  wikipedia: Lecithin
+- id: vegetable-oil
+  name: Refined vegetable oil
+  aliases: [soybean oil, rapeseed oil, canola oil, cooking oil]
+  category: commodity
+  description: Refined, bleached and deodorised seed oil used in baking and cooking.
+  wikipedia: Vegetable_oil
+- id: rapeseed-oil
+  name: Crude rapeseed oil
+  category: commodity
+  description: Oil pressed from rapeseed, refined for food or processed into factice and biodiesel.
+  wikipedia: Rapeseed_oil
+- id: rapeseed-meal
+  name: Rapeseed meal
+  aliases: [canola meal]
+  category: commodity
+  description: Protein meal left after crushing rapeseed; animal feed.
+  wikipedia: Rapeseed
+- id: crude-palm-oil
+  name: Crude palm oil
+  aliases: [CPO]
+  category: commodity
+  description: Oil pressed from the fruit flesh of the oil palm; the most-produced vegetable oil.
+  wikipedia: Palm_oil
+- id: palm-kernels
+  name: Palm kernels
+  category: intermediate
+  description: Seeds inside the oil palm fruit, cracked out at the mill and crushed separately.
+  wikipedia: Palm_kernel_oil
+- id: palm-kernel-oil
+  name: Palm kernel oil
+  aliases: [PKO]
+  category: commodity
+  description: Lauric oil from palm kernels; a lathering soap oil and surfactant feedstock.
+  wikipedia: Palm_kernel_oil
+- id: palm-kernel-meal
+  name: Palm kernel meal
+  aliases: [palm kernel expeller]
+  category: commodity
+  description: Press cake left after kernel crushing; animal feed.
+  wikipedia: Palm_kernel_oil
+- id: empty-fruit-bunches
+  name: Empty fruit bunches
+  aliases: [EFB]
+  category: intermediate
+  description: Stalks left after fruit is stripped; mulched back onto plantations or burned for energy.
+  wikipedia: Palm_oil
+- id: palm-oil-mill-effluent
+  name: Palm oil mill effluent
+  aliases: [POME]
+  category: intermediate
+  description: Oily wastewater from palm mills; a large methane source unless captured as biogas.
+  wikipedia: Palm_oil_mill_effluent
+- id: refined-palm-oil
+  name: Refined palm oil
+  aliases: [RBD palm oil]
+  category: commodity
+  description: Refined, bleached and deodorised palm oil; used in food and soap.
+  wikipedia: Palm_oil
+- id: palm-fatty-acid-distillate
+  name: Palm fatty acid distillate
+  aliases: [PFAD]
+  category: commodity
+  description: Free fatty acids stripped off in palm oil refining; used for soap noodles, feed and biofuel.
+  wikipedia: Palm_fatty_acid_distillate
+- id: copra
+  name: Copra
+  category: commodity
+  description: Dried coconut meat, the raw material for coconut oil.
+  wikipedia: Copra
+- id: coconut-oil
+  name: Coconut oil
+  category: commodity
+  description: Lauric oil pressed from copra; gives soap its fast, big lather.
+  wikipedia: Coconut_oil
+- id: copra-meal
+  name: Copra meal
+  category: commodity
+  description: Press cake left after coconut oil extraction; animal feed.
+  wikipedia: Copra
+- id: coconut-husks
+  name: Coconut husks and shells
+  aliases: [coir]
+  category: commodity
+  description: Fibrous husks become coir mats and rope; shells become activated carbon.
+  wikipedia: Coir
+- id: beer-bulk
+  name: Bright beer
+  aliases: [finished beer]
+  category: intermediate
+  description: Fermented, conditioned and filtered beer, ready to package.
+  wikipedia: Beer

@@ -1,0 +1,72 @@
+# Fibre, yarn and fabric.
+- id: cotton-lint
+  name: Cotton lint
+  aliases: [cotton fibre, cotton bale]
+  category: commodity
+  description: Ginned cotton fibre pressed into bales; the traded cotton commodity.
+  wikipedia: Cotton
+- id: cottonseed
+  name: Cottonseed
+  category: commodity
+  description: Seed separated at the gin; crushed for oil and meal, or fed whole to dairy cattle.
+  wikipedia: Cottonseed
+- id: gin-trash
+  name: Gin trash
+  aliases: [gin waste]
+  category: intermediate
+  description: Leaves, stems and dirt removed at the cotton gin; composted or used as feed.
+  wikipedia: Cotton_gin
+- id: cotton-linters
+  name: Cotton linters
+  category: commodity
+  description: Short fuzz fibres stripped from cottonseed; nearly pure cellulose for nitrocellulose, paper money and CMC.
+  wikipedia: Cotton_linters
+- id: cottonseed-oil
+  name: Cottonseed oil
+  category: commodity
+  description: Edible oil pressed from cottonseed.
+  wikipedia: Cottonseed_oil
+- id: cottonseed-meal
+  name: Cottonseed meal
+  category: commodity
+  description: Protein meal left after oil extraction; cattle feed.
+  wikipedia: Cottonseed
+- id: cotton-yarn
+  name: Cotton yarn
+  aliases: [combed cotton yarn, ring-spun yarn]
+  category: intermediate
+  description: Cotton fibres carded, combed and twisted into continuous thread.
+  wikipedia: Yarn
+- id: comber-noil
+  name: Comber noil
+  aliases: [spinning waste]
+  category: commodity
+  description: Short fibres combed out during spinning; sold for cheaper yarns, cotton wool and nonwovens.
+  wikipedia: Combing
+- id: greige-fabric
+  name: Greige knit fabric
+  aliases: [grey fabric, single jersey]
+  category: intermediate
+  description: Knitted cotton jersey straight off the machine, before scouring and dyeing.
+  wikipedia: Jersey_(fabric)
+- id: dyed-fabric
+  name: Dyed and finished cotton fabric
+  category: intermediate
+  description: Jersey fabric that has been scoured, bleached, dyed and softened.
+  wikipedia: Dyeing
+- id: textile-effluent
+  name: Textile dyeing effluent
+  category: intermediate
+  description: Wastewater heavy with salt, alkali and unfixed dye, treated before discharge.
+  wikipedia: Textile_industry
+- id: fabric-scraps
+  name: Fabric cutting scraps
+  aliases: [cut waste]
+  category: commodity
+  description: Offcuts from cutting garment panels (often 15–20% of fabric); recycled into fibre or rags.
+  wikipedia: Textile_recycling
+- id: plastisol-ink
+  name: Plastisol screen-printing ink
+  category: intermediate
+  description: PVC particles in plasticiser with pigment; cures with heat into a print on the shirt.
+  wikipedia: Plastisol

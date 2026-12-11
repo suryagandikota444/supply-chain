@@ -1,0 +1,289 @@
+# Inorganic and basic chemicals, industrial gases, fertilisers.
+- id: water
+  name: Water
+  aliases: [fresh water, process water]
+  category: raw
+  description: Fresh water from rivers, lakes and aquifers. Used in nearly every process, from irrigation to cooling.
+  wikipedia: Water_resources
+- id: air
+  name: Air
+  aliases: [atmosphere]
+  category: raw
+  description: The atmosphere; separated into oxygen, nitrogen and argon, and the nitrogen source for all synthetic fertiliser.
+  wikipedia: Atmosphere_of_Earth
+- id: oxygen
+  name: Oxygen
+  category: commodity
+  description: Industrial gas from air separation; used in steelmaking and chemical oxidation.
+  wikipedia: Oxygen
+- id: nitrogen
+  name: Nitrogen
+  category: commodity
+  description: Industrial gas from air separation; inert blanketing and the N in ammonia.
+  wikipedia: Nitrogen
+- id: argon
+  name: Argon
+  category: commodity
+  description: Inert gas co-produced by air separation; used for welding and in light bulbs.
+  wikipedia: Argon
+- id: rock-salt
+  name: Rock salt and brine
+  aliases: [halite]
+  category: raw
+  description: Sodium chloride deposits mined or pumped as brine, or evaporated from seawater.
+  wikipedia: Halite
+- id: salt
+  name: Salt
+  aliases: [sodium chloride, NaCl]
+  category: commodity
+  description: Purified sodium chloride; food ingredient, dye-fixing aid and the feedstock for chlorine and caustic soda.
+  wikipedia: Salt
+- id: chlorine
+  name: Chlorine
+  category: commodity
+  description: Co-produced with caustic soda by electrolysing brine; used for PVC, bleaches and many chemicals.
+  wikipedia: Chlorine
+- id: sodium-hydroxide
+  name: Sodium hydroxide
+  aliases: [caustic soda, lye, NaOH]
+  category: commodity
+  description: Strong alkali co-produced with chlorine; used to make soap, alumina, paper pulp and to scour cotton.
+  wikipedia: Sodium_hydroxide
+- id: hydrochloric-acid
+  name: Hydrochloric acid
+  aliases: [HCl]
+  category: commodity
+  description: Acid made from hydrogen and chlorine or recovered as a byproduct of chlorination.
+  wikipedia: Hydrochloric_acid
+- id: sulfur
+  name: Sulfur
+  aliases: [sulphur]
+  category: commodity
+  description: Almost all of it is recovered from natural gas and oil refining; turned into sulfuric acid and used to vulcanise rubber.
+  wikipedia: Sulfur
+- id: sulfuric-acid
+  name: Sulfuric acid
+  aliases: [sulphuric acid, H2SO4]
+  category: commodity
+  description: The most-produced industrial chemical; used for fertiliser, ore leaching, battery materials and many reactions.
+  wikipedia: Sulfuric_acid
+- id: ammonia
+  name: Ammonia
+  aliases: [NH3]
+  category: commodity
+  description: Made from natural gas and air by the Haber–Bosch process; the base of nearly all nitrogen fertiliser.
+  wikipedia: Ammonia
+- id: nitric-acid
+  name: Nitric acid
+  category: commodity
+  description: Made by oxidising ammonia; used for fertiliser, explosives, nitrocellulose and isocyanates.
+  wikipedia: Nitric_acid
+- id: nitrous-oxide
+  name: Nitrous oxide
+  aliases: [N2O]
+  category: intermediate
+  description: Potent greenhouse gas emitted by adipic and nitric acid plants and by fertilised soils.
+  wikipedia: Nitrous_oxide
+- id: urea
+  name: Urea
+  category: commodity
+  description: The most common nitrogen fertiliser; made from ammonia and CO2.
+  wikipedia: Urea
+- id: ammonium-sulfate
+  name: Ammonium sulfate
+  category: commodity
+  description: Nitrogen-sulfur fertiliser; often a byproduct of coke ovens and nylon plants.
+  wikipedia: Ammonium_sulfate
+- id: nitrogen-fertilizer
+  name: Nitrogen fertiliser
+  aliases: [N fertilizer]
+  category: commodity
+  description: Urea, ammonium nitrate and similar products that supply crops with nitrogen.
+  wikipedia: Nitrogen_fertilizer
+- id: phosphate-rock
+  name: Phosphate rock
+  category: raw
+  description: Mined sedimentary rock rich in phosphorus; the only practical source of phosphate fertiliser.
+  wikipedia: Phosphorite
+- id: phosphoric-acid
+  name: Phosphoric acid
+  category: commodity
+  description: Made by dissolving phosphate rock in sulfuric acid; used for fertiliser, food acid and refining oils.
+  wikipedia: Phosphoric_acid
+- id: phosphogypsum
+  name: Phosphogypsum
+  category: intermediate
+  description: Gypsum byproduct of phosphoric acid production, mostly stacked as waste.
+  wikipedia: Phosphogypsum
+- id: phosphate-fertilizer
+  name: Phosphate fertiliser
+  aliases: [DAP, MAP]
+  category: commodity
+  description: Ammonium phosphates and superphosphates that supply crops with phosphorus.
+  wikipedia: Phosphate_fertilizer
+- id: potash-ore
+  name: Potash ore
+  aliases: [sylvinite]
+  category: raw
+  description: Underground potassium salt deposits (sylvite, carnallite).
+  wikipedia: Potash
+- id: potash-fertilizer
+  name: Potash fertiliser
+  aliases: [potassium chloride, MOP]
+  category: commodity
+  description: Potassium chloride refined from potash ore; supplies crops with potassium.
+  wikipedia: Potassium_chloride
+- id: pesticides
+  name: Pesticides
+  aliases: [herbicides, insecticides, fungicides]
+  category: commodity
+  description: Crop-protection chemicals, mostly synthesised from petrochemical intermediates.
+  wikipedia: Pesticide
+- id: trona
+  name: Trona ore
+  category: raw
+  description: Mineral mined mainly in Wyoming; the natural source of soda ash.
+  wikipedia: Trona
+- id: soda-ash
+  name: Soda ash
+  aliases: [sodium carbonate]
+  category: commodity
+  description: Key ingredient of glass; also used in detergents, dyeing and lithium processing.
+  wikipedia: Sodium_carbonate
+- id: limestone
+  name: Limestone
+  aliases: [calcium carbonate rock]
+  category: raw
+  description: Quarried sedimentary rock; flux in steelmaking, raw material for lime, cement and glass.
+  wikipedia: Limestone
+- id: lime
+  name: Lime
+  aliases: [quicklime, calcium oxide, slaked lime]
+  category: commodity
+  description: Calcium oxide made by burning limestone; used in steelmaking, sugar refining and water treatment.
+  wikipedia: Lime_(material)
+- id: calcium-carbonate
+  name: Ground calcium carbonate
+  aliases: [chalk, GCC, PCC]
+  category: commodity
+  description: Finely ground limestone used as a filler in paper, plastics, rubber and erasers.
+  wikipedia: Calcium_carbonate
+- id: fluorspar
+  name: Fluorspar
+  aliases: [fluorite]
+  category: raw
+  description: Calcium fluoride mineral; the source of nearly all fluorine chemicals.
+  wikipedia: Fluorite
+- id: hydrofluoric-acid
+  name: Hydrofluoric acid
+  aliases: [HF, hydrogen fluoride]
+  category: commodity
+  description: Made from fluorspar and sulfuric acid; used for fluoropolymers, aluminium fluoride, LiPF6 and chip etching.
+  wikipedia: Hydrofluoric_acid
+- id: gypsum
+  name: Gypsum
+  category: commodity
+  description: Calcium sulfate; byproduct of HF and flue-gas desulfurisation, used in plaster and cement.
+  wikipedia: Gypsum
+- id: hydrogen-peroxide
+  name: Hydrogen peroxide
+  category: commodity
+  description: Bleach made by the anthraquinone process from hydrogen; used for pulp and cotton bleaching.
+  wikipedia: Hydrogen_peroxide
+- id: chlorine-dioxide
+  name: Chlorine dioxide
+  category: intermediate
+  description: Bleaching agent made on-site at pulp mills from sodium chlorate.
+  wikipedia: Chlorine_dioxide
+- id: sodium-sulfide
+  name: Sodium sulfide
+  category: commodity
+  description: Together with sodium hydroxide forms the "white liquor" that dissolves lignin in kraft pulping.
+  wikipedia: Sodium_sulfide
+- id: ethanol
+  name: Ethanol
+  aliases: [ethyl alcohol]
+  category: commodity
+  description: Alcohol made by fermenting sugar or starch (or from ethylene); a solvent and fuel.
+  wikipedia: Ethanol
+- id: glycerin
+  name: Glycerin
+  aliases: [glycerol]
+  category: commodity
+  description: Co-product of soap and biodiesel making; used in cosmetics, food and to make epichlorohydrin.
+  wikipedia: Glycerol
+- id: nitrocellulose
+  name: Nitrocellulose
+  aliases: [cellulose nitrate]
+  category: commodity
+  description: Cellulose treated with nitric and sulfuric acids; the film-former in fast-drying lacquers.
+  wikipedia: Nitrocellulose
+- id: titanium-dioxide
+  name: Titanium dioxide
+  aliases: [TiO2, titanium white]
+  category: commodity
+  description: The dominant white pigment, in paints, plastics, paper and soap.
+  wikipedia: Titanium_dioxide
+- id: ilmenite
+  name: Ilmenite and rutile
+  aliases: [titanium ore]
+  category: raw
+  description: Titanium-bearing heavy mineral sands.
+  wikipedia: Ilmenite
+- id: iron-oxide-pigment
+  name: Iron oxide pigments
+  category: commodity
+  description: Synthetic red, yellow and black iron oxides used in paints, lacquers and ferrites.
+  wikipedia: Iron_oxide_pigment
+- id: organic-pigments
+  name: Organic pigments
+  aliases: [azo pigments, phthalocyanine]
+  category: commodity
+  description: Bright synthetic colourants made from aromatic intermediates; used in lacquers, inks and plastics.
+  wikipedia: Pigment
+- id: reactive-dyes
+  name: Reactive dyes
+  category: commodity
+  description: Dyes that bond chemically to cotton fibres; synthesised from benzene- and naphthalene-based intermediates.
+  wikipedia: Reactive_dye
+- id: fragrance
+  name: Fragrance compounds
+  aliases: [perfume, aroma chemicals]
+  category: commodity
+  description: Blends of natural essential oils and synthetic aroma chemicals, many from turpentine and petrochemicals.
+  wikipedia: Aroma_compound
+- id: vanillin
+  name: Vanillin
+  category: commodity
+  description: The flavour of vanilla; mostly synthesised from petrochemical guaiacol, some from paper-mill lignin.
+  wikipedia: Vanillin
+- id: textile-auxiliaries
+  name: Textile softeners and auxiliaries
+  aliases: [softener, wetting agent, surfactant]
+  category: commodity
+  description: Surfactants and silicone softeners used in textile wet processing and finishing.
+  wikipedia: Fabric_softener
+- id: chelating-agents
+  name: Chelating agents
+  aliases: [EDTA]
+  category: commodity
+  description: Chemicals such as EDTA that bind metal ions; stop soap going rancid and help dyeing.
+  wikipedia: Ethylenediaminetetraacetic_acid
+- id: food-additives
+  name: Food enzymes and improvers
+  aliases: [ascorbic acid, bread improver, enzymes]
+  category: commodity
+  description: Small-quantity ingredients like ascorbic acid and amylase enzymes, made mostly by fermentation.
+  wikipedia: Flour_treatment_agent
+- id: bentonite
+  name: Bentonite clay
+  aliases: [bleaching earth, fuller's earth]
+  category: raw
+  description: Absorbent clay; used to bleach edible oils and in drilling muds.
+  wikipedia: Bentonite
+- id: catalysts
+  name: Industrial catalysts
+  aliases: [platinum catalyst, nickel catalyst]
+  category: commodity
+  description: Metal-based catalysts (nickel, platinum, iron) used in refining, ammonia synthesis and fat hydrogenation.
+  wikipedia: Catalysis

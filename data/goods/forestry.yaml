@@ -1,0 +1,120 @@
+# Wood, pulp, paper and packaging board.
+- id: standing-timber
+  name: Standing timber
+  aliases: [forest, trees]
+  category: raw
+  description: Trees growing in managed or natural forest before harvest.
+  wikipedia: Timber
+- id: softwood-logs
+  name: Softwood logs
+  aliases: [pine logs, spruce logs, roundwood]
+  category: commodity
+  description: Harvested pine, spruce and fir logs; lumber, pulpwood and chips.
+  wikipedia: Softwood
+- id: cedar-logs
+  name: Incense cedar logs
+  aliases: [Calocedrus decurrens]
+  category: commodity
+  description: Logs of incense cedar from California and Oregon; soft, straight-grained wood that sharpens cleanly — the standard pencil wood.
+  wikipedia: Calocedrus_decurrens
+- id: lumber
+  name: Lumber
+  aliases: [sawn timber]
+  category: commodity
+  description: Logs sawn into boards and beams.
+  wikipedia: Lumber
+- id: sawdust
+  name: Sawdust and shavings
+  category: commodity
+  description: Fine wood residue of sawing and machining; pellets, particleboard and animal bedding.
+  wikipedia: Sawdust
+- id: wood-chips
+  name: Wood chips
+  category: commodity
+  description: Chipped logs and sawmill offcuts; the main feed of pulp mills.
+  wikipedia: Woodchips
+- id: bark
+  name: Bark
+  category: commodity
+  description: Stripped from logs before sawing; burned for energy or sold as mulch.
+  wikipedia: Bark_(botany)
+- id: kraft-pulp
+  name: Kraft pulp
+  aliases: [chemical pulp, unbleached pulp]
+  category: commodity
+  description: Wood fibres freed by cooking chips in sodium hydroxide and sodium sulfide; strong, brown pulp.
+  wikipedia: Kraft_process
+- id: bleached-pulp
+  name: Bleached kraft pulp
+  aliases: [market pulp, NBSK]
+  category: commodity
+  description: Kraft pulp bleached white; the fibre for printing paper and tissue.
+  wikipedia: Bleaching_of_wood_pulp
+- id: black-liquor
+  name: Black liquor
+  category: intermediate
+  description: Spent cooking liquor full of dissolved lignin; burned in the recovery boiler to make steam, power and regenerate chemicals.
+  wikipedia: Black_liquor
+- id: tall-oil
+  name: Tall oil
+  aliases: [crude tall oil]
+  category: commodity
+  description: Resin and fatty acids skimmed from pine black liquor; used for adhesives, inks and biofuels.
+  wikipedia: Tall_oil
+- id: turpentine
+  name: Turpentine
+  aliases: [sulfate turpentine]
+  category: commodity
+  description: Volatile pine oil condensed from kraft digesters; a feedstock for fragrance chemicals.
+  wikipedia: Turpentine
+- id: starch
+  name: Starch
+  aliases: [corn starch]
+  category: commodity
+  description: Carbohydrate extracted from maize by wet milling; paper sizing, corrugating glue and food.
+  wikipedia: Starch
+- id: corn-gluten-feed
+  name: Corn gluten feed and meal
+  category: commodity
+  description: Protein co-products of maize wet milling, sold as animal feed.
+  wikipedia: Corn_gluten_meal
+- id: corn-oil
+  name: Corn oil
+  category: commodity
+  description: Oil from maize germ separated in wet milling.
+  wikipedia: Corn_oil
+- id: paper
+  name: Paper
+  aliases: [printing paper, wrapping paper]
+  category: commodity
+  description: Sheet of bleached fibre with mineral fillers; printing, labels and food wrappers.
+  wikipedia: Paper
+- id: recovered-paper
+  name: Recovered paper
+  aliases: [waste paper, OCC, old corrugated cardboard]
+  category: commodity
+  description: Collected used paper and cardboard; the main fibre source for packaging board.
+  wikipedia: Paper_recycling
+- id: paperboard
+  name: Paperboard
+  aliases: [carton board, folding boxboard]
+  category: commodity
+  description: Thick multi-ply board for folding cartons (soap boxes, pencil boxes, can multipacks).
+  wikipedia: Paperboard
+- id: containerboard
+  name: Containerboard
+  aliases: [linerboard, corrugating medium, fluting]
+  category: commodity
+  description: Brown kraft liner and fluting medium, glued together to make corrugated board.
+  wikipedia: Containerboard
+- id: corrugated-box
+  name: Corrugated box
+  aliases: [cardboard box, shipping carton]
+  category: component
+  description: Shipping box of fluted containerboard glued with starch.
+  wikipedia: Corrugated_fiberboard
+- id: activated-carbon
+  name: Activated carbon
+  category: commodity
+  description: Highly porous carbon from coconut shells, wood or coal; decolourises sugar and purifies water.
+  wikipedia: Activated_carbon

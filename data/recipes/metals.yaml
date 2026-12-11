@@ -1,0 +1,386 @@
+# Mining, smelting, refining and metal forming.
+- id: blast-furnace
+  name: Blast furnace ironmaking
+  inputs:
+    material: [iron-ore, coke, limestone, air]
+    energy: [process-heat]
+  outputs:
+    primary: [pig-iron]
+    co-product: [slag]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Blast_furnace, usgs:Iron_Ore]
+- id: basic-oxygen-steelmaking
+  name: Basic oxygen steelmaking
+  inputs:
+    material: [pig-iron, steel-scrap, oxygen, lime]
+  outputs:
+    primary: [steel]
+    co-product: [slag]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Basic_oxygen_steelmaking, usgs:Iron_and_Steel]
+- id: electric-arc-steelmaking
+  name: Electric arc furnace steelmaking
+  inputs:
+    material: [steel-scrap, lime, oxygen]
+    energy: [electricity]
+    consumable: [graphite-electrode]
+  outputs:
+    primary: [steel]
+    co-product: [slag]
+  confidence: high
+  sources: [wp:Electric_arc_furnace]
+  notes: Alternative route to steel, about 70% of US output. Consumes synthetic graphite electrodes.
+- id: alloy-steelmaking
+  name: Alloy steelmaking
+  inputs:
+    material: [steel, ferrochrome, molybdenum, manganese]
+    energy: [electricity]
+  outputs:
+    primary: [alloy-steel]
+  confidence: high
+  sources: [wp:Alloy_steel]
+- id: stainless-steelmaking
+  name: Stainless steelmaking (EAF + AOD)
+  inputs:
+    material: [steel-scrap, ferrochrome, nickel, oxygen, argon]
+    energy: [electricity]
+  outputs:
+    primary: [stainless-steel]
+    co-product: [slag]
+  confidence: high
+  sources: [wp:Stainless_steel, wp:Argon_oxygen_decarburization]
+- id: wire-drawing-steel
+  name: Steel wire drawing
+  inputs:
+    material: [steel]
+    energy: [electricity]
+    consumable: [lubricating-base-oil]
+  outputs:
+    primary: [steel-wire]
+  confidence: high
+  sources: [wp:Wire_drawing]
+- id: ferrochrome-smelting
+  name: Ferrochrome smelting
+  inputs:
+    material: [chromite, coke]
+    energy: [electricity]
+  outputs:
+    primary: [ferrochrome]
+    co-product: [slag]
+  confidence: high
+  sources: [wp:Ferrochrome, usgs:Chromium]
+- id: chromium-metal-production
+  name: Chromium metal production (aluminothermic)
+  inputs:
+    material: [chromite, aluminium, soda-ash]
+  outputs:
+    primary: [chromium]
+  confidence: medium
+  sources: [wp:Chromium, usgs:Chromium]
+- id: manganese-smelting
+  name: Manganese alloy smelting and electrolysis
+  inputs:
+    material: [manganese-ore, coke]
+    energy: [electricity]
+  outputs:
+    primary: [manganese]
+    co-product: [slag]
+  confidence: high
+  sources: [wp:Ferromanganese, usgs:Manganese]
+- id: copper-ore-flotation
+  name: Copper ore milling and flotation
+  inputs:
+    material: [copper-ore, water]
+    energy: [electricity]
+  outputs:
+    primary: [copper-concentrate]
+    co-product: [molybdenum, cobalt]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Copper_extraction, wp:Froth_flotation, usgs:Copper]
+  notes: Molybdenite is floated off porphyry copper ores; in the DR Congo copper belt cobalt is recovered alongside copper.
+- id: copper-smelting-refining
+  name: Copper smelting and electrorefining
+  inputs:
+    material: [copper-concentrate, oxygen]
+    energy: [electricity]
+  outputs:
+    primary: [copper]
+    co-product: [sulfuric-acid, anode-slimes]
+    waste: [slag]
+  confidence: high
+  sources: [wp:Copper_extraction, usgs:Copper]
+  notes: Sulfur dioxide from the smelter is captured as sulfuric acid — a big global acid source.
+- id: anode-slime-refining
+  name: Precious metal recovery from anode slimes
+  inputs:
+    material: [anode-slimes]
+  outputs:
+    primary: [silver]
+    co-product: [gold]
+  confidence: high
+  sources: [wp:Anode_slime]
+- id: gold-mining
+  name: Gold mining and cyanide leaching
+  inputs:
+    material: [gold-ore, water, lime]
+    energy: [electricity, diesel]
+  outputs:
+    primary: [gold]
+    co-product: [silver]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Gold_mining, usgs:Gold]
+- id: copper-wire-drawing
+  name: Copper rod casting and wire drawing
+  inputs:
+    material: [copper]
+    energy: [electricity]
+  outputs:
+    primary: [copper-wire]
+  confidence: high
+  sources: [wp:Copper_wire_and_cable, wp:Wire_drawing]
+- id: copper-foil-electrodeposition
+  name: Electrodeposited copper foil
+  inputs:
+    material: [copper, sulfuric-acid]
+    energy: [electricity]
+  outputs:
+    primary: [copper-foil]
+  confidence: high
+  sources: [wp:Copper_foil]
+- id: bayer-process
+  name: Bayer process (alumina refining)
+  inputs:
+    material: [bauxite, sodium-hydroxide, lime]
+    energy: [process-heat]
+  outputs:
+    primary: [alumina]
+    co-product: [gallium]
+    waste: [red-mud]
+  confidence: high
+  sources: [wp:Bayer_process, wp:Red_mud, usgs:Bauxite_and_Alumina, usgs:Gallium]
+  notes: Gallium is recovered from the circulating Bayer liquor — almost all gallium is a byproduct of alumina.
+- id: anode-baking
+  name: Carbon anode baking
+  inputs:
+    material: [petroleum-coke, coal-tar]
+    energy: [process-heat]
+  outputs:
+    primary: [carbon-anode]
+  confidence: high
+  sources: [wp:Hall–Héroult_process]
+- id: aluminium-fluoride-production
+  name: Aluminium fluoride production
+  inputs:
+    material: [hydrofluoric-acid, alumina]
+  outputs:
+    primary: [aluminium-fluoride]
+  confidence: high
+  sources: [wp:Aluminium_fluoride]
+- id: hall-heroult
+  name: Hall–Héroult aluminium smelting
+  inputs:
+    material: [alumina, aluminium-fluoride]
+    energy: [electricity]
+    consumable: [carbon-anode]
+  outputs:
+    primary: [aluminium]
+    byproduct: [carbon-dioxide]
+    waste: [perfluorocarbons]
+  confidence: high
+  sources: [wp:Hall–Héroult_process, usgs:Aluminum]
+  notes: About 14–15 kWh of electricity per kg of aluminium, so smelters cluster near cheap power.
+- id: aluminium-alloying
+  name: Aluminium alloying and casting
+  inputs:
+    material: [aluminium, aluminium-scrap, magnesium, manganese, silicon-metal]
+  outputs:
+    primary: [aluminium-alloy]
+  confidence: high
+  sources: [wp:Aluminium_alloy]
+- id: aluminium-rolling
+  name: Aluminium hot and cold rolling
+  inputs:
+    material: [aluminium-alloy]
+    energy: [electricity]
+    consumable: [lubricating-base-oil]
+  outputs:
+    primary: [aluminium-sheet]
+    byproduct: [aluminium-scrap]
+  confidence: high
+  sources: [wp:Rolling_(metalworking)]
+- id: aluminium-foil-rolling
+  name: Aluminium foil rolling
+  inputs:
+    material: [aluminium]
+    energy: [electricity]
+  outputs:
+    primary: [aluminium-foil]
+  confidence: high
+  sources: [wp:Aluminium_foil]
+- id: aluminium-extrusion-casting
+  name: Aluminium extrusion and die casting
+  inputs:
+    material: [aluminium-alloy]
+    energy: [electricity]
+  outputs:
+    primary: [aluminium-extrusion]
+    byproduct: [aluminium-scrap]
+  confidence: high
+  sources: [wp:Extrusion, wp:Die_casting]
+- id: pidgeon-process
+  name: Pidgeon process
+  inputs:
+    material: [dolomite, ferrosilicon]
+    energy: [coal]
+  outputs:
+    primary: [magnesium]
+    waste: [slag]
+  confidence: high
+  sources: [wp:Pidgeon_process, usgs:Magnesium_Metal]
+- id: magnesia-calcining
+  name: Magnesite calcining
+  inputs:
+    material: [magnesite]
+    energy: [process-heat]
+  outputs:
+    primary: [magnesium-oxide]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Magnesium_oxide, usgs:Magnesium_Compounds]
+- id: zinc-roasting-electrowinning
+  name: Zinc roasting, leaching and electrowinning
+  inputs:
+    material: [zinc-ore]
+    energy: [electricity]
+  outputs:
+    primary: [zinc]
+    co-product: [sulfuric-acid, indium]
+    byproduct: [cadmium]
+  confidence: high
+  sources: [wp:Zinc_smelting, usgs:Zinc, usgs:Indium]
+  notes: Indium, germanium and cadmium are recovered from zinc refinery residues.
+- id: zinc-oxide-production
+  name: Zinc oxide production (French process)
+  inputs:
+    material: [zinc, air]
+    energy: [process-heat]
+  outputs:
+    primary: [zinc-oxide]
+  confidence: high
+  sources: [wp:Zinc_oxide]
+- id: brass-making
+  name: Brass alloying
+  inputs:
+    material: [copper, zinc]
+  outputs:
+    primary: [brass]
+  confidence: high
+  sources: [wp:Brass]
+- id: tin-smelting
+  name: Tin smelting
+  inputs:
+    material: [tin-ore, coke]
+    energy: [process-heat]
+  outputs:
+    primary: [tin]
+    waste: [slag]
+  confidence: high
+  sources: [wp:Tin, usgs:Tin]
+- id: nickel-processing
+  name: Nickel smelting and refining (incl. HPAL)
+  inputs:
+    material: [nickel-ore, sulfuric-acid, coal]
+    energy: [electricity]
+  outputs:
+    primary: [nickel]
+    co-product: [cobalt, platinum-group-metals]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Nickel, usgs:Nickel, usgs:Cobalt]
+  notes: Laterite ore is leached with sulfuric acid at high pressure (HPAL); sulfide ores (e.g. Norilsk, Sudbury) also yield platinum group metals.
+- id: nickel-sulfate-production
+  name: Nickel sulfate crystallisation
+  inputs:
+    material: [nickel, sulfuric-acid]
+  outputs:
+    primary: [nickel-sulfate]
+  confidence: high
+  sources: [wp:Nickel(II)_sulfate]
+- id: cobalt-sulfate-production
+  name: Cobalt sulfate refining
+  inputs:
+    material: [cobalt, sulfuric-acid]
+  outputs:
+    primary: [cobalt-sulfate]
+  confidence: high
+  sources: [wp:Cobalt(II)_sulfate]
+- id: manganese-sulfate-production
+  name: Manganese sulfate production
+  inputs:
+    material: [manganese-ore, sulfuric-acid]
+  outputs:
+    primary: [manganese-sulfate]
+  confidence: high
+  sources: [wp:Manganese(II)_sulfate]
+- id: lithium-brine-evaporation
+  name: Lithium brine evaporation
+  inputs:
+    material: [lithium-brine, soda-ash, lime]
+    energy: [sunlight]
+  outputs:
+    primary: [lithium-carbonate]
+    co-product: [potash-fertilizer]
+  confidence: high
+  sources: [wp:Lithium, usgs:Lithium]
+  notes: Brine is concentrated in solar ponds for 12–18 months; potassium salts precipitate along the way.
+- id: spodumene-refining
+  name: Spodumene roasting and refining
+  inputs:
+    material: [spodumene, sulfuric-acid, lime, sodium-hydroxide]
+    energy: [process-heat]
+  outputs:
+    primary: [lithium-hydroxide]
+    byproduct: [gypsum]
+  confidence: high
+  sources: [wp:Spodumene, usgs:Lithium]
+- id: lithium-hydroxide-conversion
+  name: Lithium carbonate to hydroxide conversion
+  inputs:
+    material: [lithium-carbonate, lime]
+  outputs:
+    primary: [lithium-hydroxide]
+  confidence: medium
+  sources: [wp:Lithium_hydroxide]
+- id: nichrome-production
+  name: Nichrome alloy melting and drawing
+  inputs:
+    material: [nickel, chromium]
+    energy: [electricity]
+  outputs:
+    primary: [nichrome]
+  confidence: high
+  sources: [wp:Nichrome]
+- id: rare-earth-separation
+  name: Rare earth mining and solvent-extraction separation
+  inputs:
+    material: [rare-earth-ore, sulfuric-acid, hydrochloric-acid]
+    energy: [electricity]
+  outputs:
+    primary: [rare-earth-oxides]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Rare-earth_element, usgs:Rare_Earths]
+- id: pgm-mining
+  name: Platinum group metal mining
+  inputs:
+    material: [nickel-ore]
+    energy: [electricity]
+  outputs:
+    primary: [platinum-group-metals]
+    co-product: [nickel]
+  confidence: medium
+  sources: [wp:Platinum_group, usgs:Platinum-Group_Metals]

@@ -1,0 +1,159 @@
+# Silicon, graphite, glass and ceramics.
+- id: silicon-smelting
+  name: Silicon smelting (submerged arc furnace)
+  inputs:
+    material: [quartz, coal, wood-chips]
+    energy: [electricity]
+    consumable: [graphite-electrode]
+  outputs:
+    primary: [silicon-metal]
+    co-product: [silica-fume]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Silicon, usgs:Silicon]
+  notes: Wood chips are added to keep the furnace charge porous. Silica fume is sold as a concrete additive.
+- id: ferrosilicon-smelting
+  name: Ferrosilicon smelting
+  inputs:
+    material: [quartz, iron-ore, coke]
+    energy: [electricity]
+  outputs:
+    primary: [ferrosilicon]
+    co-product: [silica-fume]
+  confidence: high
+  sources: [wp:Ferrosilicon, usgs:Silicon]
+- id: siemens-process
+  name: Siemens process (trichlorosilane route)
+  inputs:
+    material: [silicon-metal, hydrochloric-acid, hydrogen]
+    energy: [electricity]
+  outputs:
+    primary: [polysilicon]
+    byproduct: [silicon-tetrachloride]
+  confidence: high
+  sources: [wp:Polycrystalline_silicon, wp:Trichlorosilane]
+- id: czochralski-wafering
+  name: Czochralski crystal growth and wafer slicing
+  inputs:
+    material: [polysilicon, argon]
+    energy: [electricity]
+    consumable: [hydrofluoric-acid]
+  outputs:
+    primary: [silicon-wafer]
+    waste: [silicon-kerf]
+  confidence: high
+  sources: [wp:Czochralski_method, wp:Wafer_(electronics)]
+- id: graphite-beneficiation
+  name: Graphite mining and flotation
+  inputs:
+    material: [natural-graphite-ore, water]
+    energy: [electricity]
+  outputs:
+    primary: [flake-graphite]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Graphite, usgs:Graphite]
+- id: battery-graphite-processing
+  name: Spheronising, purifying and coating anode graphite
+  inputs:
+    material: [flake-graphite, hydrofluoric-acid, coal-tar]
+    energy: [electricity]
+  outputs:
+    primary: [battery-graphite]
+    byproduct: [graphite-fines]
+  confidence: high
+  sources: [wp:Graphite, usgs:Graphite]
+  notes: Spheronising wastes 30–50% of the flake as fines. Coal-tar pitch is used for the carbon coating.
+- id: synthetic-graphite-production
+  name: Synthetic graphite (Acheson graphitisation)
+  inputs:
+    material: [petroleum-coke, coal-tar]
+    energy: [electricity]
+  outputs:
+    primary: [battery-graphite]
+  confidence: high
+  sources: [wp:Synthetic_graphite, wp:Acheson_process]
+  notes: Alternative route to battery graphite; heating to ~3000 °C makes it very electricity-intensive.
+- id: graphite-electrode-production
+  name: Graphite electrode production
+  inputs:
+    material: [petroleum-coke, coal-tar]
+    energy: [electricity]
+  outputs:
+    primary: [graphite-electrode]
+  confidence: high
+  sources: [wp:Graphite_electrode]
+- id: borate-refining
+  name: Borate mining and refining
+  inputs:
+    material: [borate-ore, sulfuric-acid, water]
+    energy: [process-heat]
+  outputs:
+    primary: [boric-acid]
+  confidence: high
+  sources: [wp:Boric_acid, usgs:Boron]
+- id: soda-lime-glassmaking
+  name: Soda-lime glass melting
+  inputs:
+    material: [silica-sand, soda-ash, limestone, cullet]
+    energy: [natural-gas]
+  outputs:
+    primary: [soda-lime-glass]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Soda–lime_glass, wp:Glass_production]
+- id: borosilicate-glassmaking
+  name: Borosilicate glass melting
+  inputs:
+    material: [silica-sand, boric-acid, soda-ash, alumina]
+    energy: [natural-gas, electricity]
+  outputs:
+    primary: [borosilicate-glass]
+  confidence: high
+  sources: [wp:Borosilicate_glass]
+- id: glass-fiber-drawing
+  name: E-glass fibre drawing
+  inputs:
+    material: [silica-sand, kaolin, limestone, boric-acid]
+    energy: [natural-gas, electricity]
+  outputs:
+    primary: [glass-fiber]
+  confidence: high
+  sources: [wp:Glass_fiber]
+- id: sapphire-growth
+  name: Sapphire crystal growth (Kyropoulos) and wafering
+  inputs:
+    material: [alumina]
+    energy: [electricity]
+  outputs:
+    primary: [sapphire-substrate]
+  confidence: high
+  sources: [wp:Sapphire, wp:Kyropoulos_method]
+- id: barium-titanate-synthesis
+  name: Barium titanate synthesis
+  inputs:
+    material: [barite, titanium-dioxide, coal]
+    energy: [process-heat]
+  outputs:
+    primary: [barium-titanate]
+  confidence: medium
+  sources: [wp:Barium_titanate]
+  notes: Barite is reduced with coal to barium sulfide, converted to barium carbonate, then calcined with TiO2.
+- id: ferrite-sintering
+  name: Mn-Zn ferrite sintering
+  inputs:
+    material: [iron-oxide-pigment, manganese, zinc-oxide]
+    energy: [process-heat]
+  outputs:
+    primary: [ferrite]
+  confidence: medium
+  sources: [wp:Ferrite_(magnet)]
+- id: glass-recycling
+  name: Glass collection and cullet processing
+  inputs:
+    material: [soda-lime-glass]
+    energy: [diesel]
+  outputs:
+    primary: [cullet]
+  confidence: high
+  sources: [wp:Glass_recycling]

@@ -1,0 +1,310 @@
+# Electronics, LED and lithium-ion cell manufacturing.
+- id: bromine-extraction
+  name: Bromine extraction from brine
+  inputs:
+    material: [bromine-brine, chlorine, sulfuric-acid]
+    energy: [process-heat]
+  outputs:
+    primary: [bromine]
+  confidence: high
+  sources: [wp:Bromine, usgs:Bromine]
+- id: tbbpa-production
+  name: TBBPA flame retardant production
+  inputs:
+    material: [bisphenol-a, bromine]
+  outputs:
+    primary: [brominated-flame-retardant]
+    byproduct: [hydrochloric-acid]
+  confidence: medium
+  sources: [wp:Tetrabromobisphenol_A]
+- id: ccl-lamination
+  name: Copper-clad laminate pressing
+  inputs:
+    material: [glass-fiber, epoxy-resin, brominated-flame-retardant, copper-foil]
+    energy: [electricity, process-heat]
+  outputs:
+    primary: [fr4-laminate]
+  confidence: high
+  sources: [wp:FR-4]
+- id: pcb-fabrication
+  name: PCB fabrication (imaging, etching, drilling, plating, solder mask)
+  inputs:
+    material: [fr4-laminate, copper, epoxy-resin, tin, gold]
+    consumable: [hydrochloric-acid, sulfuric-acid, sodium-hydroxide, semiconductor-process-chemicals]
+    energy: [electricity]
+  outputs:
+    primary: [bare-pcb]
+    byproduct: [copper-etchant-waste]
+  confidence: high
+  sources: [wp:Printed_circuit_board]
+  notes: Copper is plated into holes; unwanted copper is etched away with cupric chloride or ammoniacal etchant (recycled for its copper). Surface finish is tin or a gold flash (ENIG).
+- id: solder-alloying
+  name: Solder alloying and paste making
+  inputs:
+    material: [tin, silver, copper, tall-oil]
+  outputs:
+    primary: [solder]
+  confidence: high
+  sources: [wp:Solder]
+  notes: Rosin flux in solder paste traditionally comes from pine resin / tall oil.
+- id: semiconductor-chemical-production
+  name: Electronic-grade chemical production
+  inputs:
+    material: [hydrofluoric-acid, sulfuric-acid, phenol, nitrogen, argon]
+  outputs:
+    primary: [semiconductor-process-chemicals]
+  confidence: low
+  sources: [wp:Semiconductor_device_fabrication, wp:Photoresist]
+- id: chip-fabrication
+  name: Wafer fabrication, assembly and packaging
+  inputs:
+    material: [silicon-wafer, copper, gold, epoxy-resin, silica-sand]
+    consumable: [semiconductor-process-chemicals, water]
+    energy: [electricity]
+  outputs:
+    primary: [integrated-circuit]
+  confidence: medium
+  sources: [wp:Semiconductor_device_fabrication, wp:Integrated_circuit_packaging]
+  notes: Simple driver and microcontroller chips are made on older, cheaper process nodes. Epoxy mould compound is ~85% silica filler.
+- id: passive-component-manufacturing
+  name: Resistor and capacitor manufacturing
+  inputs:
+    material: [barium-titanate, nickel, copper, tin, alumina, aluminium-foil, platinum-group-metals]
+    energy: [electricity]
+  outputs:
+    primary: [passive-components]
+  confidence: medium
+  sources: [wp:Ceramic_capacitor, wp:Resistor, wp:Aluminum_electrolytic_capacitor]
+  notes: MLCCs stack barium titanate with nickel electrodes; thick-film resistors print ruthenium oxide on alumina; electrolytic caps roll aluminium foil.
+- id: inductor-winding
+  name: Inductor winding
+  inputs:
+    material: [copper-wire, ferrite]
+  outputs:
+    primary: [inductor]
+  confidence: high
+  sources: [wp:Inductor]
+- id: smt-assembly
+  name: Surface-mount assembly
+  inputs:
+    material: [bare-pcb, integrated-circuit, passive-components, solder]
+    energy: [electricity]
+  outputs:
+    primary: [pcba]
+  confidence: high
+  sources: [wp:Surface-mount_technology]
+- id: led-epitaxy
+  name: MOCVD growth of InGaN on sapphire
+  inputs:
+    material: [sapphire-substrate, gallium, indium, ammonia, hydrogen, nitrogen]
+    energy: [electricity]
+  outputs:
+    primary: [gallium-nitride-epiwafer]
+  confidence: high
+  sources: [wp:Gallium_nitride, wp:Metalorganic_vapour-phase_epitaxy]
+  notes: Gallium and indium enter as metal-organic precursors (trimethylgallium, trimethylindium).
+- id: led-chip-fabrication
+  name: LED chip processing and dicing
+  inputs:
+    material: [gallium-nitride-epiwafer, gold]
+    consumable: [semiconductor-process-chemicals]
+    energy: [electricity]
+  outputs:
+    primary: [led-chip]
+  confidence: high
+  sources: [wp:Light-emitting_diode]
+- id: phosphor-synthesis
+  name: YAG:Ce phosphor synthesis
+  inputs:
+    material: [rare-earth-oxides, alumina]
+    energy: [process-heat]
+  outputs:
+    primary: [yag-phosphor]
+  confidence: high
+  sources: [wp:Phosphor, wp:Yttrium_aluminium_garnet]
+- id: led-packaging
+  name: White LED packaging
+  inputs:
+    material: [led-chip, yag-phosphor, silicone, gold, copper, epoxy-resin]
+  outputs:
+    primary: [led-package]
+  confidence: high
+  sources: [wp:Light-emitting_diode]
+- id: heating-element-manufacturing
+  name: Heating element manufacturing
+  inputs:
+    material: [nichrome, magnesium-oxide, stainless-steel, aluminium-extrusion]
+    energy: [electricity]
+  outputs:
+    primary: [heating-element]
+  confidence: high
+  sources: [wp:Heating_element]
+- id: thermostat-manufacturing
+  name: Bimetal thermostat manufacturing
+  inputs:
+    material: [steel, nickel, copper, silver, alumina, polypropylene]
+  outputs:
+    primary: [thermostat]
+  confidence: medium
+  sources: [wp:Bimetallic_strip, wp:Thermostat]
+  notes: The disc bonds a high-expansion alloy to low-expansion Invar (iron-nickel); contacts are silver alloy; body is ceramic or heat-resistant plastic.
+- id: thermal-fuse-manufacturing
+  name: Thermal fuse manufacturing
+  inputs:
+    material: [copper, silver, alumina, tin]
+  outputs:
+    primary: [thermal-fuse]
+  confidence: low
+  sources: [wp:Thermal_cutoff]
+- id: power-cord-manufacturing
+  name: Power cord manufacturing
+  inputs:
+    material: [copper-wire, pvc, plasticizers, brass]
+  outputs:
+    primary: [power-cord]
+  confidence: high
+  sources: [wp:Power_cord]
+- id: switch-manufacturing
+  name: Rocker switch manufacturing
+  inputs:
+    material: [nylon, brass, copper, silver, steel-wire]
+  outputs:
+    primary: [rocker-switch]
+  confidence: medium
+  sources: [wp:Switch]
+- id: fastener-manufacturing
+  name: Fastener cold heading and zinc plating
+  inputs:
+    material: [steel-wire, zinc]
+    energy: [electricity]
+  outputs:
+    primary: [fasteners]
+  confidence: high
+  sources: [wp:Screw, wp:Galvanization]
+# --- lithium-ion cell
+- id: pcam-coprecipitation
+  name: NMC precursor co-precipitation
+  inputs:
+    material: [nickel-sulfate, manganese-sulfate, cobalt-sulfate, sodium-hydroxide, ammonia, water]
+  outputs:
+    primary: [nmc-precursor]
+    byproduct: [sodium-sulfate]
+  confidence: high
+  sources: [wp:Lithium_nickel_manganese_cobalt_oxides]
+- id: cam-calcination
+  name: Cathode active material calcination
+  inputs:
+    material: [nmc-precursor, lithium-hydroxide, oxygen]
+    energy: [electricity]
+  outputs:
+    primary: [nmc-cathode-material]
+  confidence: high
+  sources: [wp:Lithium_nickel_manganese_cobalt_oxides, usgs:Lithium]
+- id: nmp-production
+  name: NMP production
+  inputs:
+    material: [lpg, methanol, ammonia]
+  outputs:
+    primary: [nmp-solvent]
+  confidence: low
+  sources: [wp:N-Methyl-2-pyrrolidone]
+  notes: Made from gamma-butyrolactone (from butanediol, itself made from butane or acetylene) and methylamine (from methanol and ammonia).
+- id: cmc-production
+  name: Carboxymethyl cellulose production
+  inputs:
+    material: [cotton-linters, bleached-pulp, sodium-hydroxide, acetic-acid, chlorine]
+  outputs:
+    primary: [cmc-binder]
+    byproduct: [salt]
+  confidence: medium
+  sources: [wp:Carboxymethyl_cellulose]
+  notes: Cellulose is alkalised and reacted with chloroacetic acid (made from acetic acid and chlorine).
+- id: cathode-coating
+  name: Cathode mixing, coating, drying and calendering
+  inputs:
+    material: [nmc-cathode-material, carbon-black, pvdf, nmp-solvent, aluminium-foil]
+    energy: [electricity, process-heat]
+  outputs:
+    primary: [cathode-electrode]
+    co-product: [nmp-solvent]
+  confidence: high
+  sources: [wp:Lithium-ion_battery]
+  notes: About 99% of the NMP is recovered from the dryer exhaust and reused — a near-closed loop.
+- id: anode-coating
+  name: Anode mixing, coating, drying and calendering
+  inputs:
+    material: [battery-graphite, cmc-binder, sbr-rubber, copper-foil, water]
+    energy: [electricity, process-heat]
+  outputs:
+    primary: [anode-electrode]
+  confidence: high
+  sources: [wp:Lithium-ion_battery]
+- id: pcl5-production
+  name: Phosphorus chloride production
+  inputs:
+    material: [phosphate-rock, coke, silica-sand, chlorine]
+    energy: [electricity]
+  outputs:
+    primary: [phosphorus-pentachloride]
+    co-product: [slag]
+  confidence: medium
+  sources: [wp:Phosphorus_pentachloride, wp:Phosphorus]
+  notes: Elemental phosphorus comes from smelting phosphate rock with coke and silica in electric furnaces.
+- id: lipf6-synthesis
+  name: LiPF6 synthesis
+  inputs:
+    material: [phosphorus-pentachloride, hydrofluoric-acid, lithium-carbonate]
+  outputs:
+    primary: [lipf6]
+    byproduct: [hydrochloric-acid]
+  confidence: high
+  sources: [wp:Lithium_hexafluorophosphate]
+- id: carbonate-solvent-production
+  name: Ethylene and dimethyl carbonate production
+  inputs:
+    material: [ethylene-oxide, carbon-dioxide, methanol]
+  outputs:
+    primary: [carbonate-solvents]
+    co-product: [ethylene-glycol]
+  confidence: high
+  sources: [wp:Ethylene_carbonate, wp:Dimethyl_carbonate]
+  notes: Ethylene carbonate + methanol → dimethyl carbonate gives ethylene glycol as a co-product.
+- id: electrolyte-blending
+  name: Electrolyte blending
+  inputs:
+    material: [lipf6, carbonate-solvents]
+  outputs:
+    primary: [electrolyte]
+  confidence: high
+  sources: [wp:Lithium-ion_battery]
+- id: separator-manufacturing
+  name: Wet-process separator film and ceramic coating
+  inputs:
+    material: [polyethylene, lubricating-base-oil, alumina]
+    consumable: [solvents]
+    energy: [electricity]
+  outputs:
+    primary: [separator]
+  confidence: high
+  sources: [wp:Battery_separator]
+  notes: Polyethylene is mixed with paraffin oil, cast into film, stretched, and the oil extracted with solvent to leave pores.
+- id: cell-can-manufacturing
+  name: Can deep drawing, nickel plating and cap assembly
+  inputs:
+    material: [steel, nickel, aluminium, polypropylene]
+    energy: [electricity]
+  outputs:
+    primary: [cell-can]
+  confidence: high
+  sources: [wp:18650_battery]
+- id: battery-recycling
+  name: Battery recycling (shredding and hydrometallurgy)
+  inputs:
+    material: [electrode-scrap, sulfuric-acid, hydrogen-peroxide]
+    energy: [electricity]
+  outputs:
+    primary: [nickel-sulfate]
+    co-product: [cobalt-sulfate, lithium-carbonate, copper]
+  confidence: high
+  sources: [wp:Battery_recycling]
+  notes: Closes a loop — cell factory scrap goes back into cathode material.

@@ -1,0 +1,127 @@
+# Forestry, sawmilling, pulp and paper.
+- id: softwood-logging
+  name: Softwood logging
+  inputs:
+    material: [standing-timber]
+    energy: [diesel]
+  outputs:
+    primary: [softwood-logs]
+    co-product: [bark]
+  confidence: high
+  sources: [wp:Logging, wp:Softwood]
+- id: cedar-logging
+  name: Incense cedar logging
+  inputs:
+    material: [standing-timber]
+    energy: [diesel]
+  outputs:
+    primary: [cedar-logs]
+    co-product: [bark]
+  confidence: high
+  sources: [wp:Calocedrus_decurrens, wp:Pencil]
+- id: sawmilling
+  name: Sawmilling
+  inputs:
+    material: [softwood-logs]
+    energy: [electricity]
+  outputs:
+    primary: [lumber]
+    co-product: [wood-chips, sawdust, bark]
+  confidence: high
+  sources: [wp:Sawmill, wp:Lumber]
+  notes: Only about half of a log becomes lumber; the rest goes to pulp mills, pellet plants and boilers.
+- id: kraft-pulping
+  name: Kraft pulping
+  inputs:
+    material: [wood-chips, sodium-hydroxide, sodium-sulfide, water]
+    energy: [process-heat]
+  outputs:
+    primary: [kraft-pulp]
+    co-product: [black-liquor, tall-oil, turpentine]
+  confidence: high
+  sources: [wp:Kraft_process, wp:Tall_oil, wp:Turpentine]
+- id: chemical-recovery
+  name: Kraft chemical recovery (recovery boiler and causticising)
+  inputs:
+    material: [black-liquor, lime]
+  outputs:
+    primary: [process-heat]
+    co-product: [electricity, sodium-hydroxide, sodium-sulfide]
+  confidence: high
+  sources: [wp:Recovery_boiler, wp:Black_liquor]
+  notes: The loop that makes kraft pulping work — burning lignin powers the mill and regenerates its cooking chemicals.
+- id: pulp-bleaching
+  name: Pulp bleaching (ECF)
+  inputs:
+    material: [kraft-pulp, chlorine-dioxide, hydrogen-peroxide, sodium-hydroxide, oxygen]
+  outputs:
+    primary: [bleached-pulp]
+  confidence: high
+  sources: [wp:Bleaching_of_wood_pulp]
+- id: corn-wet-milling
+  name: Maize wet milling
+  inputs:
+    material: [corn, water, sulfur]
+    energy: [process-heat]
+  outputs:
+    primary: [starch]
+    co-product: [corn-gluten-feed, corn-oil]
+  confidence: high
+  sources: [wp:Corn_wet-milling, wp:Starch]
+  notes: Kernels are steeped in water with sulfur dioxide before separation.
+- id: papermaking
+  name: Papermaking
+  inputs:
+    material: [bleached-pulp, calcium-carbonate, kaolin, starch, water]
+    energy: [process-heat, electricity]
+  outputs:
+    primary: [paper]
+  confidence: high
+  sources: [wp:Papermaking, wp:Paper]
+- id: paper-recycling
+  name: Paper collection and recycling
+  inputs:
+    material: [paper, corrugated-box, paperboard]
+    energy: [diesel]
+  outputs:
+    primary: [recovered-paper]
+  confidence: high
+  sources: [wp:Paper_recycling]
+  notes: Closes the loop — boxes and cartons come back as fibre for new boxes.
+- id: paperboard-making
+  name: Paperboard making
+  inputs:
+    material: [recovered-paper, bleached-pulp, kaolin, starch, water]
+    energy: [process-heat, electricity]
+  outputs:
+    primary: [paperboard]
+  confidence: high
+  sources: [wp:Paperboard]
+- id: containerboard-making
+  name: Containerboard making
+  inputs:
+    material: [kraft-pulp, recovered-paper, starch, water]
+    energy: [process-heat, electricity]
+  outputs:
+    primary: [containerboard]
+  confidence: high
+  sources: [wp:Containerboard]
+- id: corrugating
+  name: Corrugating and box converting
+  inputs:
+    material: [containerboard, starch, organic-pigments]
+    energy: [process-heat]
+  outputs:
+    primary: [corrugated-box]
+    byproduct: [recovered-paper]
+  confidence: high
+  sources: [wp:Corrugated_fiberboard]
+- id: carbon-activation
+  name: Carbon activation
+  inputs:
+    material: [coconut-husks, coal]
+    energy: [process-heat]
+  outputs:
+    primary: [activated-carbon]
+  confidence: high
+  sources: [wp:Activated_carbon]
