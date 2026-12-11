@@ -127,8 +127,8 @@
 
   function setNav(n) {
     document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("on", a.dataset.nav === n));
-    document.body.classList.toggle("web-mode", n === "web");
-    app.classList.toggle("full", n === "web");
+    document.body.classList.toggle("web-mode", n === "web" || n === "3d");
+    app.classList.toggle("full", n === "web" || n === "3d");
   }
 
   // ------------------------------------------------------------ home
@@ -212,6 +212,7 @@
         <h1>${esc(g.name)}</h1>${tag(g)}
         <p>${esc(g.description)}</p>
         <div class="facts">
+          <a class="fact" href="#/3d/${encodeURIComponent(id)}">🧊 View in 3D</a>
           <a class="fact" href="#/web?focus=${encodeURIComponent(id)}">🕸️ Show on the web</a>
           ${g.category !== "raw" ? `<div class="fact"><b>${ups}</b> things go into it</div>` : ""}
           ${g.bedrock_depth ? `<div class="fact"><b>${g.bedrock_depth}</b> steps from the ground</div>` : ""}
@@ -376,8 +377,64 @@
     }, 30);
   }
 
+  // ------------------------------------------------------------ 3D exploded view
+  let scene3d = null;
+  const materialsOf = id => [...new Set(makers(id).flatMap(r => r.inputs.filter(i => i.role === "material").map(i => i.good)))];
+  const packagingOf = id => [...new Set(makers(id).flatMap(r => r.inputs.filter(i => i.role === "packaging").map(i => i.good)))];
+  function view3D(id) {
+    setNav("3d");
+    if (!id || !goods.has(id)) id = "coffee-maker";
+    const g = goods.get(id);
+    if (!window.THREE || !window.View3D) { app.innerHTML = `<p style="padding:2rem">3D needs vendor/three.min.js.</p>`; return; }
+    const options = [...finals].sort((a, b) => a.name.localeCompare(b.name));
+    if (!g.final) options.unshift(g);
+    app.innerHTML = `<div class="web"><div class="three-host" id="three"></div>
+      <div class="panel controls controls3d">
+        <h1>${iconOf(g)} ${esc(g.name)}</h1>
+        <select id="pick3d" aria-label="Choose a product">${options.map(o => `<option value="${esc(o.id)}" ${o.id === id ? "selected" : ""}>${esc(o.name)}</option>`).join("")}</select>
+        <button class="explode-btn" id="explode">💥 Explode</button>
+        <label><input type="checkbox" id="spin" checked> Spin</label>
+        <p class="hint">Drag to turn · scroll or pinch to zoom · click a part to see what it's made of.</p>
+        <a class="small" href="${href(id)}">How it's made, step by step →</a>
+      </div>
+      <div class="panel details open details3d" id="details3d"></div></div>`;
+    const details = document.getElementById("details3d");
+    const bottom = g.category === "raw" || !!g.element;
+    const listParts = () => {
+      details.innerHTML = `<h4>What's inside</h4>
+        <p class="muted small">${bottom ? (g.element ? "A pure element — this is as far down as it goes." : "Straight from nature — this is where the chain starts.")
+          : scene3d.custom ? "Explode it to pull the parts apart." : "A simple stand-in shape: explode it to split it into its ingredients."}</p>
+        <div>${scene3d.parts.map(p => { const pg = goods.get(p);
+          return `<button class="chip" data-part="${esc(p)}">${dot(pg)}${esc(pg.name)}</button>`; }).join("")}</div>`;
+      details.querySelectorAll("[data-part]").forEach(b => b.addEventListener("click", () => scene3d.select(b.dataset.part)));
+    };
+    const showPart = pid => {
+      details.classList.toggle("has-part", !!pid);
+      if (!pid) { listParts(); return; }
+      const pg = goods.get(pid), mats = materialsOf(pid);
+      details.innerHTML = `<button class="back" id="back">← All parts</button>
+        <div class="emo">${iconOf(pg)}</div><h2>${esc(pg.name)}</h2>${tag(pg)}
+        <p class="muted small">${esc(shortDesc(pg, 180))}</p>
+        ${pg.category === "raw" ? `<h4>Comes from</h4><p class="small">Nature — mined, pumped, grown or collected.</p>`
+          : mats.length ? `<h4>Made from</h4>${mats.map(m => chip(m)).join("")}` : ""}
+        ${pg.category !== "raw" && pid !== id ? `<a class="btn" href="#/3d/${encodeURIComponent(pid)}">💥 Explode this part</a>` : ""}
+        <div class="small" style="margin-top:.8rem"><a href="${href(pid)}">How it's made →</a></div>`;
+      document.getElementById("back").addEventListener("click", () => scene3d.select(null));
+    };
+    scene3d = View3D.mount(document.getElementById("three"), id, {
+      goods, materialsOf, packagingOf, kindHex: x => KIND[kindOf(x)].hex, onSelect: showPart });
+    listParts();
+    if (bottom) { const b = document.getElementById("explode"); b.disabled = true; b.textContent = g.element ? "⚛️ Pure element" : "🌍 From nature"; }
+    let on = false;
+    const btn = document.getElementById("explode");
+    btn.addEventListener("click", () => { on = !on; scene3d.explode(on); btn.textContent = on ? "🧩 Put back together" : "💥 Explode"; btn.classList.toggle("on", on); });
+    document.getElementById("spin").addEventListener("change", e => scene3d.spin(e.target.checked));
+    document.getElementById("pick3d").addEventListener("change", e => { location.hash = "#/3d/" + encodeURIComponent(e.target.value); });
+  }
+
   // ------------------------------------------------------------ router
   function route() {
+    if (scene3d) { scene3d.destroy(); scene3d = null; }
     const raw = location.hash.replace(/^#\/?/, "");
     const [path, query] = raw.split("?");
     const [head, arg] = path.split("/").map(decodeURIComponent);
@@ -385,6 +442,7 @@
     window.scrollTo(0, 0);
     if (head === "item" || head === "good") viewItem(arg);
     else if (head === "web") viewWeb(params);
+    else if (head === "3d") view3D(arg);
     else viewHome();
   }
   window.addEventListener("hashchange", route);

@@ -60,6 +60,12 @@ The main site has three screens:
   there are several ways to make it, you can switch between them. Below that:
   what it is used for, and a left-to-right picture of its supply chain.
 
+- **3D**: every product as a simple 3D model. Press **Explode** and it comes
+  apart into its parts or ingredients, each labelled. Click a part to see what
+  it is made from, then explode that part too. Any other good gets an automatic
+  model: a block of its ingredients that splits apart. Models are hand-built
+  from basic shapes in `site/models.js` (three.js, vendored).
+
 ### Advanced tools
 
 `site/advanced/index.html` (linked in the footer) keeps the research views:
@@ -118,4 +124,4 @@ Commodity Summaries 2025*, and has an author confidence of high, medium or low.
 outputs its text mentions. The site marks those links with "✓ in source". A
 mention is evidence, not proof. The Data quality page lists what to check first.
 
-Cytoscape.js is vendored under `site/vendor/` (MIT licence).
+Cytoscape.js and three.js (r147) are vendored under `site/vendor/` (MIT licence).

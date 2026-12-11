@@ -153,6 +153,26 @@ details.src ul { margin: .4rem 0 0; padding-left: 1.1rem; }
 .btn:hover { text-decoration: none; filter: brightness(1.08); }
 .busy { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); pointer-events: none; }
 
+/* ---- 3D view */
+.three-host { position: absolute; inset: 0; overflow: hidden; }
+.three-host canvas { display: block; cursor: grab; touch-action: none; }
+.labels3d { position: absolute; inset: 0; pointer-events: none; }
+.lbl3d { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; gap: .35rem; white-space: nowrap;
+  font: 500 .78rem/1.2 system-ui, sans-serif; color: var(--ink); background: color-mix(in srgb, var(--card) 88%, transparent);
+  border: 1px solid var(--line); border-radius: 999px; padding: .2rem .55rem .2rem .3rem; cursor: pointer; box-shadow: var(--shadow); }
+.lbl3d i { width: .7rem; height: .7rem; border-radius: 99px; border: 1px solid rgba(0,0,0,.15); }
+.lbl3d.on { border-color: var(--accent); color: var(--accent); z-index: 2; }
+.controls select { width: 100%; margin: .6rem 0 .2rem; padding: .5rem .6rem; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); font: inherit; }
+.explode-btn { width: 100%; margin-top: .6rem; padding: .8rem 1rem; border: 0; border-radius: 12px; background: var(--accent);
+  color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; box-shadow: 0 4px 14px color-mix(in srgb, var(--accent) 35%, transparent); }
+.explode-btn:hover { filter: brightness(1.08); }
+.explode-btn:disabled { background: var(--bg); color: var(--muted); box-shadow: none; cursor: default; }
+.explode-btn.on { background: var(--ink); color: var(--card); }
+.controls .hint { margin: .7rem 0 .5rem; font-size: .82rem; color: var(--muted); }
+button.chip { cursor: pointer; font: inherit; font-size: .92rem; }
+.back { border: 0; background: none; color: var(--accent); cursor: pointer; padding: 0; font-size: .88rem; margin-bottom: .4rem; }
+
 @media (max-width: 900px) {
   .ipo { grid-template-columns: 1fr; }
   .arrow { transform: rotate(90deg); }
@@ -161,6 +181,13 @@ details.src ul { margin: .4rem 0 0; padding-left: 1.1rem; }
   .web { height: calc(100vh - 110px); }
   .controls { width: auto; right: 1rem; }
   .controls p, .legend { display: none; }
-  .details { left: 1rem; right: 1rem; width: auto; top: auto; bottom: 1rem; max-height: 55%; }
+  .details { left: 1rem; right: 1rem; width: auto; top: auto; bottom: 1rem; max-height: 40%; }
+  .controls .hint, .controls a.small { display: none; }
+  .controls3d { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .5rem; padding: .6rem .8rem; }
+  .controls3d select, .controls3d label { display: none; }
+  .controls3d h1 { margin: 0; }
+  .controls3d .explode-btn { width: auto; margin: 0; padding: .55rem .9rem; font-size: .95rem; }
+  .details3d:not(.has-part) { display: none; }
+  .controls h1 { font-size: 1.05rem; }
   h1 { font-size: 1.8rem; }
 }

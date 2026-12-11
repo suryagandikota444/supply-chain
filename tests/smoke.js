@@ -13,6 +13,9 @@ const simple = {
   web: "#/web",
   webmore: "#/web?level=2",
   webfocus: "#/web?level=all&focus=solar-panel",
+  "3d": "#/3d/coffee-maker",
+  "3dauto": "#/3d/steel",
+  "3delement": "#/3d/copper",
 };
 const advanced = {
   "adv-home": "#/",
@@ -41,7 +44,7 @@ const pages = Object.fromEntries([
   page.on("pageerror", e => errors.push(String(e)));
   for (const [name, url] of Object.entries(pages)) {
     await page.goto(url);
-    await page.waitForTimeout(/web|flow/.test(name) ? 3000 : 600);
+    await page.waitForTimeout(/web|flow|3d/.test(name) ? 3000 : 600);
     const text = await page.locator("#app").innerText();
     if (text.trim().length < 50) errors.push(`${name}: page looks empty`);
     await page.screenshot({ path: `${out}/${name}.png` });

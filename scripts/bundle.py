@@ -18,7 +18,7 @@ def read(*p):
 def main():
     html = read("index.html")
     html = html.replace('<link rel="stylesheet" href="style.css">', "<style>\n" + read("style.css") + "\n</style>")
-    for src in ["vendor/cytoscape.min.js", "data/graph.js", "app.js"]:
+    for src in ["vendor/cytoscape.min.js", "vendor/three.min.js", "vendor/OrbitControls.js", "data/graph.js", "models.js", "view3d.js", "app.js"]:
         code = read(*src.split("/")).replace("</script", "<\\/script")
         html = html.replace(f'<script src="{src}"></script>', "<script>\n" + code + "\n</script>")
     # The advanced tools are separate pages, so they are not part of the single file.

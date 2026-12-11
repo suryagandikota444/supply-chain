@@ -66,3 +66,12 @@ Example: adding a **ceramic mug**.
 - **Be honest about confidence.** Use `low` when you are simplifying a lot, and say
   why in `notes`.
 - **Never rename an id.** Other recipes and saved links depend on it.
+
+## Optional: a 3D model
+
+Products without a model get an automatic one in the 3D view. To make a real
+one, add an entry to `site/models.js` under the product's id. A model is a list
+of parts built from basic shapes. Each part names the good it is made of, where
+it sits, and how far it moves when exploded. The comment at the top of the file
+lists every field, and the `split()` helper turns one block into slices, one per
+ingredient, for foods. Check it with `node tests/smoke.js`.
