@@ -35,6 +35,16 @@ python3 -m http.server -d site 8000
 
 Then go to http://localhost:8000.
 
+### On a phone
+
+`dist/what-things-are-made-of.html` is the whole simple site in one file, with
+the code, styles and data inside. Save it to your phone and open it in a browser.
+Rebuild it after changing the data:
+
+```bash
+python3 scripts/build.py && python3 scripts/bundle.py
+```
+
 ### What you can do
 
 The main site has three screens:
