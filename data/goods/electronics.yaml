@@ -191,7 +191,7 @@
   aliases: [PE separator, ceramic-coated separator]
   category: intermediate
   description: Porous polyethylene film about 10–20 µm thick, often coated with alumina, that keeps the electrodes apart.
-  wikipedia: Battery_separator
+  wikipedia: Separator_(electricity)
 - id: cell-can
   name: Cell can and cap assembly
   aliases: [18650 can, header, CID, PTC]

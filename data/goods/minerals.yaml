@@ -60,7 +60,7 @@
   name: Graphite electrodes
   category: intermediate
   description: Large synthetic graphite rods (from needle coke) that carry current in electric arc furnaces.
-  wikipedia: Graphite_electrode
+  wikipedia: Electric_arc_furnace
 - id: borate-ore
   name: Borate ore
   aliases: [borax, kernite, colemanite]

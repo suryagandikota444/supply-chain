@@ -72,7 +72,7 @@
   outputs:
     primary: [battery-graphite]
   confidence: high
-  sources: [wp:Synthetic_graphite, wp:Acheson_process]
+  sources: [wp:Graphite, wp:Acheson_process]
   notes: Alternative route to battery graphite; heating to ~3000 °C makes it very electricity-intensive.
 - id: graphite-electrode-production
   name: Graphite electrode production
@@ -82,7 +82,7 @@
   outputs:
     primary: [graphite-electrode]
   confidence: high
-  sources: [wp:Graphite_electrode]
+  sources: [wp:Electric_arc_furnace]
 - id: borate-refining
   name: Borate mining and refining
   inputs:

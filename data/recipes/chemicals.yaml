@@ -237,7 +237,7 @@
   outputs:
     primary: [iron-oxide-pigment]
   confidence: medium
-  sources: [wp:Iron_oxide_pigment]
+  sources: [wp:Iron_oxide]
 - id: organic-pigment-synthesis
   name: Azo and phthalocyanine pigment synthesis
   inputs:

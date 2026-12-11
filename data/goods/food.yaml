@@ -190,7 +190,7 @@
   aliases: [POME]
   category: intermediate
   description: Oily wastewater from palm mills; a large methane source unless captured as biogas.
-  wikipedia: Palm_oil_mill_effluent
+  wikipedia: Palm_oil
 - id: refined-palm-oil
   name: Refined palm oil
   aliases: [RBD palm oil]
@@ -202,7 +202,7 @@
   aliases: [PFAD]
   category: commodity
   description: Free fatty acids stripped off in palm oil refining; used for soap noodles, feed and biofuel.
-  wikipedia: Palm_fatty_acid_distillate
+  wikipedia: Palm_oil
 - id: copra
   name: Copra
   category: commodity

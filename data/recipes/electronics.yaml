@@ -286,7 +286,7 @@
   outputs:
     primary: [separator]
   confidence: high
-  sources: [wp:Battery_separator]
+  sources: [wp:Separator_(electricity)]
   notes: Polyethylene is mixed with paraffin oil, cast into film, stretched, and the oil extracted with solvent to leave pores.
 - id: cell-can-manufacturing
   name: Can deep drawing, nickel plating and cap assembly

@@ -234,7 +234,7 @@
   name: Iron oxide pigments
   category: commodity
   description: Synthetic red, yellow and black iron oxides used in paints, lacquers and ferrites.
-  wikipedia: Iron_oxide_pigment
+  wikipedia: Iron_oxide
 - id: organic-pigments
   name: Organic pigments
   aliases: [azo pigments, phthalocyanine]

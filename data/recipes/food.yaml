@@ -191,7 +191,7 @@
     co-product: [palm-kernels, empty-fruit-bunches]
     waste: [palm-oil-mill-effluent]
   confidence: high
-  sources: [wp:Palm_oil, wp:Palm_oil_mill_effluent]
+  sources: [wp:Palm_oil]
   notes: Mills burn fruit fibre and shells in their own boilers.
 - id: palm-kernel-crushing
   name: Palm kernel crushing
@@ -213,7 +213,7 @@
     primary: [refined-palm-oil]
     co-product: [palm-fatty-acid-distillate]
   confidence: high
-  sources: [wp:Palm_oil, wp:Palm_fatty_acid_distillate]
+  sources: [wp:Palm_oil]
 - id: copra-drying
   name: Copra drying
   inputs:
