@@ -3,28 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Supply Chain Web</title>
+<title>What Things Are Made Of</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#/">Supply Chain Web</a>
-  <nav>
+<header class="bar">
+  <a class="logo" href="#/"><span class="logo-mark">◎</span> What Things Are Made Of</a>
+  <nav class="tabs">
     <a href="#/" data-nav="home">Products</a>
-    <a href="#/web" data-nav="web">Full web</a>
-    <a href="#/flow" data-nav="flow">Flow</a>
-    <a href="#/search" data-nav="search">Search</a>
-    <a href="#/query" data-nav="query">Query</a>
-    <a href="#/hubs" data-nav="hubs">Hubs</a>
-    <a href="#/quality" data-nav="quality">Data quality</a>
-    <a href="#/about" data-nav="about">About</a>
+    <a href="#/web" data-nav="web">Web</a>
   </nav>
-  <form class="quick" id="quick-search" autocomplete="off">
-    <input id="quick-q" type="search" placeholder="Jump to a good…" list="good-names" aria-label="Jump to a good">
-  </form>
+  <div class="search" id="top-search"></div>
 </header>
 <main id="app" tabindex="-1"></main>
-<datalist id="good-names"></datalist>
+<footer class="foot" id="foot">
+  Open data: Wikipedia and USGS Mineral Commodity Summaries, checked automatically ·
+  <a href="advanced/index.html">Advanced tools</a> (flow diagrams, queries, data quality)
+</footer>
 <script src="vendor/cytoscape.min.js"></script>
 <script src="data/graph.js"></script>
 <script src="app.js"></script>
