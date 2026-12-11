@@ -49,6 +49,7 @@ h3 { font-size: 1rem; margin: 1rem 0 .4rem; }
 .conf-high { color: var(--high); } .conf-medium { color: var(--medium); } .conf-low { color: var(--low); }
 .role { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
 .unexpanded { border-style: dashed; }
+.pill.element { font-weight: 700; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ink); background: rgba(127,127,127,.12); }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 @media (max-width: 800px) { .grid2 { grid-template-columns: 1fr; } }
 .recipe { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: .7rem .9rem; margin: .5rem 0; }

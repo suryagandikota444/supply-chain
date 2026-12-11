@@ -357,3 +357,10 @@
   category: commodity
   description: Intense sweetener synthesised from toluene derivatives (or phthalic anhydride).
   wikipedia: Saccharin
+# --- deeper decomposition (round 3)
+- id: glucose
+  name: Glucose syrup
+  aliases: [dextrose]
+  category: commodity
+  description: Made by breaking starch down with enzymes; feedstock for HFCS, sorbitol, vitamin C and fermentation.
+  wikipedia: Glucose_syrup

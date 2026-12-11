@@ -44,11 +44,14 @@ Then go to http://localhost:8000.
   one good to see only its chain, laid out from raw materials (top) to the product (bottom).
 - **Flow**: a Sankey-style diagram per product, from raw materials (left) to the
   product (right). There are no quantities, so band widths count links, not tonnage.
+  "Stop at elements" ends each branch at a pure element (Cu, Si, Cl …), shown as `[Cu]`;
+  turn it off to follow elements back to their ores.
 - **Search**: goods, "what uses X" (inputs), "what produces X" (outputs) and processes.
 - **Query**: shortest path from A to B, shared inputs of several products, raw
   materials of X, and everything upstream or downstream of X.
 - **Hubs**: the goods that most products depend on.
-- **Data quality**: unexpanded goods, low-confidence recipes, weak source matches and loops.
+- **Data quality**: levels from each product down to raw materials or elements,
+  unexpanded goods, low-confidence recipes, weak source matches and loops.
 
 ## Repository layout
 

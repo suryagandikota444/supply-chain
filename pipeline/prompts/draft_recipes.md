@@ -31,8 +31,12 @@ It is needed by: {{used_by}}.
    - `byproduct`: a minor output
    - `waste`: something disposed of or treated
 4. **Give every input a role:** `material`, `energy`, `consumable` or `packaging`.
-5. **Stop at commodities.** If an input is a standard traded commodity, reference
-   it and do not explain how it is made.
+5. **Stop at goods that already exist.** If an input is already in the
+   existing goods list, reference it and do not explain how it is made.
+   Otherwise, trace it down until each branch reaches a raw material from the
+   ground or nature, or a pure element. Mark a pure element with `element:`.
+   Do not skip a traded intermediate (for example, ore → concentrate → metal,
+   not ore → metal).
 6. **Ground claims in the sources below.** Put each source you use in `sources`
    (`wp:<Title>` or `usgs:<Commodity>`). For each recipe, add up to three short
    verbatim `quotes` that support it.

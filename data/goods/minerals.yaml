@@ -14,6 +14,7 @@
 - id: silicon-metal
   name: Silicon metal
   aliases: [metallurgical-grade silicon]
+  element: Si
   category: commodity
   description: 98–99% silicon smelted from quartz; used in aluminium alloys, silicones and refined into polysilicon.
   wikipedia: Silicon
@@ -25,6 +26,7 @@
 - id: polysilicon
   name: Polysilicon
   aliases: [electronic-grade silicon]
+  element: Si
   category: commodity
   description: Silicon purified to 9–11 nines through trichlorosilane; feedstock for chips and solar cells.
   wikipedia: Polycrystalline_silicon
@@ -114,6 +116,7 @@
 - id: cadmium
   name: Cadmium
   domains: [metals]
+  element: Cd
   category: commodity
   description: Toxic metal recovered from zinc refining; used in NiCd batteries and pigments.
   wikipedia: Cadmium
@@ -178,3 +181,10 @@
   category: intermediate
   description: Low-iron, anti-reflective coated, tempered soda-lime glass that covers solar panels.
   wikipedia: Solar_panel
+# --- deeper decomposition (round 3)
+- id: trichlorosilane
+  name: Trichlorosilane
+  aliases: [TCS, SiHCl3]
+  category: intermediate
+  description: Made from silicon metal and HCl, distilled to very high purity, then decomposed back to silicon.
+  wikipedia: Trichlorosilane

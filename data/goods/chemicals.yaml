@@ -13,16 +13,19 @@
   wikipedia: Atmosphere_of_Earth
 - id: oxygen
   name: Oxygen
+  element: O
   category: commodity
   description: Industrial gas from air separation; used in steelmaking and chemical oxidation.
   wikipedia: Oxygen
 - id: nitrogen
   name: Nitrogen
+  element: N
   category: commodity
   description: Industrial gas from air separation; inert blanketing and the N in ammonia.
   wikipedia: Nitrogen
 - id: argon
   name: Argon
+  element: Ar
   category: commodity
   description: Inert gas co-produced by air separation; used for welding and in light bulbs.
   wikipedia: Argon
@@ -40,6 +43,7 @@
   wikipedia: Salt
 - id: chlorine
   name: Chlorine
+  element: Cl
   category: commodity
   description: Co-produced with caustic soda by electrolysing brine; used for PVC, bleaches and many chemicals.
   wikipedia: Chlorine
@@ -58,6 +62,7 @@
 - id: sulfur
   name: Sulfur
   aliases: [sulphur]
+  element: S
   category: commodity
   description: Almost all of it is recovered from natural gas and oil refining; turned into sulfuric acid and used to vulcanise rubber.
   wikipedia: Sulfur
@@ -271,7 +276,7 @@
   wikipedia: Ethylenediaminetetraacetic_acid
 - id: food-additives
   name: Food enzymes and improvers
-  aliases: [ascorbic acid, bread improver, enzymes]
+  aliases: [bread improver, flour treatment agent]
   category: commodity
   description: Small-quantity ingredients like ascorbic acid and amylase enzymes, made mostly by fermentation.
   wikipedia: Flour_treatment_agent
@@ -335,3 +340,133 @@
   category: intermediate
   description: Silver powder in glass frit and organic binder, screen-printed onto solar cells as the front contacts.
   wikipedia: Solar_cell
+# --- deeper decomposition (round 3)
+- id: hydrogen-cyanide
+  name: Hydrogen cyanide
+  aliases: [HCN]
+  category: intermediate
+  description: Made from methane, ammonia and air (Andrussow process); used for adiponitrile, cyanide salts and cyanuric chloride.
+  wikipedia: Hydrogen_cyanide
+- id: sodium-cyanide
+  name: Sodium cyanide
+  category: commodity
+  description: Made from HCN and caustic soda; leaches gold from ore and makes chelating agents.
+  wikipedia: Sodium_cyanide
+- id: ethylenediamine
+  name: Ethylenediamine
+  category: commodity
+  description: Made from ethylene dichloride and ammonia; feedstock for EDTA and spandex chain extension.
+  wikipedia: Ethylenediamine
+- id: sodium-hypochlorite
+  name: Sodium hypochlorite
+  aliases: [bleach]
+  category: commodity
+  description: Chlorine absorbed in caustic soda; household bleach and an oxidiser for hydrazine.
+  wikipedia: Sodium_hypochlorite
+- id: hydrazine
+  name: Hydrazine
+  category: commodity
+  description: Made by oxidising ammonia or urea with hypochlorite; blowing agents, rocket fuel, water treatment.
+  wikipedia: Hydrazine
+- id: phosphorus
+  name: Phosphorus
+  aliases: [white phosphorus, P4]
+  element: P
+  category: commodity
+  description: Elemental phosphorus smelted from phosphate rock with coke and silica in electric furnaces.
+  wikipedia: Phosphorus
+- id: phosphorus-trichloride
+  name: Phosphorus trichloride
+  aliases: [PCl3]
+  category: intermediate
+  description: Phosphorus burned in chlorine; feedstock for glyphosate and PCl5.
+  wikipedia: Phosphorus_trichloride
+- id: phosphorus-pentafluoride
+  name: Phosphorus pentafluoride
+  aliases: [PF5]
+  category: intermediate
+  description: Made from phosphorus pentachloride and HF; combined with lithium fluoride to LiPF6.
+  wikipedia: Phosphorus_pentafluoride
+- id: lithium-fluoride
+  name: Lithium fluoride
+  category: intermediate
+  description: Made from lithium carbonate and HF.
+  wikipedia: Lithium_fluoride
+- id: fluorine
+  name: Fluorine
+  element: F
+  category: commodity
+  description: Element made by electrolysing anhydrous HF; for uranium hexafluoride and specialty gases.
+  wikipedia: Fluorine
+- id: nitrogen-trifluoride
+  name: Nitrogen trifluoride
+  aliases: [NF3]
+  category: commodity
+  description: Cleaning gas for chip and display fabs; a very potent greenhouse gas.
+  wikipedia: Nitrogen_trifluoride
+- id: photoresist
+  name: Photoresist
+  category: commodity
+  description: Light-sensitive resin (novolac or acrylate polymers with photoacid generators) that patterns chips and PCBs.
+  wikipedia: Photoresist
+- id: cyanuric-chloride
+  name: Cyanuric chloride
+  category: intermediate
+  description: Made by trimerising cyanogen chloride (HCN + chlorine); the base of triazine herbicides and reactive dyes.
+  wikipedia: Cyanuric_chloride
+- id: glyphosate
+  name: Glyphosate
+  category: commodity
+  description: The world's most-used herbicide, made from phosphorus trichloride, formaldehyde and glycine or iminodiacetic acid.
+  wikipedia: Glyphosate
+- id: atrazine
+  name: Atrazine
+  category: commodity
+  description: Triazine herbicide used on maize and sugarcane; made from cyanuric chloride and amines.
+  wikipedia: Atrazine
+- id: herbicide-2-4-d
+  name: 2,4-D
+  aliases: ["2,4-dichlorophenoxyacetic acid"]
+  category: commodity
+  description: Broadleaf herbicide made from phenol, chlorine and chloroacetic acid.
+  wikipedia: 2,4-Dichlorophenoxyacetic_acid
+- id: ascorbic-acid
+  name: Ascorbic acid
+  aliases: [vitamin C, E300]
+  category: commodity
+  description: Made from glucose via sorbitol and sorbose (Reichstein / two-step fermentation); a flour improver and antioxidant.
+  wikipedia: Ascorbic_acid
+- id: enzymes
+  name: Industrial enzymes
+  aliases: [amylase, glucose isomerase, xylanase]
+  category: commodity
+  description: Proteins made by fermenting microbes on sugar; break starch into sugars and improve dough.
+  wikipedia: Industrial_enzymes
+- id: vanadium-pentoxide
+  name: Vanadium pentoxide
+  aliases: [V2O5]
+  category: commodity
+  description: Catalyst in sulfuric acid plants; recovered mostly from vanadium-bearing steel slag.
+  wikipedia: Vanadium(V)_oxide
+- id: zeolite
+  name: Synthetic zeolites
+  category: commodity
+  description: Crystalline aluminosilicates made from sodium silicate and alumina; cracking catalysts and detergent builders.
+  wikipedia: Zeolite
+- id: toluenesulfonamide
+  name: Toluenesulfonamide
+  category: intermediate
+  description: Toluene chlorosulfonated and aminated; oxidised and cyclised to saccharin.
+  wikipedia: Saccharin
+- id: titanium-tetrachloride
+  name: Titanium tetrachloride
+  aliases: [TiCl4, "tickle"]
+  category: intermediate
+  description: Made by chlorinating titanium ores with coke; burned to TiO2 pigment or reduced to titanium metal.
+  wikipedia: Titanium_tetrachloride
+- id: vanadium-ore
+  name: Vanadium-bearing titanomagnetite
+  aliases: [vanadium ore, vanadium slag]
+  category: raw
+  description: Iron ore rich in vanadium, mined mainly in China, Russia, South Africa and Brazil; most vanadium is recovered from its steelmaking slag.
+  wikipedia: Vanadium

@@ -24,10 +24,12 @@
   for (const g of G.goods) for (const n of [g.name, ...(g.aliases || [])]) nameIndex.set(n.toLowerCase(), g.id);
 
   // Upstream: every good needed (transitively) to make id. Returns Map id -> depth.
-  function upstream(id, skip = new Set()) {
+  // stopAtElements: do not look upstream of pure elements (other than id itself).
+  function upstream(id, skip = new Set(), stopAtElements = false) {
     const depth = new Map([[id, 0]]), q = [id];
     while (q.length) {
       const cur = q.shift();
+      if (stopAtElements && cur !== id && goods.get(cur).element) continue;
       for (const r of producedBy.get(cur) || []) {
         if (!r.outputs.some(o => o.good === cur && o.role === "primary") && hasPrimaryRecipe(cur)) continue;
         for (const i of r.inputs) {
@@ -81,7 +83,8 @@
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const gname = id => goods.get(id)?.name || id;
   const glink = id => `<a href="#/good/${encodeURIComponent(id)}">${esc(gname(id))}</a>`;
-  const catPill = g => `<span class="pill cat-${g.category}${g.expansion === "unexpanded" ? " unexpanded" : ""}" title="${g.expansion === "unexpanded" ? "Not yet traced further" : ""}">${g.category}${g.expansion === "unexpanded" ? " · unexpanded" : ""}</span>`;
+  const elPill = g => g.element ? ` <span class="pill element" title="Pure chemical element — a stopping point for decomposition">${esc(g.element)}</span>` : "";
+  const catPill = g => `<span class="pill cat-${g.category}${g.expansion === "unexpanded" ? " unexpanded" : ""}" title="${g.expansion === "unexpanded" ? "Not yet traced further" : ""}">${g.category}${g.expansion === "unexpanded" ? " · unexpanded" : ""}</span>${elPill(g)}`;
   const confPill = c => `<span class="pill conf-${c}" title="Author confidence">${c} confidence</span>`;
   const finalProducts = new Set(finals.map(f => f.id));
   function parseHash() {
@@ -216,6 +219,7 @@
         <div class="stat"><b>${up.size - 1}</b>goods upstream</div>
         <div class="stat"><b>${down.size - 1}</b>goods downstream</div>
         <div class="stat"><b>${usedByFinals.length}</b>of ${finals.length} products need it</div>
+        <div class="stat" title="Recipe levels until every material input is a raw material or a pure element (deepest branch, shallowest alternative)"><b>${g.bedrock_depth ?? "–"}</b>levels to raw / element</div>
       </div>
       ${usedByFinals.length ? `<div class="small">Needed for: ${usedByFinals.map(glink).join(", ")}</div>` : ""}
       <div class="form-row small">
@@ -229,6 +233,7 @@
         <div>
           <h2>Made by</h2>
           ${g.category === "raw" ? `<p class="empty">A raw material — taken directly from nature.</p>` : ""}
+          ${g.element ? `<p class="empty">A pure element (${esc(g.element)}) — a stopping point for decomposition. How it is won from ore is shown below.</p>` : ""}
           ${!makes.length && g.category !== "raw" ? `<p class="empty">Not traced yet. This good is marked <b>unexpanded</b>.</p>` : ""}
           ${primaryMakes.length > 1 ? `<p class="small muted">${primaryMakes.length} alternative recipes.</p>` : ""}
           ${primaryMakes.map(r => recipeCard(r, id)).join("")}
@@ -457,15 +462,17 @@
     if (!g) { app.innerHTML = `<p>Unknown good <code>${esc(id)}</code>.</p>`; return; }
     const maxDepth = params.get("depth") || "4";
     const hideHubs = params.get("hubs") !== "show";
+    const stopEl = params.get("el") !== "go";
     const skip = hideHubs ? new Set(DEFAULT_HUBS.filter(h => h !== id)) : new Set();
     const lim = maxDepth === "all" ? Infinity : Number(maxDepth);
-    const up = new Map([...upstream(id, skip)].filter(([, d]) => d <= lim));
+    const up = new Map([...upstream(id, skip, stopEl)].filter(([, d]) => d <= lim));
     app.innerHTML = `<h1>Flow into ${esc(g.name)}</h1>
       <div class="graph-controls">
         <label>Good <select id="fgood">${goodOptions().filter(x => producedBy.get(x.id).length).map(x =>
           `<option value="${x.id}" ${x.id === id ? "selected" : ""}>${esc(x.name)}${x.final ? " ★" : ""}</option>`).join("")}</select></label>
         <label>Depth <select id="fdepth">${["2", "3", "4", "5", "6", "all"].map(d => `<option ${d === maxDepth ? "selected" : ""}>${d}</option>`).join("")}</select></label>
         <label><input type="checkbox" id="fhubs" ${hideHubs ? "checked" : ""}> Hide utility hubs</label>
+        <label title="Stop at pure elements such as copper, silicon or chlorine instead of tracing them back to ore"><input type="checkbox" id="fel" ${stopEl ? "checked" : ""}> Stop at elements</label>
         <div class="legend">${Object.entries(CAT_COLORS).map(([k, v]) => `<span style="color:${v}">${k}</span>`).join("")}</div>
       </div>
       <p class="small muted">Materials flow left to right, from raw materials to ${esc(g.name)}. Each band is one input of one recipe;
@@ -473,8 +480,9 @@
         Goods that feed several steps appear once, at their shortest distance.</p>
       <div class="flow-wrap"><svg id="flow"></svg></div>`;
     const go = () => setHash("flow/" + document.getElementById("fgood").value,
-      { depth: document.getElementById("fdepth").value, hubs: document.getElementById("fhubs").checked ? "" : "show" });
-    ["fgood", "fdepth", "fhubs"].forEach(x => document.getElementById(x).addEventListener("change", go));
+      { depth: document.getElementById("fdepth").value, hubs: document.getElementById("fhubs").checked ? "" : "show",
+        el: document.getElementById("fel").checked ? "" : "go" });
+    ["fgood", "fdepth", "fhubs", "fel"].forEach(x => document.getElementById(x).addEventListener("change", go));
 
     // Links between adjacent levels only (input at depth d+1 → output at depth d).
     const links = [], seenL = new Set();
@@ -529,7 +537,7 @@
     const nodes = [...up.keys()].map(n => {
       const gg = goods.get(n), last = up.get(n) === 0;
       return `<g class="fnode" data-id="${esc(n)}"><rect x="${x(n)}" y="${y.get(n)}" width="${NODEW}" height="${h(n)}" rx="2" fill="${CAT_COLORS[gg.category]}"></rect>
-        <text x="${x(n) + NODEW + 5}" y="${centre(n) + 4}"${last ? ' font-weight="600"' : ""}>${esc(gg.name)}</text></g>`;
+        <text x="${x(n) + NODEW + 5}" y="${centre(n) + 4}"${last ? ' font-weight="600"' : ""}>${esc(gg.name)}${gg.element ? ` [${esc(gg.element)}]` : ""}</text></g>`;
     }).join("");
     svg.innerHTML = paths + nodes;
     // Hover: highlight everything connected upstream and downstream of the node.
@@ -682,6 +690,12 @@
       ${ev.checked_at ? `<p class="small muted">Sources last checked ${esc(ev.checked_at)}: ${ev.edges_mentioned} of ${ev.edges_total} recipe links are mentioned in a cited source. ${esc(ev.method || "")}</p>` : `<p class="small muted">Sources have not been checked yet (run scripts/verify_sources.py).</p>`}
       <h2>Unexpanded goods (not traced further yet)</h2>
       ${unexpanded.length ? `<ul class="list">${unexpanded.map(g => `<li>${glink(g.id)} ${catPill(g)} — used in ${usedIn.get(g.id).length} recipe(s)</li>`).join("")}</ul>` : `<p class="empty">None — every non-raw good has at least one recipe.</p>`}
+      <h2>Depth to raw materials and elements</h2>
+      <p class="small muted">Recipe levels until every material input is a raw material or a pure element — deepest branch, shallowest alternative recipe; loops are skipped.
+        ${G.goods.filter(g => g.bedrock_depth == null).length ? `<b>${G.goods.filter(g => g.bedrock_depth == null).length} goods never get there.</b>` : "Every good gets there."}</p>
+      <table><tr><th>Product</th><th>Levels</th></tr>${[...finals].sort((a, b) => (b.bedrock_depth ?? 99) - (a.bedrock_depth ?? 99)).map(g =>
+        `<tr><td>${glink(g.id)}</td><td>${g.bedrock_depth ?? "never"}</td></tr>`).join("")}</table>
+      <p class="small muted">${G.goods.filter(g => g.element).length} goods are pure elements: ${G.goods.filter(g => g.element).sort((a, b) => a.element.localeCompare(b.element)).map(g => `${glink(g.id)} (${esc(g.element)})`).join(", ")}.</p>
       <h2>Low-confidence recipes</h2>
       <ul class="list">${low.map(r => `<li><a href="#/recipe/${r.id}">${esc(r.name)}</a>${r.notes ? ` <span class="small muted">— ${esc(r.notes)}</span>` : ""}</li>`).join("") || '<li class="empty">None</li>'}</ul>
       <h2>Weakest source match</h2>

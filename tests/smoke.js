@@ -13,6 +13,8 @@ const pages = {
   webfocus: "#/web?focus=pencil",
   flow: "#/flow/milk-chocolate-bar",
   flowebike: "#/flow/e-bike?depth=3",
+  flowel: "#/flow/solar-panel?depth=all&el=go",
+  element: "#/good/copper",
   search: "#/search?q=copper&mode=inputs",
   path: "#/query?type=path&a=natural-gas&b=milk-chocolate-bar",
   shared: "#/query?type=shared&ids=coffee-maker,led-bulb,bicycle",

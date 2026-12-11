@@ -13,6 +13,7 @@
   wikipedia: Tetrabromobisphenol_A
 - id: bromine
   name: Bromine
+  element: Br
   category: commodity
   description: Extracted from Dead Sea and Arkansas brines; mostly used for flame retardants.
   wikipedia: Bromine
@@ -41,13 +42,13 @@
   wikipedia: Integrated_circuit
 - id: semiconductor-process-chemicals
   name: Semiconductor process chemicals
-  aliases: [photoresist, wet chemicals, specialty gases]
+  aliases: [wet chemicals, specialty gases]
   category: commodity
   description: Ultra-pure acids, photoresists and specialty gases consumed in chip fabrication.
   wikipedia: Semiconductor_device_fabrication
 - id: passive-components
   name: Passive components
-  aliases: [resistors, capacitors, MLCC]
+  aliases: [resistors, capacitors]
   category: component
   description: Resistors and capacitors (ceramic and electrolytic) that shape voltages and currents on a board.
   wikipedia: Passivity_(engineering)
@@ -246,3 +247,43 @@
   category: component
   description: Board of power MOSFETs and a microcontroller that drives the motor from battery power; with a handlebar display.
   wikipedia: Motor_controller
+# --- deeper decomposition (round 3)
+- id: silicon-die
+  name: Processed silicon die
+  aliases: [die, bare die]
+  category: component
+  description: A finished, tested and diced piece of a processed wafer, before packaging.
+  wikipedia: Die_(integrated_circuit)
+- id: leadframe
+  name: Leadframe
+  category: component
+  description: Stamped or etched copper-alloy frame, plated with tin or silver, that carries the die and forms the pins.
+  wikipedia: Lead_frame
+- id: mold-compound
+  name: Epoxy mould compound
+  aliases: [epoxy molding compound]
+  category: intermediate
+  description: Epoxy resin filled with about 85% fused silica and a little carbon black; encapsulates chips.
+  wikipedia: Integrated_circuit_packaging
+- id: mlcc
+  name: Multilayer ceramic capacitor
+  aliases: [MLCC]
+  category: component
+  description: Hundreds of barium titanate layers interleaved with nickel electrodes; trillions are made each year.
+  wikipedia: Ceramic_capacitor
+- id: chip-resistor
+  name: Thick-film chip resistor
+  category: component
+  description: Ruthenium oxide paste printed on an alumina chip, with silver/nickel/tin terminals.
+  wikipedia: Resistor
+- id: electrolytic-capacitor
+  name: Aluminium electrolytic capacitor
+  category: component
+  description: Etched aluminium foil and paper soaked in an ethylene glycol electrolyte, rolled into an aluminium can.
+  wikipedia: Aluminum_electrolytic_capacitor
+- id: mocvd-precursors
+  name: Metal-organic precursors
+  aliases: [trimethylgallium, trimethylindium, TMGa, TMIn]
+  category: intermediate
+  description: Volatile gallium and indium compounds, made from the metals with methyl groups, that feed LED epitaxy.
+  wikipedia: Trimethylgallium

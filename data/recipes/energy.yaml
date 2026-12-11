@@ -1,16 +1,4 @@
 # Fuels, power and refinery processes.
-- id: crude-oil-refining
-  name: Crude oil refining (distillation, cracking, reforming, coking)
-  inputs:
-    material: [crude-oil, hydrogen]
-    energy: [process-heat, electricity]
-  outputs:
-    primary: [gasoline]
-    co-product: [diesel, kerosene, naphtha, lpg, heavy-fuel-oil, bitumen, petroleum-coke, lubricating-base-oil, reformate]
-    byproduct: [sulfur]
-  confidence: high
-  sources: [wp:Oil_refinery, wp:Catalytic_reforming]
-  notes: One refinery run yields a whole slate of products at once. Reformate comes from catalytic reforming of naphtha inside the refinery; sulfur is removed from fuels by hydrotreating.
 - id: lube-dewaxing
   name: Lubricating oil dewaxing
   inputs:
@@ -53,16 +41,6 @@
     byproduct: [carbon-dioxide]
   confidence: high
   sources: [wp:Process_heat]
-- id: nuclear-fuel-cycle
-  name: Uranium milling, conversion and enrichment
-  inputs:
-    material: [uranium-ore, sulfuric-acid, hydrofluoric-acid]
-    energy: [electricity]
-  outputs:
-    primary: [nuclear-fuel]
-    waste: [mine-tailings]
-  confidence: medium
-  sources: [wp:Nuclear_fuel_cycle]
 - id: coke-making
   name: Coke making (coking ovens)
   inputs:
@@ -91,7 +69,121 @@
   inputs:
     material: [natural-gas, water]
     energy: [process-heat]
+    consumable: [copper, zinc-oxide]
   outputs:
     primary: [methanol]
   confidence: high
   sources: [wp:Methanol]
+# --- deeper decomposition (round 3)
+- id: crude-distillation
+  name: Atmospheric and vacuum distillation
+  inputs:
+    material: [crude-oil]
+    energy: [process-heat]
+  outputs:
+    primary: [vacuum-gas-oil]
+    co-product: [naphtha, lpg, sour-middle-distillates, vacuum-residue]
+  confidence: high
+  sources: [wp:Oil_refinery, wp:Fractional_distillation, wp:Vacuum_distillation]
+  notes: The first step in every refinery; the cuts are then upgraded in separate units.
+- id: catalytic-reforming
+  name: Catalytic reforming
+  inputs:
+    material: [naphtha]
+    energy: [process-heat]
+    consumable: [platinum]
+  outputs:
+    primary: [reformate]
+    co-product: [hydrogen, lpg]
+  confidence: high
+  sources: [wp:Catalytic_reforming]
+  notes: Turns low-octane naphtha into aromatic-rich reformate; a refinery's main source of hydrogen.
+- id: fluid-catalytic-cracking
+  name: Fluid catalytic cracking
+  inputs:
+    material: [vacuum-gas-oil]
+    energy: [process-heat]
+    consumable: [zeolite]
+  outputs:
+    primary: [gasoline]
+    co-product: [lpg, propylene, diesel, heavy-fuel-oil]
+  confidence: high
+  sources: [wp:Fluid_catalytic_cracking]
+  notes: Refinery FCC units supply about a third of the world's propylene.
+- id: fuel-hydrotreating
+  name: Hydrotreating and sulfur recovery
+  inputs:
+    material: [sour-middle-distillates, hydrogen]
+    consumable: [catalysts]
+  outputs:
+    primary: [diesel]
+    co-product: [kerosene]
+    byproduct: [sulfur]
+  confidence: high
+  sources: [wp:Hydrodesulfurization, wp:Claus_process]
+  notes: Sulfur is stripped out as hydrogen sulfide and turned into elemental sulfur in a Claus unit — refineries are the world's largest sulfur source.
+- id: lube-hydroprocessing
+  name: Lube base oil hydrocracking and isomerisation
+  inputs:
+    material: [vacuum-gas-oil, hydrogen]
+    consumable: [platinum]
+  outputs:
+    primary: [lubricating-base-oil]
+    co-product: [diesel]
+  confidence: high
+  sources: [wp:Base_oil, wp:Hydrocracking]
+- id: delayed-coking
+  name: Delayed coking
+  inputs:
+    material: [vacuum-residue]
+    energy: [process-heat]
+  outputs:
+    primary: [petroleum-coke]
+    co-product: [naphtha, diesel, lpg]
+  confidence: high
+  sources: [wp:Delayed_coker, wp:Petroleum_coke]
+- id: bitumen-production
+  name: Bitumen blowing
+  inputs:
+    material: [vacuum-residue, air]
+  outputs:
+    primary: [bitumen]
+  confidence: high
+  sources: [wp:Bitumen]
+- id: fuel-oil-blending
+  name: Residual fuel oil blending
+  inputs:
+    material: [vacuum-residue, sour-middle-distillates]
+  outputs:
+    primary: [heavy-fuel-oil]
+  confidence: high
+  sources: [wp:Fuel_oil]
+- id: uranium-milling
+  name: Uranium mining and milling
+  inputs:
+    material: [uranium-ore, sulfuric-acid, ammonia]
+    energy: [electricity]
+  outputs:
+    primary: [yellowcake]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Uranium_mining, wp:Yellowcake]
+  notes: Nearly half of uranium is now mined by in-situ leaching (Kazakhstan), pumping acid through the ore body.
+- id: uranium-conversion
+  name: Conversion to UF6
+  inputs:
+    material: [yellowcake, hydrofluoric-acid, fluorine, hydrogen]
+  outputs:
+    primary: [uranium-hexafluoride]
+  confidence: high
+  sources: [wp:Uranium_hexafluoride, wp:Nuclear_fuel_cycle]
+- id: enrichment-fuel-fabrication
+  name: Centrifuge enrichment and fuel fabrication
+  inputs:
+    material: [uranium-hexafluoride]
+    energy: [electricity]
+  outputs:
+    primary: [nuclear-fuel]
+    byproduct: [depleted-uranium]
+  confidence: high
+  sources: [wp:Enriched_uranium, wp:Nuclear_fuel]

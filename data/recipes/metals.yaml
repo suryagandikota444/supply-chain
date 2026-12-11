@@ -1,15 +1,4 @@
 # Mining, smelting, refining and metal forming.
-- id: blast-furnace
-  name: Blast furnace ironmaking
-  inputs:
-    material: [iron-ore, coke, limestone, air]
-    energy: [process-heat]
-  outputs:
-    primary: [pig-iron]
-    co-product: [slag]
-    byproduct: [carbon-dioxide]
-  confidence: high
-  sources: [wp:Blast_furnace, usgs:Iron_Ore]
 - id: basic-oxygen-steelmaking
   name: Basic oxygen steelmaking
   inputs:
@@ -71,14 +60,6 @@
     co-product: [slag]
   confidence: high
   sources: [wp:Ferrochrome, usgs:Chromium]
-- id: chromium-metal-production
-  name: Chromium metal production (aluminothermic)
-  inputs:
-    material: [chromite, aluminium, soda-ash]
-  outputs:
-    primary: [chromium]
-  confidence: medium
-  sources: [wp:Chromium, usgs:Chromium]
 - id: manganese-smelting
   name: Manganese alloy smelting and electrolysis
   inputs:
@@ -89,30 +70,6 @@
     co-product: [slag]
   confidence: high
   sources: [wp:Ferromanganese, usgs:Manganese]
-- id: copper-ore-flotation
-  name: Copper ore milling and flotation
-  inputs:
-    material: [copper-ore, water]
-    energy: [electricity]
-  outputs:
-    primary: [copper-concentrate]
-    co-product: [molybdenum, cobalt]
-    waste: [mine-tailings]
-  confidence: high
-  sources: [wp:Copper_extraction, wp:Froth_flotation, usgs:Copper]
-  notes: Molybdenite is floated off porphyry copper ores; in the DR Congo copper belt cobalt is recovered alongside copper.
-- id: copper-smelting-refining
-  name: Copper smelting and electrorefining
-  inputs:
-    material: [copper-concentrate, oxygen]
-    energy: [electricity]
-  outputs:
-    primary: [copper]
-    co-product: [sulfuric-acid, anode-slimes]
-    waste: [slag]
-  confidence: high
-  sources: [wp:Copper_extraction, usgs:Copper]
-  notes: Sulfur dioxide from the smelter is captured as sulfuric acid — a big global acid source.
 - id: anode-slime-refining
   name: Precious metal recovery from anode slimes
   inputs:
@@ -122,17 +79,6 @@
     co-product: [gold]
   confidence: high
   sources: [wp:Anode_slime]
-- id: gold-mining
-  name: Gold mining and cyanide leaching
-  inputs:
-    material: [gold-ore, water, lime]
-    energy: [electricity, diesel]
-  outputs:
-    primary: [gold]
-    co-product: [silver]
-    waste: [mine-tailings]
-  confidence: high
-  sources: [wp:Gold_mining, usgs:Gold]
 - id: copper-wire-drawing
   name: Copper rod casting and wire drawing
   inputs:
@@ -163,15 +109,6 @@
   confidence: high
   sources: [wp:Bayer_process, wp:Red_mud, usgs:Bauxite_and_Alumina, usgs:Gallium]
   notes: Gallium is recovered from the circulating Bayer liquor — almost all gallium is a byproduct of alumina.
-- id: anode-baking
-  name: Carbon anode baking
-  inputs:
-    material: [petroleum-coke, coal-tar]
-    energy: [process-heat]
-  outputs:
-    primary: [carbon-anode]
-  confidence: high
-  sources: [wp:Hall–Héroult_process]
 - id: aluminium-fluoride-production
   name: Aluminium fluoride production
   inputs:
@@ -251,18 +188,6 @@
     byproduct: [carbon-dioxide]
   confidence: high
   sources: [wp:Magnesium_oxide, usgs:Magnesium_Compounds]
-- id: zinc-roasting-electrowinning
-  name: Zinc roasting, leaching and electrowinning
-  inputs:
-    material: [zinc-ore]
-    energy: [electricity]
-  outputs:
-    primary: [zinc]
-    co-product: [sulfuric-acid, indium]
-    byproduct: [cadmium]
-  confidence: high
-  sources: [wp:Zinc_smelting, usgs:Zinc, usgs:Indium]
-  notes: Indium, germanium and cadmium are recovered from zinc refinery residues.
 - id: zinc-oxide-production
   name: Zinc oxide production (French process)
   inputs:
@@ -280,28 +205,6 @@
     primary: [brass]
   confidence: high
   sources: [wp:Brass]
-- id: tin-smelting
-  name: Tin smelting
-  inputs:
-    material: [tin-ore, coke]
-    energy: [process-heat]
-  outputs:
-    primary: [tin]
-    waste: [slag]
-  confidence: high
-  sources: [wp:Tin, usgs:Tin]
-- id: nickel-processing
-  name: Nickel smelting and refining (incl. HPAL)
-  inputs:
-    material: [nickel-ore, sulfuric-acid, coal]
-    energy: [electricity]
-  outputs:
-    primary: [nickel]
-    co-product: [cobalt, platinum-group-metals]
-    waste: [mine-tailings]
-  confidence: high
-  sources: [wp:Nickel, usgs:Nickel, usgs:Cobalt]
-  notes: Laterite ore is leached with sulfuric acid at high pressure (HPAL); sulfide ores (e.g. Norilsk, Sudbury) also yield platinum group metals.
 - id: nickel-sulfate-production
   name: Nickel sulfate crystallisation
   inputs:
@@ -313,7 +216,7 @@
 - id: cobalt-sulfate-production
   name: Cobalt sulfate refining
   inputs:
-    material: [cobalt, sulfuric-acid]
+    material: [cobalt-hydroxide, sulfuric-acid]
   outputs:
     primary: [cobalt-sulfate]
   confidence: high
@@ -337,16 +240,6 @@
   confidence: high
   sources: [wp:Lithium, usgs:Lithium]
   notes: Brine is concentrated in solar ponds for 12–18 months; potassium salts precipitate along the way.
-- id: spodumene-refining
-  name: Spodumene roasting and refining
-  inputs:
-    material: [spodumene, sulfuric-acid, lime, sodium-hydroxide]
-    energy: [process-heat]
-  outputs:
-    primary: [lithium-hydroxide]
-    byproduct: [gypsum]
-  confidence: high
-  sources: [wp:Spodumene, usgs:Lithium]
 - id: lithium-hydroxide-conversion
   name: Lithium carbonate to hydroxide conversion
   inputs:
@@ -364,50 +257,7 @@
     primary: [nichrome]
   confidence: high
   sources: [wp:Nichrome]
-- id: rare-earth-separation
-  name: Rare earth mining and solvent-extraction separation
-  inputs:
-    material: [rare-earth-ore, sulfuric-acid, hydrochloric-acid]
-    energy: [electricity]
-  outputs:
-    primary: [rare-earth-oxides]
-    waste: [mine-tailings]
-  confidence: high
-  sources: [wp:Rare-earth_element, usgs:Rare_Earths]
-- id: pgm-mining
-  name: Platinum group metal mining
-  inputs:
-    material: [nickel-ore]
-    energy: [electricity]
-  outputs:
-    primary: [platinum-group-metals]
-    co-product: [nickel]
-  confidence: medium
-  sources: [wp:Platinum_group, usgs:Platinum-Group_Metals]
 # --- added with products 11–20
-- id: neodymium-electrolysis
-  name: Rare earth molten-salt electrolysis
-  inputs:
-    material: [rare-earth-oxides, hydrofluoric-acid]
-    energy: [electricity]
-    consumable: [graphite-electrode]
-  outputs:
-    primary: [neodymium]
-    byproduct: [carbon-dioxide]
-  confidence: medium
-  sources: [wp:Neodymium, usgs:Rare_Earths]
-  notes: Neodymium-praseodymium oxide is reduced in a fluoride salt bath; almost all capacity is in China.
-- id: magnet-sintering
-  name: NdFeB magnet sintering
-  inputs:
-    material: [neodymium, steel-scrap, boric-acid, rare-earth-oxides, nickel]
-    energy: [electricity]
-    consumable: [argon]
-  outputs:
-    primary: [ndfeb-magnet]
-  confidence: medium
-  sources: [wp:Neodymium_magnet]
-  notes: Pure iron and ferroboron are melted with Nd(Pr) and a little dysprosium (a heavy rare earth), milled to powder, aligned in a magnetic field, sintered and nickel-plated. Steel scrap stands in for the electrolytic iron here.
 - id: electrical-steel-rolling
   name: Electrical steel rolling and coating
   inputs:
@@ -417,3 +267,369 @@
     primary: [electrical-steel]
   confidence: high
   sources: [wp:Electrical_steel]
+# --- deeper decomposition (round 3)
+- id: iron-ore-pelletising
+  name: Iron ore concentration and pelletising
+  inputs:
+    material: [iron-ore, bentonite, limestone, water]
+    energy: [process-heat, electricity]
+  outputs:
+    primary: [iron-ore-pellets]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Pelletizing, usgs:Iron_Ore]
+- id: blast-furnace
+  name: Blast furnace ironmaking
+  inputs:
+    material: [iron-ore-pellets, iron-ore, coke, limestone, air]
+    energy: [process-heat]
+  outputs:
+    primary: [pig-iron]
+    co-product: [slag]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Blast_furnace, usgs:Iron_Ore]
+  notes: Fed with pellets and sintered lump ore; slag is sold to cement makers.
+- id: sodium-dichromate-production
+  name: Chromite oxidative roasting
+  inputs:
+    material: [chromite, soda-ash, air, sulfuric-acid]
+    energy: [process-heat]
+  outputs:
+    primary: [sodium-dichromate]
+    byproduct: [carbon-dioxide]
+    waste: [slag]
+  confidence: high
+  sources: [wp:Sodium_dichromate]
+- id: chromium-oxide-production
+  name: Dichromate reduction to chromium oxide
+  inputs:
+    material: [sodium-dichromate, sulfur]
+    energy: [process-heat]
+  outputs:
+    primary: [chromium-oxide]
+    byproduct: [sodium-sulfate]
+  confidence: high
+  sources: ["wp:Chromium(III)_oxide"]
+- id: chromium-metal-production
+  name: Aluminothermic chromium reduction
+  inputs:
+    material: [chromium-oxide, aluminium]
+  outputs:
+    primary: [chromium]
+    byproduct: [alumina]
+  confidence: high
+  sources: [wp:Chromium, usgs:Chromium, wp:Aluminothermic_reaction]
+- id: copper-ore-flotation
+  name: Copper ore milling and flotation
+  inputs:
+    material: [copper-ore, water]
+    energy: [electricity]
+  outputs:
+    primary: [copper-concentrate]
+    co-product: [molybdenite-concentrate]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Copper_extraction, wp:Froth_flotation, usgs:Copper]
+- id: copper-flash-smelting
+  name: Copper flash smelting
+  inputs:
+    material: [copper-concentrate, oxygen, silica-sand]
+    energy: [process-heat]
+  outputs:
+    primary: [copper-matte]
+    co-product: [sulfuric-acid]
+    waste: [slag]
+  confidence: high
+  sources: [wp:Copper_extraction, wp:Flash_smelting]
+  notes: Sulfur dioxide from the smelter is captured as sulfuric acid — a big global acid source.
+- id: copper-converting
+  name: Matte converting
+  inputs:
+    material: [copper-matte, air, silica-sand]
+  outputs:
+    primary: [blister-copper]
+    co-product: [sulfuric-acid]
+    waste: [slag]
+  confidence: high
+  sources: [wp:Blister_copper, wp:Copper_extraction]
+- id: copper-fire-refining
+  name: Fire refining and anode casting
+  inputs:
+    material: [blister-copper, natural-gas]
+  outputs:
+    primary: [copper-anode]
+  confidence: high
+  sources: [wp:Copper_extraction]
+- id: copper-electrorefining
+  name: Copper electrorefining
+  inputs:
+    material: [copper-anode, sulfuric-acid]
+    energy: [electricity]
+  outputs:
+    primary: [copper]
+    co-product: [anode-slimes]
+  confidence: high
+  sources: [wp:Copper_extraction, usgs:Copper, wp:Anode_slime]
+- id: copper-cobalt-leaching
+  name: Copper–cobalt ore leaching and SX-EW
+  inputs:
+    material: [copper-ore, sulfuric-acid, lime, sodium-hydroxide]
+    energy: [electricity]
+  outputs:
+    primary: [copper]
+    co-product: [cobalt-hydroxide]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Cobalt, usgs:Cobalt, wp:Copper_extraction]
+  notes: Oxide ores of the Congo copper belt. Copper is electrowon; cobalt is precipitated as hydroxide with lime or magnesia.
+- id: cobalt-electrowinning
+  name: Cobalt refining and electrowinning
+  inputs:
+    material: [cobalt-hydroxide, sulfuric-acid]
+    energy: [electricity]
+  outputs:
+    primary: [cobalt]
+  confidence: high
+  sources: [wp:Cobalt, usgs:Cobalt]
+- id: molybdenite-roasting
+  name: Molybdenite roasting
+  inputs:
+    material: [molybdenite-concentrate, air]
+    energy: [process-heat]
+  outputs:
+    primary: [molybdenum-oxide]
+    co-product: [sulfuric-acid]
+  confidence: high
+  sources: [wp:Molybdenum, usgs:Molybdenum]
+- id: molybdenum-reduction
+  name: Hydrogen reduction to molybdenum metal
+  inputs:
+    material: [molybdenum-oxide, ammonia, hydrogen]
+    energy: [electricity]
+  outputs:
+    primary: [molybdenum]
+  confidence: high
+  sources: [wp:Molybdenum]
+  notes: The oxide is purified via ammonium molybdate, then reduced in hydrogen. Most steelmakers add roasted oxide or ferromolybdenum directly.
+- id: gold-mining
+  name: Gold mining and cyanide leaching (carbon-in-pulp)
+  inputs:
+    material: [gold-ore, water, lime, sodium-cyanide]
+    energy: [electricity, diesel]
+    consumable: [activated-carbon]
+  outputs:
+    primary: [gold-dore]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Gold_mining, wp:Gold_cyanidation, usgs:Gold]
+- id: gold-refining
+  name: Gold refining (Miller chlorination and Wohlwill electrolysis)
+  inputs:
+    material: [gold-dore, chlorine, hydrochloric-acid]
+    energy: [electricity]
+  outputs:
+    primary: [gold]
+    co-product: [silver]
+  confidence: high
+  sources: [wp:Miller_process, wp:Wohlwill_process]
+- id: anode-baking
+  name: Carbon anode baking
+  inputs:
+    material: [petroleum-coke, coal-tar-pitch]
+    energy: [process-heat]
+  outputs:
+    primary: [carbon-anode]
+  confidence: high
+  sources: [wp:Hall–Héroult_process, wp:Pitch_(resin)]
+- id: zinc-flotation
+  name: Lead–zinc ore milling and flotation
+  inputs:
+    material: [zinc-ore, water]
+    energy: [electricity]
+  outputs:
+    primary: [zinc-concentrate]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Sphalerite, wp:Froth_flotation, usgs:Zinc]
+- id: zinc-roasting
+  name: Zinc concentrate roasting
+  inputs:
+    material: [zinc-concentrate, air]
+  outputs:
+    primary: [zinc-calcine]
+    co-product: [sulfuric-acid]
+  confidence: high
+  sources: [wp:Zinc_smelting]
+- id: zinc-leach-electrowinning
+  name: Zinc leaching and electrowinning
+  inputs:
+    material: [zinc-calcine, sulfuric-acid, zinc]
+    energy: [electricity]
+  outputs:
+    primary: [zinc]
+    co-product: [indium, cadmium]
+    waste: [iron-sulfate]
+  confidence: high
+  sources: [wp:Zinc_smelting, usgs:Zinc, usgs:Indium]
+  notes: Zinc dust cements out cadmium and other impurities before electrowinning; indium and germanium are recovered from the residues. Iron leaves as jarosite or goethite residue.
+- id: tin-concentration
+  name: Tin ore gravity concentration
+  inputs:
+    material: [tin-ore, water]
+    energy: [diesel]
+  outputs:
+    primary: [tin-concentrate]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Cassiterite, usgs:Tin]
+- id: tin-smelting
+  name: Tin smelting
+  inputs:
+    material: [tin-concentrate, coke, limestone]
+    energy: [process-heat]
+  outputs:
+    primary: [tin]
+    waste: [slag]
+  confidence: high
+  sources: [wp:Tin, usgs:Tin]
+- id: nickel-hpal
+  name: High-pressure acid leaching of laterite
+  inputs:
+    material: [nickel-ore, sulfuric-acid, limestone]
+    energy: [process-heat]
+  outputs:
+    primary: [mixed-hydroxide-precipitate]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:High_pressure_acid_leach, usgs:Nickel]
+- id: mhp-refining
+  name: MHP refining to battery sulfates
+  inputs:
+    material: [mixed-hydroxide-precipitate, sulfuric-acid]
+  outputs:
+    primary: [nickel-sulfate]
+    co-product: [cobalt-sulfate]
+  confidence: high
+  sources: [wp:Nickel(II)_sulfate, usgs:Cobalt]
+- id: nickel-sulfide-flotation
+  name: Nickel sulfide ore flotation
+  inputs:
+    material: [nickel-ore, water]
+    energy: [electricity]
+  outputs:
+    primary: [nickel-concentrate]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Nickel, usgs:Nickel]
+- id: nickel-smelting
+  name: Nickel flash smelting and converting
+  inputs:
+    material: [nickel-concentrate, oxygen, silica-sand]
+    energy: [process-heat]
+  outputs:
+    primary: [nickel-matte]
+    co-product: [sulfuric-acid]
+    waste: [slag]
+  confidence: high
+  sources: [wp:Nickel, wp:Matte_(metallurgy)]
+- id: nickel-matte-refining
+  name: Nickel matte refining
+  inputs:
+    material: [nickel-matte, chlorine, hydrogen]
+    energy: [electricity]
+  outputs:
+    primary: [nickel]
+    co-product: [cobalt, copper, pgm-concentrate]
+  confidence: high
+  sources: [wp:Nickel, wp:Mond_process, usgs:Platinum-Group_Metals]
+  notes: Matte is leached (chlorine or sulfate) and electrowon, or turned to nickel carbonyl and decomposed (Mond process).
+- id: pgm-ore-concentration
+  name: PGM ore milling, flotation and smelting
+  inputs:
+    material: [pgm-ore, water]
+    energy: [electricity]
+  outputs:
+    primary: [pgm-concentrate]
+    co-product: [nickel, copper]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Bushveld_Igneous_Complex, usgs:Platinum-Group_Metals]
+- id: pgm-refining
+  name: Precious metal refining
+  inputs:
+    material: [pgm-concentrate, hydrochloric-acid, chlorine]
+    energy: [electricity]
+  outputs:
+    primary: [platinum]
+    co-product: [palladium, rhodium, ruthenium, gold]
+  confidence: high
+  sources: [wp:Platinum_group, wp:Platinum, usgs:Platinum-Group_Metals]
+- id: spodumene-concentration
+  name: Spodumene dense-media separation and flotation
+  inputs:
+    material: [spodumene, water]
+    energy: [electricity, diesel]
+  outputs:
+    primary: [spodumene-concentrate]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Spodumene, usgs:Lithium]
+- id: spodumene-refining
+  name: Spodumene roasting and refining
+  inputs:
+    material: [spodumene-concentrate, sulfuric-acid, lime, sodium-hydroxide]
+    energy: [process-heat]
+  outputs:
+    primary: [lithium-hydroxide]
+    byproduct: [sodium-sulfate]
+    waste: [gypsum]
+  confidence: high
+  sources: [wp:Spodumene, usgs:Lithium]
+- id: rare-earth-beneficiation
+  name: Rare earth ore mining and flotation
+  inputs:
+    material: [rare-earth-ore, water]
+    energy: [electricity]
+  outputs:
+    primary: [rare-earth-concentrate]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Bastnäsite, usgs:Rare_Earths]
+  notes: At Bayan Obo, rare earths are mined together with iron ore.
+- id: rare-earth-separation
+  name: Acid cracking and solvent-extraction separation
+  inputs:
+    material: [rare-earth-concentrate, sulfuric-acid, hydrochloric-acid, sodium-hydroxide]
+    consumable: [solvents]
+    energy: [electricity]
+  outputs:
+    primary: [ndpr-oxide]
+    co-product: [cerium-oxide, yttrium-oxide, dysprosium-oxide]
+    waste: [mine-tailings]
+  confidence: high
+  sources: [wp:Rare-earth_element, usgs:Rare_Earths]
+  notes: Hundreds of mixer-settler stages separate elements that are chemically almost identical. Cerium is over-produced relative to demand — the "balance problem".
+- id: neodymium-electrolysis
+  name: Rare earth molten-salt electrolysis
+  inputs:
+    material: [ndpr-oxide, lithium-fluoride, hydrofluoric-acid]
+    energy: [electricity]
+    consumable: [graphite-electrode]
+  outputs:
+    primary: [neodymium]
+    byproduct: [carbon-dioxide]
+  confidence: medium
+  sources: [wp:Neodymium, usgs:Rare_Earths]
+  notes: NdPr oxide is reduced in a fluoride salt bath; almost all capacity is in China.
+- id: magnet-sintering
+  name: NdFeB magnet sintering
+  inputs:
+    material: [neodymium, steel-scrap, boric-acid, dysprosium-oxide, nickel]
+    energy: [electricity]
+    consumable: [argon]
+  outputs:
+    primary: [ndfeb-magnet]
+  confidence: medium
+  sources: [wp:Neodymium_magnet]
+  notes: Pure iron and ferroboron are melted with Nd(Pr) and a little dysprosium, milled to powder, aligned in a magnetic field, sintered and nickel-plated. Steel scrap stands in for the electrolytic iron here.

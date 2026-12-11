@@ -274,12 +274,12 @@
 - id: caffeine-synthesis
   name: Synthetic caffeine production
   inputs:
-    material: [urea, acetic-acid, chlorine, methanol, ammonia]
+    material: [urea, methylamine, chloroacetic-acid, sodium-cyanide, acetic-acid]
   outputs:
     primary: [caffeine]
-  confidence: low
+  confidence: medium
   sources: [wp:Caffeine]
-  notes: Alternative route, mostly in China and India; built from dimethylurea (urea + methylamine) and cyanoacetic acid (from chloroacetic acid).
+  notes: Alternative route, mostly in China and India. Dimethylurea (urea + methylamine) is condensed with cyanoacetic acid (chloroacetic acid + sodium cyanide), using acetic anhydride, then ring-closed and methylated.
 - id: rennet-fermentation
   name: Fermentation-produced chymosin
   inputs:
@@ -320,7 +320,7 @@
 - id: hfcs-production
   name: Starch hydrolysis and isomerisation (HFCS)
   inputs:
-    material: [starch, water, food-additives]
+    material: [glucose, enzymes]
     consumable: [activated-carbon]
     energy: [process-heat]
   outputs:
@@ -370,8 +370,8 @@
 - id: sorbitol-production
   name: Glucose hydrogenation to sorbitol
   inputs:
-    material: [starch, hydrogen]
-    consumable: [catalysts]
+    material: [glucose, hydrogen]
+    consumable: [nickel]
   outputs:
     primary: [sorbitol]
   confidence: high
@@ -379,9 +379,9 @@
 - id: saccharin-synthesis
   name: Saccharin synthesis
   inputs:
-    material: [reformate, sulfuric-acid, chlorine, ammonia, sodium-hydroxide]
+    material: [toluenesulfonamide, oxygen, sodium-hydroxide]
   outputs:
     primary: [saccharin]
-  confidence: low
+  confidence: medium
   sources: [wp:Saccharin]
-  notes: Remsen–Fahlberg route from toluene (a reformate aromatic); the Maumee route starts from phthalic anhydride.
+  notes: "Remsen–Fahlberg route: toluenesulfonamide is oxidised and cyclised; the Maumee route starts from phthalic anhydride."

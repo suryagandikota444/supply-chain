@@ -59,6 +59,7 @@
 - id: chromium
   name: Chromium metal
   category: commodity
+  element: Cr
   description: Pure chromium for superalloys and nichrome heating wire.
   wikipedia: Chromium
 - id: manganese-ore
@@ -69,12 +70,14 @@
 - id: manganese
   name: Manganese
   aliases: [ferromanganese, electrolytic manganese]
+  element: Mn
   category: commodity
   description: Alloying element for steel and aluminium can stock.
   wikipedia: Manganese
 - id: molybdenum
   name: Molybdenum
   category: commodity
+  element: Mo
   description: Alloying metal for high-strength steels; mostly a byproduct of copper mining.
   wikipedia: Molybdenum
 - id: bauxite
@@ -115,6 +118,7 @@
 - id: aluminium
   name: Aluminium
   aliases: [aluminum, Al]
+  element: Al
   category: commodity
   description: Light, corrosion-resistant metal smelted from alumina with large amounts of electricity.
   wikipedia: Aluminium
@@ -149,6 +153,7 @@
   wikipedia: Extrusion
 - id: magnesium
   name: Magnesium
+  element: Mg
   category: commodity
   description: Light metal mostly made in China by the Pidgeon process; alloyed into aluminium.
   wikipedia: Magnesium
@@ -187,6 +192,7 @@
 - id: copper
   name: Copper
   aliases: [copper cathode, Cu]
+  element: Cu
   category: commodity
   description: Electrorefined 99.99% copper cathode; wire, foil, pipes and alloys.
   wikipedia: Copper
@@ -208,6 +214,7 @@
   wikipedia: Anode_slime
 - id: gold
   name: Gold
+  element: Au
   category: commodity
   description: Precious metal; fine bonding wires in LED and chip packages.
   wikipedia: Gold
@@ -218,6 +225,7 @@
   wikipedia: Gold_mining
 - id: silver
   name: Silver
+  element: Ag
   category: commodity
   description: Precious metal, mostly a byproduct of lead, zinc and copper mining; used in solder and electronics.
   wikipedia: Silver
@@ -229,6 +237,7 @@
   wikipedia: Sphalerite
 - id: zinc
   name: Zinc
+  element: Zn
   category: commodity
   description: Metal for galvanising steel, brass and zinc oxide.
   wikipedia: Zinc
@@ -239,6 +248,7 @@
   wikipedia: Zinc_oxide
 - id: indium
   name: Indium
+  element: In
   category: commodity
   description: Rare metal recovered from zinc refining; alloyed into gallium nitride to make blue LEDs.
   wikipedia: Indium
@@ -255,6 +265,7 @@
   wikipedia: Cassiterite
 - id: tin
   name: Tin
+  element: Sn
   category: commodity
   description: Soft metal; most of it goes into electronics solder.
   wikipedia: Tin
@@ -267,6 +278,7 @@
 - id: nickel
   name: Nickel
   aliases: [class 1 nickel]
+  element: Ni
   category: commodity
   description: Metal for stainless steel, plating, nichrome and battery cathodes.
   wikipedia: Nickel
@@ -277,6 +289,7 @@
   wikipedia: Nickel(II)_sulfate
 - id: cobalt
   name: Cobalt
+  element: Co
   category: commodity
   description: Mostly a byproduct of copper (DRC) and nickel mining; used in battery cathodes and superalloys.
   wikipedia: Cobalt
@@ -299,7 +312,7 @@
   name: Spodumene
   aliases: [hard-rock lithium]
   category: raw
-  description: Lithium-bearing hard-rock mineral, mined mostly in Australia.
+  description: Lithium-bearing hard-rock ore, mined mostly in Australia.
   wikipedia: Spodumene
 - id: lithium-carbonate
   name: Lithium carbonate
@@ -319,6 +332,7 @@
   wikipedia: Nichrome
 - id: gallium
   name: Gallium
+  element: Ga
   category: commodity
   description: Byproduct of alumina refining (from bauxite); base metal of the LED chip.
   wikipedia: Gallium
@@ -328,18 +342,6 @@
   category: raw
   description: Ores containing the 17 rare earth elements; China dominates mining and separation.
   wikipedia: Rare-earth_element
-- id: rare-earth-oxides
-  name: Separated rare earth oxides
-  aliases: [yttrium oxide, cerium oxide]
-  category: commodity
-  description: Individual rare earth oxides (yttrium, cerium, neodymium …) after solvent extraction.
-  wikipedia: Rare-earth_element
-- id: platinum-group-metals
-  name: Platinum group metals
-  aliases: [platinum, palladium, PGMs]
-  category: commodity
-  description: Platinum, palladium and relatives; catalysts. Mined mainly in South Africa and Russia, often with nickel.
-  wikipedia: Platinum_group
 - id: iron-sulfate
   name: Ferrous sulfate
   aliases: [copperas]
@@ -350,6 +352,7 @@
 - id: neodymium
   name: Neodymium metal
   aliases: [NdPr metal]
+  element: Nd
   category: commodity
   description: Rare earth metal reduced from oxide by molten-salt electrolysis; the key ingredient of strong permanent magnets.
   wikipedia: Neodymium
@@ -365,3 +368,159 @@
   category: commodity
   description: Steel with about 3% silicon, rolled thin and coated; stacked into motor and transformer cores.
   wikipedia: Electrical_steel
+# --- deeper decomposition (round 3)
+- id: iron-ore-pellets
+  name: Iron ore pellets
+  category: intermediate
+  description: Fine iron ore concentrate rolled with bentonite and limestone into balls and fired; the main blast-furnace and DRI feed.
+  wikipedia: Pelletizing
+- id: copper-matte
+  name: Copper matte
+  category: intermediate
+  description: Molten copper–iron sulfide (50–70% Cu) from flash smelting of concentrate.
+  wikipedia: Matte_(metallurgy)
+- id: blister-copper
+  name: Blister copper
+  category: intermediate
+  description: About 99% copper after the converter blows the sulfur and iron out of matte.
+  wikipedia: Blister_copper
+- id: copper-anode
+  name: Copper anode
+  category: intermediate
+  description: Fire-refined copper cast into slabs for electrorefining.
+  wikipedia: Copper_extraction
+- id: molybdenite-concentrate
+  name: Molybdenite concentrate
+  category: intermediate
+  description: Molybdenum sulfide floated from copper ore (or mined on its own).
+  wikipedia: Molybdenite
+- id: molybdenum-oxide
+  name: Technical molybdenum oxide
+  aliases: [MoO3, roasted moly concentrate]
+  category: commodity
+  description: Roasted molybdenite; added directly to steel or reduced to metal.
+  wikipedia: Molybdenum_trioxide
+- id: cobalt-hydroxide
+  name: Cobalt hydroxide
+  category: intermediate
+  description: The main traded form of Congolese cobalt, precipitated from copper–cobalt leach solutions.
+  wikipedia: Cobalt(II)_hydroxide
+- id: mixed-hydroxide-precipitate
+  name: Mixed hydroxide precipitate
+  aliases: [MHP]
+  category: intermediate
+  description: Nickel–cobalt hydroxide made by high-pressure acid leaching of laterite ore, mostly in Indonesia.
+  wikipedia: High_pressure_acid_leach
+- id: nickel-concentrate
+  name: Nickel sulfide concentrate
+  category: intermediate
+  description: Floated from sulfide nickel ore (Sudbury, Norilsk, Western Australia).
+  wikipedia: Nickel
+- id: nickel-matte
+  name: Nickel matte
+  category: intermediate
+  description: Nickel–copper sulfide from smelting concentrate; refined to nickel, cobalt and platinum group metals.
+  wikipedia: Matte_(metallurgy)
+- id: pgm-ore
+  name: Platinum group metal ore
+  aliases: [UG2 reef, Merensky reef]
+  category: raw
+  description: Chromite-rich reefs of the Bushveld Complex (South Africa) hold most of the world's platinum.
+  wikipedia: Bushveld_Igneous_Complex
+- id: pgm-concentrate
+  name: PGM concentrate
+  category: intermediate
+  description: Smelted and leached platinum group metal residue sent to a precious metal refinery.
+  wikipedia: Platinum_group
+- id: platinum
+  name: Platinum
+  element: Pt
+  category: commodity
+  description: Catalyst metal for reforming, nitric acid and car exhaust; about 70% comes from South Africa.
+  wikipedia: Platinum
+- id: palladium
+  name: Palladium
+  element: Pd
+  category: commodity
+  description: Catalyst metal (hydrogenation, car exhaust, hydrogen peroxide); MLCC electrodes in older parts.
+  wikipedia: Palladium
+- id: rhodium
+  name: Rhodium
+  element: Rh
+  category: commodity
+  description: Rarest PGM; catalyst for acetic acid, oxo alcohols and car exhaust.
+  wikipedia: Rhodium
+- id: ruthenium
+  name: Ruthenium
+  element: Ru
+  category: commodity
+  description: PGM used as ruthenium oxide in thick-film chip resistors and hard-disk platters.
+  wikipedia: Ruthenium
+- id: zinc-concentrate
+  name: Zinc concentrate
+  aliases: [sphalerite concentrate]
+  category: intermediate
+  description: Zinc sulfide floated from mixed lead–zinc ores.
+  wikipedia: Sphalerite
+- id: zinc-calcine
+  name: Zinc calcine
+  category: intermediate
+  description: Zinc oxide made by roasting concentrate; leached in sulfuric acid.
+  wikipedia: Zinc_smelting
+- id: tin-concentrate
+  name: Tin concentrate
+  aliases: [cassiterite concentrate]
+  category: intermediate
+  description: Cassiterite separated by gravity from alluvial or hard-rock tin ore.
+  wikipedia: Cassiterite
+- id: gold-dore
+  name: Gold doré
+  category: intermediate
+  description: Gold–silver bars poured at the mine and sent to a refinery.
+  wikipedia: Doré_bar
+- id: spodumene-concentrate
+  name: Spodumene concentrate
+  aliases: [SC6]
+  category: intermediate
+  description: About 6% Li2O concentrate made by dense-media separation and flotation; shipped mostly from Australia to China.
+  wikipedia: Spodumene
+- id: rare-earth-concentrate
+  name: Rare earth concentrate
+  aliases: [bastnäsite concentrate, monazite concentrate]
+  category: intermediate
+  description: Mineral concentrate floated from rare earth ore (e.g. Bayan Obo, Mountain Pass).
+  wikipedia: Bastnäsite
+- id: ndpr-oxide
+  name: NdPr oxide
+  aliases: [neodymium oxide, praseodymium oxide]
+  category: commodity
+  description: Neodymium–praseodymium oxide separated by solvent extraction; the feed for magnet metal.
+  wikipedia: Neodymium(III)_oxide
+- id: dysprosium-oxide
+  name: Dysprosium oxide
+  category: commodity
+  description: Heavy rare earth added to magnets for heat resistance; mostly from ionic clays in southern China and Myanmar.
+  wikipedia: Dysprosium(III)_oxide
+- id: yttrium-oxide
+  name: Yttrium oxide
+  aliases: [yttria]
+  category: commodity
+  description: Host for YAG phosphor and stabiliser for zirconia ceramics.
+  wikipedia: Yttrium(III)_oxide
+- id: cerium-oxide
+  name: Cerium oxide
+  aliases: [ceria]
+  category: commodity
+  description: The most abundant rare earth; glass polishing powder and the activator in YAG:Ce phosphor.
+  wikipedia: Cerium(IV)_oxide
+- id: sodium-dichromate
+  name: Sodium dichromate
+  category: intermediate
+  description: Made by roasting chromite with soda ash; the root of most chromium chemicals.
+  wikipedia: Sodium_dichromate
+- id: chromium-oxide
+  name: Chromium(III) oxide
+  aliases: [chrome oxide green]
+  category: intermediate
+  description: Reduced from sodium dichromate; feed for aluminothermic chromium metal and a green pigment.
+  wikipedia: Chromium(III)_oxide

@@ -22,16 +22,6 @@
     co-product: [silica-fume]
   confidence: high
   sources: [wp:Ferrosilicon, usgs:Silicon]
-- id: siemens-process
-  name: Siemens process (trichlorosilane route)
-  inputs:
-    material: [silicon-metal, hydrochloric-acid, hydrogen]
-    energy: [electricity]
-  outputs:
-    primary: [polysilicon]
-    byproduct: [silicon-tetrachloride]
-  confidence: high
-  sources: [wp:Polycrystalline_silicon, wp:Trichlorosilane]
 - id: czochralski-wafering
   name: Czochralski crystal growth and wafer slicing
   inputs:
@@ -56,18 +46,18 @@
 - id: battery-graphite-processing
   name: Spheronising, purifying and coating anode graphite
   inputs:
-    material: [flake-graphite, hydrofluoric-acid, coal-tar]
+    material: [flake-graphite, hydrofluoric-acid, coal-tar-pitch]
     energy: [electricity]
   outputs:
     primary: [battery-graphite]
     byproduct: [graphite-fines]
   confidence: high
   sources: [wp:Graphite, usgs:Graphite]
-  notes: Spheronising wastes 30–50% of the flake as fines. Coal-tar pitch is used for the carbon coating.
+  notes: Spheronising wastes 30–50% of the flake as fines. Coal tar pitch is used for the carbon coating.
 - id: synthetic-graphite-production
   name: Synthetic graphite (Acheson graphitisation)
   inputs:
-    material: [petroleum-coke, coal-tar]
+    material: [petroleum-coke, coal-tar-pitch]
     energy: [electricity]
   outputs:
     primary: [battery-graphite]
@@ -77,7 +67,7 @@
 - id: graphite-electrode-production
   name: Graphite electrode production
   inputs:
-    material: [petroleum-coke, coal-tar]
+    material: [petroleum-coke, coal-tar-pitch]
     energy: [electricity]
   outputs:
     primary: [graphite-electrode]
@@ -207,3 +197,24 @@
   confidence: medium
   sources: [wp:Solar_panel, wp:Tempered_glass]
   notes: Low-iron sand keeps the glass clear; a porous silica anti-reflective coating is applied before tempering.
+# --- deeper decomposition (round 3)
+- id: trichlorosilane-synthesis
+  name: Silicon hydrochlorination to trichlorosilane
+  inputs:
+    material: [silicon-metal, hydrochloric-acid, silicon-tetrachloride, hydrogen]
+  outputs:
+    primary: [trichlorosilane]
+  confidence: high
+  sources: [wp:Trichlorosilane]
+  notes: Recycled silicon tetrachloride from the reactors is hydrogenated back to trichlorosilane — a closed chlorine loop.
+- id: siemens-process
+  name: Siemens deposition
+  inputs:
+    material: [trichlorosilane, hydrogen]
+    energy: [electricity]
+  outputs:
+    primary: [polysilicon]
+    byproduct: [silicon-tetrachloride, hydrochloric-acid]
+  confidence: high
+  sources: [wp:Polycrystalline_silicon, wp:Trichlorosilane]
+  notes: Silicon deposits on heated rods at about 1,100 °C; one of the most electricity-hungry steps in a solar panel.

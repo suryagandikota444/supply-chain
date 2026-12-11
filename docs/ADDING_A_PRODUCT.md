@@ -35,7 +35,8 @@ Example: adding a **ceramic mug**.
      sources: [wp:Pottery, wp:Ceramic_glaze]
    ```
 
-4. **Trace each new good** down to a commodity or raw material. Give each one its
+4. **Trace each new good** down until every branch reaches a raw material or a
+   pure element (set `element: Cu` and so on). Do not skip traded intermediates. Give each one its
    own recipe, or leave it without a recipe for now; it will then be listed as
    *unexpanded* on the Data quality page.
 

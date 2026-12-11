@@ -41,7 +41,7 @@
   name: Contact process
   inputs:
     material: [sulfur, air, water]
-    consumable: [catalysts]
+    consumable: [vanadium-pentoxide]
   outputs:
     primary: [sulfuric-acid]
     byproduct: [process-heat]
@@ -53,7 +53,7 @@
   inputs:
     material: [natural-gas, air, water]
     energy: [process-heat]
-    consumable: [catalysts]
+    consumable: [nickel, iron-ore]
   outputs:
     primary: [ammonia]
     co-product: [carbon-dioxide]
@@ -64,7 +64,7 @@
   name: Ostwald process
   inputs:
     material: [ammonia, air, water]
-    consumable: [catalysts]
+    consumable: [platinum]
   outputs:
     primary: [nitric-acid]
     byproduct: [nitrous-oxide]
@@ -113,15 +113,6 @@
     waste: [salt]
   confidence: high
   sources: [wp:Potash, usgs:Potash]
-- id: pesticide-synthesis
-  name: Pesticide synthesis
-  inputs:
-    material: [benzene, chlorine, ammonia, phosphoric-acid]
-  outputs:
-    primary: [pesticides]
-  confidence: low
-  sources: [wp:Pesticide]
-  notes: Highly simplified — hundreds of active ingredients exist. Glyphosate, for example, uses phosphorus chemistry and ammonia derivatives.
 - id: trona-refining
   name: Trona mining and calcining
   inputs:
@@ -176,7 +167,7 @@
   name: Anthraquinone process
   inputs:
     material: [hydrogen, air]
-    consumable: [solvents]
+    consumable: [solvents, palladium]
   outputs:
     primary: [hydrogen-peroxide]
   confidence: high
@@ -219,17 +210,6 @@
   confidence: high
   sources: [wp:Nitrocellulose]
   notes: Wood pulp is the alternative cellulose source.
-- id: tio2-chloride-process
-  name: Titanium dioxide production (chloride and sulfate processes)
-  inputs:
-    material: [ilmenite, chlorine, coke, sulfuric-acid]
-    energy: [process-heat]
-  outputs:
-    primary: [titanium-dioxide]
-    byproduct: [iron-sulfate]
-  confidence: medium
-  sources: [wp:Titanium_dioxide, usgs:Titanium_Mineral_Concentrates]
-  notes: Two competing routes merged into one recipe. The sulfate route's ferrous sulfate is reused in water treatment.
 - id: iron-oxide-pigment-production
   name: Iron oxide pigment production
   inputs:
@@ -238,23 +218,6 @@
     primary: [iron-oxide-pigment]
   confidence: medium
   sources: [wp:Iron_oxide]
-- id: organic-pigment-synthesis
-  name: Azo and phthalocyanine pigment synthesis
-  inputs:
-    material: [benzene, nitric-acid, hydrochloric-acid, copper]
-  outputs:
-    primary: [organic-pigments]
-  confidence: low
-  sources: [wp:Pigment, wp:Azo_compound]
-- id: reactive-dye-synthesis
-  name: Reactive dye synthesis
-  inputs:
-    material: [benzene, coal-tar, sulfuric-acid, nitric-acid, salt]
-  outputs:
-    primary: [reactive-dyes]
-  confidence: low
-  sources: [wp:Reactive_dye]
-  notes: Aromatic amines (from benzene and naphthalene) are sulfonated, diazotised and coupled, then a reactive group (e.g. from cyanuric chloride) is attached.
 - id: fragrance-production
   name: Fragrance compound production
   inputs:
@@ -264,49 +227,6 @@
   confidence: low
   sources: [wp:Aroma_compound, wp:Turpentine]
   notes: Pine-derived turpentine (a kraft pulping co-product) is a major source of terpene aroma chemicals.
-- id: vanillin-synthesis
-  name: Vanillin synthesis
-  inputs:
-    material: [benzene, black-liquor]
-  outputs:
-    primary: [vanillin]
-  confidence: medium
-  sources: [wp:Vanillin]
-  notes: About 85% is made from petrochemical guaiacol (benzene route); a smaller share is oxidised from paper-mill lignin.
-- id: textile-auxiliary-production
-  name: Surfactant and softener production
-  inputs:
-    material: [ethylene-oxide, palm-kernel-oil, silicone]
-  outputs:
-    primary: [textile-auxiliaries]
-  confidence: low
-  sources: [wp:Fabric_softener]
-- id: edta-production
-  name: EDTA production
-  inputs:
-    material: [ammonia, methanol, sodium-hydroxide]
-  outputs:
-    primary: [chelating-agents]
-  confidence: low
-  sources: [wp:Ethylenediaminetetraacetic_acid]
-  notes: Made from ethylenediamine, formaldehyde (from methanol) and sodium cyanide.
-- id: food-additive-fermentation
-  name: Enzyme and ascorbic acid fermentation
-  inputs:
-    material: [corn, water]
-    energy: [electricity]
-  outputs:
-    primary: [food-additives]
-  confidence: medium
-  sources: [wp:Flour_treatment_agent, wp:Ascorbic_acid]
-- id: catalyst-manufacture
-  name: Catalyst manufacturing
-  inputs:
-    material: [nickel, platinum-group-metals, alumina]
-  outputs:
-    primary: [catalysts]
-  confidence: low
-  sources: [wp:Catalysis]
 - id: formic-acid-production
   name: Formic acid production (methyl formate route)
   inputs:
@@ -344,16 +264,6 @@
   confidence: high
   sources: [wp:Sodium_dodecyl_sulfate]
   notes: Sulfur is burned to SO3, which sulfates the alcohol before neutralising with caustic soda.
-- id: azodicarbonamide-production
-  name: Azodicarbonamide production
-  inputs:
-    material: [urea, chlorine, sodium-hydroxide]
-  outputs:
-    primary: [azodicarbonamide]
-    byproduct: [salt]
-  confidence: medium
-  sources: [wp:Azodicarbonamide]
-  notes: Hydrazine (from urea or ammonia with hypochlorite) reacts with urea, then is oxidised with chlorine.
 - id: acrylic-acid-production
   name: Two-step propylene oxidation
   inputs:
@@ -391,3 +301,353 @@
   confidence: medium
   sources: [wp:Solar_cell]
   notes: Solar is now one of the largest uses of silver. The glass frit lets the paste fire through the silicon nitride coating.
+# --- deeper decomposition (round 3)
+- id: andrussow-process
+  name: Andrussow process
+  inputs:
+    material: [natural-gas, ammonia, air]
+    consumable: [platinum]
+  outputs:
+    primary: [hydrogen-cyanide]
+    byproduct: [process-heat]
+  confidence: high
+  sources: [wp:Andrussow_process, wp:Hydrogen_cyanide]
+  notes: Methane and ammonia burn over a platinum–rhodium gauze. HCN is also a by-product of acrylonitrile plants.
+- id: sodium-cyanide-production
+  name: Sodium cyanide neutralisation
+  inputs:
+    material: [hydrogen-cyanide, sodium-hydroxide]
+  outputs:
+    primary: [sodium-cyanide]
+  confidence: high
+  sources: [wp:Sodium_cyanide]
+- id: ethylenediamine-production
+  name: EDC ammonolysis
+  inputs:
+    material: [ethylene-dichloride, ammonia, sodium-hydroxide]
+  outputs:
+    primary: [ethylenediamine]
+    byproduct: [salt]
+  confidence: high
+  sources: [wp:Ethylenediamine]
+- id: edta-production
+  name: EDTA synthesis
+  inputs:
+    material: [ethylenediamine, formaldehyde, sodium-cyanide, water]
+  outputs:
+    primary: [chelating-agents]
+    byproduct: [ammonia]
+  confidence: high
+  sources: [wp:Ethylenediaminetetraacetic_acid]
+- id: chloroacetic-acid-production
+  name: Acetic acid chlorination
+  inputs:
+    material: [acetic-acid, chlorine]
+  outputs:
+    primary: [chloroacetic-acid]
+    byproduct: [hydrochloric-acid]
+  confidence: high
+  sources: [wp:Chloroacetic_acid]
+- id: hypochlorite-production
+  name: Chlorine absorption in caustic soda
+  inputs:
+    material: [chlorine, sodium-hydroxide, water]
+  outputs:
+    primary: [sodium-hypochlorite]
+    byproduct: [salt]
+  confidence: high
+  sources: [wp:Sodium_hypochlorite]
+- id: hydrazine-production
+  name: Hydrazine synthesis (Olin Raschig / urea process)
+  inputs:
+    material: [ammonia, urea, sodium-hypochlorite]
+  outputs:
+    primary: [hydrazine]
+    byproduct: [salt]
+  confidence: high
+  sources: [wp:Hydrazine]
+  notes: The ketazine (Bayer) and peroxide (Pechiney–Ugine–Kuhlmann) routes oxidise ammonia instead.
+- id: azodicarbonamide-production
+  name: Biurea oxidation to azodicarbonamide
+  inputs:
+    material: [hydrazine, urea, chlorine]
+  outputs:
+    primary: [azodicarbonamide]
+    byproduct: [ammonia, hydrochloric-acid]
+  confidence: high
+  sources: [wp:Azodicarbonamide]
+- id: phosphorus-smelting
+  name: Thermal phosphorus smelting
+  inputs:
+    material: [phosphate-rock, coke, silica-sand]
+    energy: [electricity]
+  outputs:
+    primary: [phosphorus]
+    co-product: [slag]
+    byproduct: [carbon-monoxide]
+  confidence: high
+  sources: [wp:Phosphorus, usgs:Phosphate_Rock]
+  notes: An electric furnace at about 1,500 °C; around 13 MWh of electricity per tonne of phosphorus.
+- id: pcl3-production
+  name: Phosphorus chlorination to PCl3
+  inputs:
+    material: [phosphorus, chlorine]
+  outputs:
+    primary: [phosphorus-trichloride]
+  confidence: high
+  sources: [wp:Phosphorus_trichloride]
+- id: pcl5-production
+  name: PCl3 chlorination to PCl5
+  inputs:
+    material: [phosphorus-trichloride, chlorine]
+  outputs:
+    primary: [phosphorus-pentachloride]
+  confidence: high
+  sources: [wp:Phosphorus_pentachloride]
+- id: pf5-production
+  name: PCl5 fluorination to PF5
+  inputs:
+    material: [phosphorus-pentachloride, hydrofluoric-acid]
+  outputs:
+    primary: [phosphorus-pentafluoride]
+    byproduct: [hydrochloric-acid]
+  confidence: high
+  sources: [wp:Phosphorus_pentafluoride]
+- id: lithium-fluoride-production
+  name: Lithium fluoride precipitation
+  inputs:
+    material: [lithium-carbonate, hydrofluoric-acid]
+  outputs:
+    primary: [lithium-fluoride]
+    byproduct: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Lithium_fluoride]
+- id: fluorine-electrolysis
+  name: HF electrolysis to fluorine
+  inputs:
+    material: [hydrofluoric-acid]
+    energy: [electricity]
+    consumable: [graphite-electrode]
+  outputs:
+    primary: [fluorine]
+    byproduct: [hydrogen]
+  confidence: high
+  sources: [wp:Fluorine]
+- id: nf3-production
+  name: Ammonia fluorination to NF3
+  inputs:
+    material: [ammonia, fluorine]
+  outputs:
+    primary: [nitrogen-trifluoride]
+    byproduct: [hydrofluoric-acid]
+  confidence: high
+  sources: [wp:Nitrogen_trifluoride]
+- id: photoresist-formulation
+  name: Novolac photoresist formulation
+  inputs:
+    material: [phenol, formaldehyde, solvents]
+  outputs:
+    primary: [photoresist]
+  confidence: medium
+  sources: [wp:Photoresist, wp:Novolac]
+  notes: Simple i-line resists for PCBs and mature chips are novolac (phenol–formaldehyde) resins with a diazonaphthoquinone sensitiser; advanced resists are acrylate polymers.
+- id: cyanuric-chloride-production
+  name: Cyanogen chloride trimerisation
+  inputs:
+    material: [hydrogen-cyanide, chlorine]
+    consumable: [activated-carbon]
+  outputs:
+    primary: [cyanuric-chloride]
+    byproduct: [hydrochloric-acid]
+  confidence: high
+  sources: [wp:Cyanuric_chloride]
+- id: glyphosate-synthesis
+  name: Glyphosate synthesis (iminodiacetic acid route)
+  inputs:
+    material: [phosphorus-trichloride, formaldehyde, hydrogen-cyanide, ammonia, sodium-hydroxide]
+  outputs:
+    primary: [glyphosate]
+    byproduct: [hydrochloric-acid]
+  confidence: medium
+  sources: [wp:Glyphosate]
+  notes: Iminodiacetic acid is made from HCN, formaldehyde and ammonia; the Chinese glycine route uses chloroacetic acid instead.
+- id: atrazine-synthesis
+  name: Atrazine synthesis
+  inputs:
+    material: [cyanuric-chloride, ammonia, ethanol, acetone, sodium-hydroxide]
+  outputs:
+    primary: [atrazine]
+    byproduct: [salt]
+  confidence: medium
+  sources: [wp:Atrazine]
+  notes: The amines (ethylamine, isopropylamine) are made from ethanol and acetone with ammonia.
+- id: herbicide-2-4-d-synthesis
+  name: 2,4-D synthesis
+  inputs:
+    material: [phenol, chlorine, chloroacetic-acid, sodium-hydroxide]
+  outputs:
+    primary: [herbicide-2-4-d]
+    byproduct: [hydrochloric-acid]
+  confidence: high
+  sources: ["wp:2,4-Dichlorophenoxyacetic_acid"]
+- id: pesticide-formulation
+  name: Crop protection formulation
+  inputs:
+    material: [glyphosate, atrazine, herbicide-2-4-d, solvents, water]
+    packaging: [polyethylene]
+  outputs:
+    primary: [pesticides]
+  confidence: low
+  sources: [wp:Pesticide, wp:Pesticide_formulation]
+  notes: Three of the most-used active ingredients stand in for hundreds. Insecticides and fungicides follow similar chlorine, phosphorus and nitrogen chemistry.
+- id: titanium-chlorination
+  name: Carbochlorination of titanium ore
+  inputs:
+    material: [ilmenite, chlorine, coke]
+    energy: [process-heat]
+  outputs:
+    primary: [titanium-tetrachloride]
+    waste: [carbon-dioxide]
+  confidence: high
+  sources: [wp:Titanium_tetrachloride, wp:Chloride_process]
+  notes: Upgraded ilmenite (synthetic rutile or titanium slag) is used; iron leaves as iron chloride waste.
+- id: tio2-chloride-process
+  name: TiCl4 oxidation (chloride process)
+  inputs:
+    material: [titanium-tetrachloride, oxygen]
+  outputs:
+    primary: [titanium-dioxide]
+    co-product: [chlorine]
+  confidence: high
+  sources: [wp:Chloride_process, wp:Titanium_dioxide, usgs:Titanium_Mineral_Concentrates]
+  notes: The chlorine is recycled to the chlorinator.
+- id: tio2-sulfate-process
+  name: Sulfate process
+  inputs:
+    material: [ilmenite, sulfuric-acid, water]
+    energy: [process-heat]
+  outputs:
+    primary: [titanium-dioxide]
+    byproduct: [iron-sulfate]
+  confidence: high
+  sources: [wp:Sulfate_process, wp:Titanium_dioxide]
+  notes: Older route; the ferrous sulfate is reused for water treatment and iron oxide pigments.
+- id: organic-pigment-synthesis
+  name: Copper phthalocyanine and azo pigment synthesis
+  inputs:
+    material: [phthalic-anhydride, urea, copper, aniline, nitric-acid, hydrochloric-acid]
+  outputs:
+    primary: [organic-pigments]
+  confidence: medium
+  sources: [wp:Phthalocyanine_Blue_BN, wp:Azo_compound]
+  notes: Phthalocyanine blue and green are made from phthalic anhydride, urea and a copper salt; azo pigments couple diazotised aniline derivatives.
+- id: reactive-dye-synthesis
+  name: Reactive dye synthesis
+  inputs:
+    material: [aniline, naphthalene, cyanuric-chloride, sulfuric-acid, nitric-acid, salt]
+  outputs:
+    primary: [reactive-dyes]
+  confidence: medium
+  sources: [wp:Reactive_dye]
+  notes: Aromatic amines from aniline and naphthalene are sulfonated, diazotised and coupled, then a triazine reactive group from cyanuric chloride is attached.
+- id: vanillin-synthesis
+  name: Guaiacol–glyoxylic acid vanillin synthesis
+  inputs:
+    material: [guaiacol, ethylene-glycol, nitric-acid, air]
+  outputs:
+    primary: [vanillin]
+  confidence: medium
+  sources: [wp:Vanillin]
+  notes: About 85% of vanillin. Guaiacol is condensed with glyoxylic acid (from glyoxal, itself oxidised from ethylene glycol, and nitric acid), then oxidised and decarboxylated.
+- id: vanillin-from-lignin
+  name: Vanillin from lignin
+  inputs:
+    material: [black-liquor, air, sodium-hydroxide]
+  outputs:
+    primary: [vanillin]
+  confidence: medium
+  sources: [wp:Vanillin]
+  notes: Alternative route; Borregaard oxidises lignosulfonates from a spruce pulp mill.
+- id: textile-auxiliary-production
+  name: Ethoxylated surfactant and softener production
+  inputs:
+    material: [fatty-alcohols, ethylene-oxide, silicone]
+  outputs:
+    primary: [textile-auxiliaries]
+  confidence: medium
+  sources: [wp:Fatty_alcohol_ethoxylate, wp:Fabric_softener]
+- id: starch-hydrolysis
+  name: Enzymatic starch hydrolysis
+  inputs:
+    material: [starch, water, enzymes]
+    consumable: [activated-carbon]
+    energy: [process-heat]
+  outputs:
+    primary: [glucose]
+  confidence: high
+  sources: [wp:Glucose_syrup, wp:Starch]
+- id: enzyme-fermentation
+  name: Industrial enzyme fermentation
+  inputs:
+    material: [glucose, ammonia, water]
+    energy: [electricity]
+  outputs:
+    primary: [enzymes]
+  confidence: medium
+  sources: [wp:Industrial_enzymes]
+  notes: Bacteria or fungi are grown in tanks; the enzymes they secrete are filtered and concentrated. Cycle with starch-hydrolysis — enzymes make glucose, glucose feeds enzyme makers.
+- id: ascorbic-acid-production
+  name: Two-step fermentation of sorbitol to vitamin C
+  inputs:
+    material: [sorbitol, air, hydrochloric-acid]
+    energy: [process-heat]
+  outputs:
+    primary: [ascorbic-acid]
+  confidence: high
+  sources: [wp:Ascorbic_acid]
+- id: food-additive-blending
+  name: Flour improver blending
+  inputs:
+    material: [ascorbic-acid, enzymes, calcium-carbonate]
+  outputs:
+    primary: [food-additives]
+  confidence: medium
+  sources: [wp:Flour_treatment_agent]
+- id: vanadium-recovery
+  name: Vanadium slag roasting and leaching
+  inputs:
+    material: [vanadium-ore, soda-ash, sulfuric-acid]
+    energy: [process-heat]
+  outputs:
+    primary: [vanadium-pentoxide]
+    co-product: [pig-iron]
+  confidence: medium
+  sources: [wp:Vanadium, "wp:Vanadium(V)_oxide", usgs:Vanadium]
+  notes: The ore is smelted to iron; the vanadium-rich slag is roasted with soda and leached to V2O5.
+- id: zeolite-synthesis
+  name: Hydrothermal zeolite synthesis
+  inputs:
+    material: [sodium-silicate, alumina, sodium-hydroxide, water]
+    energy: [process-heat]
+  outputs:
+    primary: [zeolite]
+  confidence: high
+  sources: [wp:Zeolite]
+- id: catalyst-manufacture
+  name: Catalyst manufacturing
+  inputs:
+    material: [nickel, platinum, palladium, alumina, zeolite, vanadium-pentoxide]
+  outputs:
+    primary: [catalysts]
+  confidence: medium
+  sources: [wp:Catalysis, wp:Heterogeneous_catalysis]
+  notes: A stand-in for many products — nickel on alumina for hydrogenation, platinum for reforming, zeolites for cracking, V2O5 for sulfuric acid.
+- id: toluenesulfonamide-production
+  name: Toluene chlorosulfonation and amidation
+  inputs:
+    material: [toluene, sulfuric-acid, chlorine, ammonia]
+  outputs:
+    primary: [toluenesulfonamide]
+    byproduct: [hydrochloric-acid]
+  confidence: medium
+  sources: [wp:Saccharin]

@@ -47,35 +47,6 @@
   confidence: high
   sources: [wp:Solder]
   notes: Rosin flux in solder paste traditionally comes from pine resin / tall oil.
-- id: semiconductor-chemical-production
-  name: Electronic-grade chemical production
-  inputs:
-    material: [hydrofluoric-acid, sulfuric-acid, phenol, nitrogen, argon]
-  outputs:
-    primary: [semiconductor-process-chemicals]
-  confidence: low
-  sources: [wp:Semiconductor_device_fabrication, wp:Photoresist]
-- id: chip-fabrication
-  name: Wafer fabrication, assembly and packaging
-  inputs:
-    material: [silicon-wafer, copper, gold, epoxy-resin, silica-sand]
-    consumable: [semiconductor-process-chemicals, water]
-    energy: [electricity]
-  outputs:
-    primary: [integrated-circuit]
-  confidence: medium
-  sources: [wp:Semiconductor_device_fabrication, wp:Integrated_circuit_packaging]
-  notes: Simple driver and microcontroller chips are made on older, cheaper process nodes. Epoxy mould compound is ~85% silica filler.
-- id: passive-component-manufacturing
-  name: Resistor and capacitor manufacturing
-  inputs:
-    material: [barium-titanate, nickel, copper, tin, alumina, aluminium-foil, platinum-group-metals]
-    energy: [electricity]
-  outputs:
-    primary: [passive-components]
-  confidence: medium
-  sources: [wp:Ceramic_capacitor, wp:Resistor, wp:Aluminum_electrolytic_capacitor]
-  notes: MLCCs stack barium titanate with nickel electrodes; thick-film resistors print ruthenium oxide on alumina; electrolytic caps roll aluminium foil.
 - id: inductor-winding
   name: Inductor winding
   inputs:
@@ -93,16 +64,6 @@
     primary: [pcba]
   confidence: high
   sources: [wp:Surface-mount_technology]
-- id: led-epitaxy
-  name: MOCVD growth of InGaN on sapphire
-  inputs:
-    material: [sapphire-substrate, gallium, indium, ammonia, hydrogen, nitrogen]
-    energy: [electricity]
-  outputs:
-    primary: [gallium-nitride-epiwafer]
-  confidence: high
-  sources: [wp:Gallium_nitride, wp:Metalorganic_vapour-phase_epitaxy]
-  notes: Gallium and indium enter as metal-organic precursors (trimethylgallium, trimethylindium).
 - id: led-chip-fabrication
   name: LED chip processing and dicing
   inputs:
@@ -113,15 +74,6 @@
     primary: [led-chip]
   confidence: high
   sources: [wp:Light-emitting_diode]
-- id: phosphor-synthesis
-  name: YAG:Ce phosphor synthesis
-  inputs:
-    material: [rare-earth-oxides, alumina]
-    energy: [process-heat]
-  outputs:
-    primary: [yag-phosphor]
-  confidence: high
-  sources: [wp:Phosphor, wp:Yttrium_aluminium_garnet]
 - id: led-packaging
   name: White LED packaging
   inputs:
@@ -200,25 +152,6 @@
     primary: [nmc-cathode-material]
   confidence: high
   sources: [wp:Lithium_nickel_manganese_cobalt_oxides, usgs:Lithium]
-- id: nmp-production
-  name: NMP production
-  inputs:
-    material: [lpg, methanol, ammonia]
-  outputs:
-    primary: [nmp-solvent]
-  confidence: low
-  sources: [wp:N-Methyl-2-pyrrolidone]
-  notes: Made from gamma-butyrolactone (from butanediol, itself made from butane or acetylene) and methylamine (from methanol and ammonia).
-- id: cmc-production
-  name: Carboxymethyl cellulose production
-  inputs:
-    material: [cotton-linters, bleached-pulp, sodium-hydroxide, acetic-acid, chlorine]
-  outputs:
-    primary: [cmc-binder]
-    byproduct: [salt]
-  confidence: medium
-  sources: [wp:Carboxymethyl_cellulose]
-  notes: Cellulose is alkalised and reacted with chloroacetic acid (made from acetic acid and chlorine).
 - id: cathode-coating
   name: Cathode mixing, coating, drying and calendering
   inputs:
@@ -239,26 +172,6 @@
     primary: [anode-electrode]
   confidence: high
   sources: [wp:Lithium-ion_battery]
-- id: pcl5-production
-  name: Phosphorus chloride production
-  inputs:
-    material: [phosphate-rock, coke, silica-sand, chlorine]
-    energy: [electricity]
-  outputs:
-    primary: [phosphorus-pentachloride]
-    co-product: [slag]
-  confidence: medium
-  sources: [wp:Phosphorus_pentachloride, wp:Phosphorus]
-  notes: Elemental phosphorus comes from smelting phosphate rock with coke and silica in electric furnaces.
-- id: lipf6-synthesis
-  name: LiPF6 synthesis
-  inputs:
-    material: [phosphorus-pentachloride, hydrofluoric-acid, lithium-carbonate]
-  outputs:
-    primary: [lipf6]
-    byproduct: [hydrochloric-acid]
-  confidence: high
-  sources: [wp:Lithium_hexafluorophosphate]
 - id: carbonate-solvent-production
   name: Ethylene and dimethyl carbonate production
   inputs:
@@ -308,3 +221,145 @@
   confidence: high
   sources: [wp:Battery_recycling]
   notes: Closes a loop — cell factory scrap goes back into cathode material.
+# --- deeper decomposition (round 3)
+- id: lipf6-synthesis
+  name: LiPF6 synthesis
+  inputs:
+    material: [phosphorus-pentafluoride, lithium-fluoride]
+    consumable: [hydrofluoric-acid]
+  outputs:
+    primary: [lipf6]
+  confidence: high
+  sources: [wp:Lithium_hexafluorophosphate]
+  notes: PF5 gas is bubbled through lithium fluoride dissolved in anhydrous HF.
+- id: nmp-production
+  name: GBL amination to NMP
+  inputs:
+    material: [gamma-butyrolactone, methylamine]
+  outputs:
+    primary: [nmp-solvent]
+    byproduct: [water]
+  confidence: high
+  sources: [wp:N-Methyl-2-pyrrolidone]
+- id: cmc-production
+  name: Carboxymethyl cellulose production
+  inputs:
+    material: [cotton-linters, bleached-pulp, sodium-hydroxide, chloroacetic-acid]
+  outputs:
+    primary: [cmc-binder]
+    byproduct: [salt]
+  confidence: high
+  sources: [wp:Carboxymethyl_cellulose]
+- id: semiconductor-chemical-production
+  name: Electronic-grade chemical purification and blending
+  inputs:
+    material: [hydrofluoric-acid, sulfuric-acid, hydrogen-peroxide, ammonia, nitrogen-trifluoride, photoresist, nitrogen, argon]
+  outputs:
+    primary: [semiconductor-process-chemicals]
+  confidence: medium
+  sources: [wp:Semiconductor_device_fabrication, wp:Photoresist, wp:Nitrogen_trifluoride]
+  notes: Acids and peroxide are re-distilled to parts-per-trillion purity; NF3 cleans deposition chambers.
+- id: wafer-fabrication
+  name: Front-end wafer fabrication, test and dicing
+  inputs:
+    material: [silicon-wafer, copper, aluminium, oxygen, nitrogen]
+    consumable: [semiconductor-process-chemicals, water, argon]
+    energy: [electricity]
+  outputs:
+    primary: [silicon-die]
+    waste: [silicon-kerf]
+  confidence: medium
+  sources: [wp:Semiconductor_device_fabrication, wp:Wafer_dicing]
+  notes: Hundreds of steps of deposition, lithography, etch and implant. Simple driver and microcontroller chips are made on older, cheaper nodes with aluminium or copper wiring.
+- id: leadframe-production
+  name: Leadframe stamping and plating
+  inputs:
+    material: [copper, nickel, tin, silver]
+    consumable: [sulfuric-acid]
+  outputs:
+    primary: [leadframe]
+  confidence: medium
+  sources: [wp:Lead_frame]
+  notes: Copper alloy (or iron–nickel Alloy 42) strip is stamped or etched, then spot-plated with silver and tin.
+- id: mold-compound-production
+  name: Epoxy mould compound mixing
+  inputs:
+    material: [epoxy-resin, silica-sand, carbon-black, brominated-flame-retardant]
+  outputs:
+    primary: [mold-compound]
+  confidence: high
+  sources: [wp:Integrated_circuit_packaging, wp:Fused_quartz]
+  notes: The silica is fused and ground into spheres.
+- id: ic-packaging
+  name: Chip assembly and packaging
+  inputs:
+    material: [silicon-die, leadframe, mold-compound, gold, silver-paste]
+    energy: [electricity]
+  outputs:
+    primary: [integrated-circuit]
+  confidence: high
+  sources: [wp:Integrated_circuit_packaging, wp:Wire_bonding]
+  notes: The die is attached, wire-bonded with gold (or copper) wire, and moulded.
+- id: mlcc-manufacturing
+  name: MLCC tape casting, stacking and firing
+  inputs:
+    material: [barium-titanate, nickel, copper, tin]
+    consumable: [solvents]
+    energy: [electricity, process-heat]
+  outputs:
+    primary: [mlcc]
+  confidence: high
+  sources: [wp:Ceramic_capacitor]
+- id: chip-resistor-manufacturing
+  name: Thick-film chip resistor printing
+  inputs:
+    material: [ruthenium, alumina, silver, nickel, tin, soda-lime-glass]
+    energy: [process-heat]
+  outputs:
+    primary: [chip-resistor]
+  confidence: high
+  sources: [wp:Resistor, wp:Ruthenium]
+- id: electrolytic-capacitor-manufacturing
+  name: Electrolytic capacitor winding
+  inputs:
+    material: [aluminium-foil, paper, ethylene-glycol, boric-acid, aluminium, sbr-rubber]
+  outputs:
+    primary: [electrolytic-capacitor]
+  confidence: high
+  sources: [wp:Aluminum_electrolytic_capacitor]
+- id: passive-component-reeling
+  name: Passive component taping and reeling
+  inputs:
+    material: [mlcc, chip-resistor, electrolytic-capacitor]
+    packaging: [paper, polystyrene]
+  outputs:
+    primary: [passive-components]
+  confidence: high
+  sources: [wp:Surface-mount_technology]
+- id: mocvd-precursor-synthesis
+  name: Trimethylgallium and trimethylindium synthesis
+  inputs:
+    material: [gallium, indium, aluminium, methyl-chloride]
+  outputs:
+    primary: [mocvd-precursors]
+  confidence: medium
+  sources: [wp:Trimethylgallium, wp:Trimethylindium]
+  notes: Trimethylaluminium (from aluminium and methyl chloride) transfers methyl groups to gallium and indium chlorides; purity must reach 99.9999%.
+- id: led-epitaxy
+  name: MOCVD growth of InGaN on sapphire
+  inputs:
+    material: [sapphire-substrate, mocvd-precursors, ammonia, hydrogen, nitrogen]
+    energy: [electricity]
+  outputs:
+    primary: [gallium-nitride-epiwafer]
+  confidence: high
+  sources: [wp:Gallium_nitride, wp:Metalorganic_vapour-phase_epitaxy]
+- id: phosphor-synthesis
+  name: YAG:Ce phosphor synthesis
+  inputs:
+    material: [yttrium-oxide, cerium-oxide, alumina]
+    energy: [process-heat]
+  outputs:
+    primary: [yag-phosphor]
+  confidence: high
+  sources: [wp:Phosphor, wp:Yttrium_aluminium_garnet]

@@ -19,6 +19,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(ROOT, "site", "data")
 
+ELEMENTS = set("""H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge
+As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er
+Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr Rf
+Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og""".split())
 CATEGORIES = ["raw", "commodity", "intermediate", "component", "product"]
 INPUT_ROLES = ["material", "energy", "consumable", "packaging"]
 OUTPUT_ROLES = ["primary", "co-product", "byproduct", "waste"]
@@ -128,6 +132,8 @@ def main():
                 err(f"{where}: missing '{field}'")
         if g.get("category") not in CATEGORIES:
             err(f"{where}: category must be one of {CATEGORIES}")
+        if "element" in g and g["element"] not in ELEMENTS:
+            err(f"{where}: element '{g['element']}' is not a chemical symbol")
         g.setdefault("domains", [g["_stem"]])
         if isinstance(g["domains"], str):
             g["domains"] = [g["domains"]]
@@ -234,6 +240,7 @@ def main():
             for i in r["inputs"]:
                 adj[i["good"]].add(o["good"])
     index, low, stack, on, sccs, counter = {}, {}, [], set(), [], [0]
+    comp_of, comp_of_list = {}, []
     sys.setrecursionlimit(10000)
 
     def strong(v):
@@ -255,12 +262,53 @@ def main():
                 comp.append(w)
                 if w == v:
                     break
+            for w in comp:
+                comp_of[w] = len(comp_of_list)
+            comp_of_list.append(comp)
             if len(comp) > 1 or v in adj[v]:
                 sccs.append(sorted(comp))
 
     for v in list(goods):
         if v not in index:
             strong(v)
+
+    # Bedrock depth: how many recipe levels until every material input is a raw
+    # (mined/harvested) good or a pure element. Alternative recipes take the
+    # shallowest; inputs that loop back to a good already on the current chain
+    # (seed -> crop -> seed, recycling) are skipped, so cycles cannot block it.
+    def is_bedrock(gid):
+        return goods[gid]["category"] == "raw" or "element" in goods[gid]
+    INF = float("inf")
+    primary_recipes = defaultdict(list)
+    for r in recipes.values():
+        for o in r["outputs"]:
+            if o["role"] == "primary":
+                primary_recipes[o["good"]].append(r)
+
+    def bedrock_depth(root):
+        memo, on_path = {}, set()
+
+        def d(gid):
+            if is_bedrock(gid):
+                return 0
+            if gid in memo:
+                return memo[gid]
+            on_path.add(gid)
+            best = INF
+            for r in primary_recipes[gid] or [recipes[rid] for rid in produced_by[gid]]:
+                mats = [i["good"] for i in r["inputs"] if i["role"] == "material"] or \
+                       [i["good"] for i in r["inputs"]]
+                best = min(best, 1 + max((d(m) for m in mats if m not in on_path), default=0))
+            on_path.discard(gid)
+            memo[gid] = best
+            return best
+        return d(root)
+
+    for gid, g in goods.items():
+        dep = bedrock_depth(gid)
+        g["bedrock_depth"] = None if dep == INF else dep
+        if dep == INF:
+            warn(f"good '{gid}' never reaches a raw material or element")
 
     # ---- report
     for w in warnings:
@@ -287,7 +335,7 @@ def main():
     graph = {
         "meta": {
             "built_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
-            "schema_version": 1,
+            "schema_version": 2,
             "counts": {"goods": len(goods), "recipes": len(recipes),
                        "sources": len(used_sources), "cycles": len(sccs)},
             "categories": CATEGORIES, "input_roles": INPUT_ROLES,

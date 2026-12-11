@@ -28,6 +28,7 @@ with no quantities. This structure handles the four hard cases:
   final: true                # optional. Marks one of the headline products.
   description: ...           # required. One or two sentences.
   wikipedia: Aluminium       # optional. Article title.
+  element: Al                # optional. Chemical symbol, only for goods that are a pure element.
 ```
 
 | Category | Meaning |
@@ -43,6 +44,16 @@ with no quantities. This structure handles the four hard cases:
 - `terminal`: the good is raw.
 - `expanded`: at least one recipe outputs it.
 - `unexpanded`: no recipe outputs it yet. It shows up on the Data quality page.
+
+`bedrock_depth` is also **computed** by the build. It is the number of recipe
+levels until every material input is a raw good or a pure element:
+
+- It follows the deepest input branch.
+- Where there are alternative recipes, it takes the shallowest one.
+- An input that loops back to a good already on the current chain (seed → crop
+  → seed, recycling) is skipped.
+
+A good that can never get there makes the build warn. It is `null` in the output.
 
 ## Recipes (`data/recipes/*.yaml`)
 
@@ -88,10 +99,23 @@ or `[{good: a, role: energy, note: "..."}]`.
 
 ## Stopping rule
 
-Product-specific parts are traced down to **commodities**. Commodities are then
-traced one or two steps further, to **raw** materials, so the web connects to
-nature. Anything not yet traced is simply a good with no recipe, which the site
-shows as `unexpanded`.
+Every good is traced down until each branch reaches one of these:
+
+- a **raw** material taken from the ground or from nature (ore, crude oil,
+  brine, air, water, a crop's land);
+- a **pure element** (`element:` set), such as silicon, copper or chlorine.
+
+Elements also get recipes that go back to their ore, so the web stays
+connected. The Flow view has a **Stop at elements** switch, which is on by
+default, and the Data quality page lists how many levels each product needs.
+
+Shortcuts are not allowed. A recipe that jumps from an ore straight to a
+chemical, skipping a traded intermediate, should be split. For example, copper
+goes concentrate → matte → blister → anode → cathode, and PTFE goes
+methanol → methyl chloride → chloroform → HCFC-22 → TFE → PTFE.
+
+Anything not yet traced is a good with no recipe, which the site shows as
+`unexpanded`.
 
 ## Compiled output (`site/data/graph.json`)
 
@@ -101,7 +125,7 @@ read the same file.
 ```json
 {
   "meta":    { "built_at", "schema_version", "counts", "categories", "input_roles", "output_roles", "confidence" },
-  "goods":   [ { "id", "name", "aliases", "category", "domains", "description", "final?", "wikipedia?", "expansion", "file" } ],
+  "goods":   [ { "id", "name", "aliases", "category", "domains", "description", "final?", "wikipedia?", "element?", "expansion", "bedrock_depth", "file" } ],
   "recipes": [ { "id", "name", "inputs": [{"good","role"}], "outputs": [{"good","role"}],
                  "confidence", "sources", "notes?", "file", "evidence": { "<good id>": ["<source id>", ...] } } ],
   "sources": [ { "id", "title", "publisher", "type", "url" } ],
@@ -121,12 +145,14 @@ The build fails on any of these:
 - a missing name, category or description
 - an unknown category, role or confidence value
 - a reference to an undefined good or source
+- an `element` that is not a chemical symbol
 - a recipe with no primary output
 - the same input listed twice in one recipe
 - a final product that cannot reach any raw material
 
 It also warns about goods connected to nothing, raw goods that have a recipe,
-duplicate names or aliases, and recipes with no sources.
+duplicate names or aliases, recipes with no sources, and goods that never reach
+a raw material or an element.
 
 ## Ideas for later
 

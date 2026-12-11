@@ -224,7 +224,7 @@
   wikipedia: Plasticizer
 - id: solvents
   name: Industrial solvents
-  aliases: [butyl acetate, ethyl acetate, toluene]
+  aliases: [butyl acetate, thinners]
   category: commodity
   description: Volatile organic liquids (esters, alcohols, aromatics) that carry lacquers, inks and coatings.
   wikipedia: Solvent
@@ -258,3 +258,215 @@
   category: intermediate
   description: Sheet of polypropylene filaments bonded without weaving; diaper topsheets, masks and wipes.
   wikipedia: Nonwoven_fabric
+# --- deeper decomposition (round 3)
+- id: toluene
+  name: Toluene
+  category: commodity
+  description: Aromatic from reformate; feedstock for TDI, saccharin and solvents.
+  wikipedia: Toluene
+- id: o-xylene
+  name: Ortho-xylene
+  aliases: [o-xylene]
+  category: commodity
+  description: Xylene isomer separated from reformate; oxidised to phthalic anhydride.
+  wikipedia: O-Xylene
+- id: cumene
+  name: Cumene
+  aliases: [isopropylbenzene]
+  category: intermediate
+  description: Made from benzene and propylene; oxidised and split into phenol and acetone.
+  wikipedia: Cumene
+- id: ethylbenzene
+  name: Ethylbenzene
+  category: intermediate
+  description: Made from benzene and ethylene; dehydrogenated to styrene.
+  wikipedia: Ethylbenzene
+- id: ethylene-dichloride
+  name: Ethylene dichloride
+  aliases: [EDC, "1,2-dichloroethane"]
+  category: commodity
+  description: Made from ethylene and chlorine; cracked to vinyl chloride and reacted with ammonia to ethyleneamines.
+  wikipedia: 1,2-Dichloroethane
+- id: cyclohexane
+  name: Cyclohexane
+  category: commodity
+  description: Made by hydrogenating benzene; oxidised to KA oil for nylon.
+  wikipedia: Cyclohexane
+- id: ka-oil
+  name: KA oil
+  aliases: [cyclohexanol, cyclohexanone]
+  category: intermediate
+  description: Mixture of cyclohexanol and cyclohexanone from air oxidation of cyclohexane.
+  wikipedia: Cyclohexanol
+- id: adipic-acid
+  name: Adipic acid
+  category: commodity
+  description: Made by oxidising KA oil with nitric acid; one half of nylon 6,6.
+  wikipedia: Adipic_acid
+- id: adiponitrile
+  name: Adiponitrile
+  aliases: [ADN]
+  category: intermediate
+  description: Made by adding hydrogen cyanide to butadiene; hydrogenated to hexamethylenediamine.
+  wikipedia: Adiponitrile
+- id: hexamethylenediamine
+  name: Hexamethylenediamine
+  aliases: [HMDA]
+  category: commodity
+  description: The other half of nylon 6,6.
+  wikipedia: Hexamethylenediamine
+- id: nitrobenzene
+  name: Nitrobenzene
+  category: intermediate
+  description: Benzene nitrated with nitric and sulfuric acids; almost all becomes aniline.
+  wikipedia: Nitrobenzene
+- id: aniline
+  name: Aniline
+  category: commodity
+  description: Made by hydrogenating nitrobenzene; feedstock for MDI, dyes and pigments.
+  wikipedia: Aniline
+- id: mda
+  name: Methylene dianiline
+  aliases: [MDA]
+  category: intermediate
+  description: Aniline condensed with formaldehyde; phosgenated to MDI.
+  wikipedia: 4,4'-Methylenedianiline
+- id: formaldehyde
+  name: Formaldehyde
+  aliases: [formalin]
+  category: commodity
+  description: Made by oxidising methanol; building block for resins, MDI and many chemicals.
+  wikipedia: Formaldehyde
+- id: methyl-chloride
+  name: Methyl chloride
+  aliases: [chloromethane]
+  category: intermediate
+  description: Made from methanol and HCl; reacts with silicon for silicones and is chlorinated further to chloroform.
+  wikipedia: Chloromethane
+- id: chloroform
+  name: Chloroform
+  category: intermediate
+  description: Chlorinated methane; almost all is turned into HCFC-22 for PTFE.
+  wikipedia: Chloroform
+- id: hcfc-22
+  name: HCFC-22
+  aliases: [chlorodifluoromethane, R-22]
+  category: intermediate
+  description: Made from chloroform and HF; pyrolysed to tetrafluoroethylene.
+  wikipedia: Chlorodifluoromethane
+- id: tetrafluoroethylene
+  name: Tetrafluoroethylene
+  aliases: [TFE]
+  category: intermediate
+  description: Monomer of PTFE, made on site because it is hazardous to transport.
+  wikipedia: Tetrafluoroethylene
+- id: vinylidene-chloride
+  name: 1,1,1-Trichloroethane / vinylidene chloride
+  aliases: [vinylidene chloride]
+  category: intermediate
+  description: Chlorinated C2 intermediates made from ethylene dichloride; the route to VDF monomer.
+  wikipedia: Vinylidene_chloride
+- id: hcfc-142b
+  name: HCFC-142b
+  aliases: ["1-chloro-1,1-difluoroethane"]
+  category: intermediate
+  description: Made by fluorinating chlorinated ethanes with HF; cracked to vinylidene fluoride.
+  wikipedia: 1-Chloro-1,1-difluoroethane
+- id: vinylidene-fluoride
+  name: Vinylidene fluoride
+  aliases: [VDF]
+  category: intermediate
+  description: Monomer of PVDF.
+  wikipedia: 1,1-Difluoroethylene
+- id: maleic-anhydride
+  name: Maleic anhydride
+  category: commodity
+  description: Made by oxidising n-butane; feedstock for butanediol and resins.
+  wikipedia: Maleic_anhydride
+- id: butanediol
+  name: 1,4-Butanediol
+  aliases: [BDO]
+  category: commodity
+  description: Made from maleic anhydride (or acetylene); feedstock for GBL, NMP and PTMEG.
+  wikipedia: 1,4-Butanediol
+- id: gamma-butyrolactone
+  name: Gamma-butyrolactone
+  aliases: [GBL]
+  category: intermediate
+  description: Made by dehydrogenating butanediol; reacted with methylamine to NMP.
+  wikipedia: Gamma-Butyrolactone
+- id: methylamine
+  name: Methylamines
+  aliases: [monomethylamine]
+  category: commodity
+  description: Made from methanol and ammonia.
+  wikipedia: Methylamine
+- id: chloroacetic-acid
+  name: Chloroacetic acid
+  category: commodity
+  description: Acetic acid chlorinated; used for CMC, herbicides and EDTA alternatives.
+  wikipedia: Chloroacetic_acid
+- id: phthalic-anhydride
+  name: Phthalic anhydride
+  category: commodity
+  description: Made by oxidising ortho-xylene (or naphthalene); feedstock for plasticisers and phthalocyanine pigments.
+  wikipedia: Phthalic_anhydride
+- id: oxo-alcohols
+  name: Oxo alcohols
+  aliases: [2-ethylhexanol, n-butanol, isononanol]
+  category: commodity
+  description: Alcohols made by hydroformylating propylene and other olefins with syngas.
+  wikipedia: Hydroformylation
+- id: ethyl-acetate
+  name: Ethyl acetate
+  category: commodity
+  description: Solvent made from ethanol and acetic acid.
+  wikipedia: Ethyl_acetate
+- id: polyether-polyol
+  name: Polyether polyols
+  category: commodity
+  description: Propylene oxide polymerised onto glycerin or sugar starters; the soft half of polyurethane.
+  wikipedia: Polyol
+- id: ptmeg
+  name: PTMEG
+  aliases: [polytetramethylene ether glycol, polyTHF]
+  category: intermediate
+  description: Polyether made from butanediol via tetrahydrofuran; the soft segment of spandex and TPU.
+  wikipedia: Polytetrahydrofuran
+- id: dimethyldichlorosilane
+  name: Dimethyldichlorosilane
+  category: intermediate
+  description: Main product of the direct process; hydrolysed into silicone polymers.
+  wikipedia: Dimethyldichlorosilane
+- id: acrolein
+  name: Acrolein
+  category: intermediate
+  description: First oxidation product of propylene, oxidised again to acrylic acid.
+  wikipedia: Acrolein
+- id: allyl-chloride
+  name: Allyl chloride
+  category: intermediate
+  description: Made by chlorinating propylene; the older route to epichlorohydrin.
+  wikipedia: Allyl_chloride
+- id: naphthalene
+  name: Naphthalene
+  category: commodity
+  description: Distilled from coal tar; feedstock for dye intermediates and superplasticisers.
+  wikipedia: Naphthalene
+- id: coal-tar-pitch
+  name: Coal tar pitch
+  aliases: [binder pitch]
+  category: commodity
+  description: Heavy residue of coal tar distillation; binder for aluminium anodes and graphite electrodes.
+  wikipedia: Pitch_(resin)
+- id: creosote
+  name: Creosote oil
+  aliases: [carbon black oil]
+  category: commodity
+  description: Middle fraction of coal tar; wood preservative and carbon black feedstock.
+  wikipedia: Creosote
+- id: guaiacol
+  name: Guaiacol
+  category: intermediate
+  description: Made from catechol (from phenol) and methanol; condensed into vanillin.
+  wikipedia: Guaiacol

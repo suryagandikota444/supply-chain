@@ -135,12 +135,13 @@
   wikipedia: Coke_(fuel)
 - id: coal-tar
   name: Coal tar
-  aliases: [coal tar pitch]
+  aliases: [coal tar oil]
   category: commodity
   description: Byproduct of coke making; distilled into pitch (anode binder), naphthalene and other aromatics.
   wikipedia: Coal_tar
 - id: hydrogen
   name: Hydrogen
+  element: H
   category: commodity
   description: Industrial gas made mostly from natural gas; used for ammonia, refining and hydrogenation of oils.
   wikipedia: Hydrogen_production
@@ -161,3 +162,39 @@
   category: intermediate
   description: Made with hydrogen from natural gas or coal (as syngas); used to make phosgene, acetic acid and methanol.
   wikipedia: Carbon_monoxide
+# --- deeper decomposition (round 3)
+- id: vacuum-gas-oil
+  name: Vacuum gas oil
+  aliases: [VGO]
+  category: intermediate
+  description: Heavy distillate from the vacuum column; feed for the catalytic cracker and hydrocracker.
+  wikipedia: Vacuum_distillation
+- id: vacuum-residue
+  name: Vacuum residue
+  aliases: [resid]
+  category: intermediate
+  description: The bottom of the barrel; coked, blown into bitumen or blended into fuel oil.
+  wikipedia: Vacuum_distillation
+- id: sour-middle-distillates
+  name: Straight-run middle distillates
+  aliases: [straight-run kerosene, straight-run gas oil]
+  category: intermediate
+  description: Kerosene and diesel cuts from the crude column, still high in sulfur before hydrotreating.
+  wikipedia: Fractional_distillation
+- id: yellowcake
+  name: Uranium ore concentrate
+  aliases: [yellowcake, U3O8]
+  category: commodity
+  description: Uranium oxide concentrate from milling or in-situ leaching; the traded form of uranium.
+  wikipedia: Yellowcake
+- id: uranium-hexafluoride
+  name: Uranium hexafluoride
+  aliases: [UF6, hex]
+  category: intermediate
+  description: The gaseous form of uranium fed to enrichment centrifuges.
+  wikipedia: Uranium_hexafluoride
+- id: depleted-uranium
+  name: Depleted uranium tails
+  category: intermediate
+  description: UF6 left over after enrichment, about 0.2–0.3% U-235.
+  wikipedia: Depleted_uranium
